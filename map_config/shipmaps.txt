@@ -20,6 +20,9 @@ map firefly
 	disabled
 endmap
 
+map jade_dragon
+endmap
+
 map golden_arrow
 	default
 endmap

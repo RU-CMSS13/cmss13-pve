@@ -35,18 +35,24 @@
 
 /datum/paygrade/canc/ca6
 	paygrade = PAY_SHORT_CA6
-	name = "Master Sergeant First Class"
-	prefix = "Shì zh."
+	name = "Master Sergeant Second Class"
+	prefix = "Er jí Shì zh."
 	pay_multiplier = 1.2
 
 /datum/paygrade/canc/ca7
 	paygrade = PAY_SHORT_CA7
+	name = "Master Sergeant First Class"
+	prefix = "Shì zh."
+	pay_multiplier = 1.3
+
+/datum/paygrade/canc/co1
+	paygrade = PAY_SHORT_CO1
 	name = "Lieutenant"
 	prefix = "Shao wei"
 	pay_multiplier = 1.4
 
-/datum/paygrade/canc/ca8
-	paygrade = PAY_SHORT_CA8
+/datum/paygrade/canc/co2
+	paygrade = PAY_SHORT_CO2
 	name = "Shang xiao"
 	prefix = "Sh xi."
 	pay_multiplier = 3

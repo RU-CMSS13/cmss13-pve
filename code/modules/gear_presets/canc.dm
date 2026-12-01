@@ -124,7 +124,7 @@
 /datum/equipment_preset/canc/remnant/officer
 	name = "CANC Army, Officer"
 	flags = EQUIPMENT_PRESET_EXTRA
-	paygrades = list(PAY_SHORT_CA7 = JOB_PLAYTIME_TIER_0)
+	paygrades = list(PAY_SHORT_CO1 = JOB_PLAYTIME_TIER_0)
 	assignment = "Officer"
 	skills = /datum/skills/lt
 
@@ -649,7 +649,7 @@
 /datum/equipment_preset/canc/remnant/officer/snowman
 	name = "CANC Army Snowman, Officer"
 	flags = EQUIPMENT_PRESET_EXTRA
-	paygrades = list(PAY_SHORT_CA7 = JOB_PLAYTIME_TIER_0)
+	paygrades = list(PAY_SHORT_CO1 = JOB_PLAYTIME_TIER_0)
 	assignment = "Officer"
 	skills = /datum/skills/lt
 
@@ -1144,7 +1144,7 @@
 /datum/equipment_preset/canc/remnant/officer/rad
 	name = "CANC Army, Officer, Radsuit"
 	flags = EQUIPMENT_PRESET_EXTRA
-	paygrades = list(PAY_SHORT_CA7 = JOB_PLAYTIME_TIER_0)
+	paygrades = list(PAY_SHORT_CO1 = JOB_PLAYTIME_TIER_0)
 	assignment = "Officer"
 	skills = /datum/skills/lt
 
@@ -1758,7 +1758,7 @@
 	name = "CANC Commando Leader"
 	flags = EQUIPMENT_PRESET_EXTRA
 	assignment = "Commando Leader"
-	paygrades = list(PAY_SHORT_CA6 = JOB_PLAYTIME_TIER_0)
+	paygrades = list(PAY_SHORT_CA7 = JOB_PLAYTIME_TIER_0)
 
 /datum/equipment_preset/canc/remnant/old/commando/leader/load_gear(mob/living/carbon/human/new_human)
 	new_human.undershirt = "undershirt"

@@ -101,6 +101,15 @@ OverrideTimelock(/datum/job/command/bridge, list(
 	name = JOB_PMCPLAT_OW
 	job = /datum/job/command/bridge/ai/pmc
 
+/datum/job/command/bridge/ai/vai
+	title = JOB_VAIPLAT_OW
+	gear_preset = /datum/equipment_preset/uscm_ship/so/vai
+	job_options = null
+
+/obj/effect/landmark/start/bridge/vai
+	name = JOB_VAIPLAT_OW
+	job = /datum/job/command/bridge/ai/vai
+
 //-- RMC Platoon --//
 //Groundside command, no overwatch. Lead by example, chip chip cheerio and all that rubbish//
 

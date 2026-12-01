@@ -109,6 +109,7 @@ Radiochat range: 1441 to 1489 (most devices refuse to be tune to other frequency
 #define CLF_MED_FREQ 1274
 #define PFA_FREQ 1278
 #define JSC_FREQ 1279
+#define PLA_FREQ 1280
 
 //Listening Bugs (1290-1291)
 #define BUG_A_FREQ 1290
@@ -232,6 +233,7 @@ GLOBAL_LIST_INIT(radiochannels, list(
 
 	RADIO_CHANNEL_REBEL_UA = PFA_FREQ,
 	RADIO_CHANNEL_REBEL_TWE = JSC_FREQ,
+	RADIO_CHANNEL_CANC = PLA_FREQ,
 ))
 
 // Response Teams
@@ -244,7 +246,7 @@ GLOBAL_LIST_INIT(radiochannels, list(
 #define CLF_FREQS list(CLF_FREQ, CLF_CMD_FREQ, CLF_ENGI_FREQ, CLF_MED_FREQ)
 
 // Rebel Frequencies
-#define REBEL_FREQS list(PFA_FREQ, JSC_FREQ)
+#define REBEL_FREQS list(PFA_FREQ, JSC_FREQ, PLA_FREQ)
 
 // PMC Frequencies
 #define PMC_FREQS list(PMC_FREQ, PMC_CMD_FREQ, PMC_ENGI_FREQ, PMC_MED_FREQ, PMC_CCT_FREQ, WY_WO_FREQ, WY_FREQ)
@@ -340,6 +342,7 @@ SUBSYSTEM_DEF(radio)
 		"[PFA_FREQ]" = "pfaradio",
 		"[JSC_FREQ]" = "jscradio",
 		"[HDC_FREQ]" = "hdcradio",
+		"[PLA_FREQ]" = "plaraido",
 	)
 
 /datum/controller/subsystem/radio/proc/add_object(obj/device as obj, new_frequency as num, filter = null as text|null)

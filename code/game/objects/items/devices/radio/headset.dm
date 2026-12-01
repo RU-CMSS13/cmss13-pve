@@ -805,13 +805,13 @@
 	desc = "A special headset used by CANC military."
 	icon_state = "upp_headset"
 	item_state = "upp_headset"
-	frequency = CLF_FREQ
+	frequency = PLA_FREQ
 	has_hud = FALSE //Until we get CANC stuff, this'll do
 
 /obj/item/device/radio/headset/distress/canc
 	name = "CANC reservist's headset"
 	desc = "A special headset used by CANC army reservists."
-	frequency = CLF_FREQ
+	frequency = PLA_FREQ
 	has_hud = FALSE //Until we get CANC stuff, this'll do
 
 /obj/item/device/radio/headset/almayer/cia
@@ -1337,6 +1337,15 @@
 	icon_state = "vai_headset"
 	initial_keys = list(/obj/item/device/encryptionkey/public, /obj/item/device/encryptionkey/contractor)
 	has_hud = TRUE
+
+/obj/item/device/radio/headset/distress/contractor/cmd
+	name = "VAI headset"
+	desc = "A special headset used by Vanguard's Arrow Incorporated mercenaries, features a non-standard brace. Channels are as follows: :g - public, :v - marine command, :n - engineering, :m - medbay, :u - requisitions, :j - JTAC, :t - intel."
+	frequency = VAI_FREQ
+	icon_state = "vai_headset"
+	initial_keys = list(/obj/item/device/encryptionkey/public, /obj/item/device/encryptionkey/contractor)
+	has_hud = TRUE
+	volume = RADIO_VOLUME_IMPORTANT
 
 /obj/item/device/radio/headset/distress/royal_marine
 	name = "Royal Marine headset"

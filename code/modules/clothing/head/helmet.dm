@@ -1095,6 +1095,17 @@ GLOBAL_LIST_INIT(allowed_helmet_items, list(
 	armor_energy = CLOTHING_ARMOR_MEDIUMLOW
 	armor_bio = CLOTHING_ARMOR_MEDIUMHIGH
 
+/obj/item/clothing/head/helmet/marine/veteran/canc/special_forces
+	name = "\improper Type 106 commando helmet"
+	desc = "Type 106 Helmet. Specifically designed for CANC PLA Army Commandos. By utilizing advanced technologies borrowed from W-Y engineers, it achieves a high level of protection without significantly increasing the helmet's weight. In addition, the helmet is equipped with an advanced hearing protection system, allowing the wearer to engage in close-quarters combat without risking hearing loss."
+	icon_state = "canc"
+	flags_inv_hide = HIDEEARS|HIDETOPHAIR
+	armor_melee = CLOTHING_ARMOR_MEDIUMHIGH
+	armor_bullet = CLOTHING_ARMOR_HIGH
+	armor_energy = CLOTHING_ARMOR_MEDIUMLOW
+	armor_bio = CLOTHING_ARMOR_MEDIUMHIGH
+	clothing_traits = list(TRAIT_EAR_PROTECTION)
+
 /obj/item/clothing/head/helmet/marine/veteran/pmc
 	name = "\improper Mk10 combat helmet"
 	desc = "Standard issue high molecular density polymer combat helmet used by Weyland Yutani's elite tactical teams. Designed by Weyland-Yutani, initially as a hard hat, the project was eventually retrofitted into a cheap, reliable combat helmet system that incorporates a tactical camera, IFF signal transponder, and heads up display lens. Also features white/black hot IR viewing modes from the camera system."

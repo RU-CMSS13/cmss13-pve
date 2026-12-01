@@ -768,6 +768,17 @@
 	faction = FACTION_TWE
 	access_list = ACCESS_LIST_TWE_TROOP
 
+/datum/equipment_preset/uscm_ship/so/vai
+	name = "Contractor Coordinator"
+	paygrades = list("VAI-CRD" = JOB_PLAYTIME_TIER_0)
+	languages = list(LANGUAGE_ENGLISH, LANGUAGE_SPANISH, LANGUAGE_RUSSIAN)
+	idtype = /obj/item/card/id/dogtag
+	role_comm_title = "CRD"
+	assignment = JOB_VAIPLAT_OW
+	faction_group = FACTION_CONTRACTOR
+	faction = FACTION_CONTRACTOR
+	access = list(ACCESS_VAI_GENERAL, ACCESS_VAI_SENIOR_LEAD, ACCESS_VAI_ARMORY, ACCESS_VAI_MEDICAL, ACCESS_VAI_FLIGHT, ACCESS_VAI_ENGINEERING)
+
 //*****************************************************************************************************/
 
 /datum/equipment_preset/uscm_ship/so_equipped

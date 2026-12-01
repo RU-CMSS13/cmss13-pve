@@ -558,6 +558,28 @@
 	var/obj/item/clothing/accessory/storage/webbing/m3/uppsmall/pmc/canc_blackops/webbing = new()
 	src.attach_accessory(null, webbing, TRUE)
 
+/obj/item/clothing/suit/marine/faction/upp/canc/special_forces
+	name = "\improper Type 26 CANC commando armor"
+	desc = "Type 26 CANC commando armor. A specialized armor system for CANC PLA commandos, developed by the finest engineers from across CANC. By utilizing advanced materials and manufacturing technologies, particularly nanocrystalline titanium alloy, the armor's protective capabilities have been enhanced while also achieving a slight reduction in its overall weight."
+	icon_state = "canc"
+	flags_armor_protection = BODY_FLAG_CHEST|BODY_FLAG_GROIN|BODY_FLAG_LEGS
+	slowdown = SLOWDOWN_ARMOR_LIGHT
+	armor_melee = CLOTHING_ARMOR_HIGH
+	armor_bullet = CLOTHING_ARMOR_HIGH
+	armor_bomb = CLOTHING_ARMOR_VERYHIGH
+	armor_laser = CLOTHING_ARMOR_MEDIUMLOW
+	armor_energy = CLOTHING_ARMOR_MEDIUM
+	armor_bio = CLOTHING_ARMOR_VERYHIGH
+	armor_rad = CLOTHING_ARMOR_VERYHIGH
+	armor_internaldamage = CLOTHING_ARMOR_HIGH
+	time_to_unequip = 10
+	time_to_equip = 10
+	flags_inventory = null
+	valid_accessory_slots = list(ACCESSORY_SLOT_MEDAL, ACCESSORY_SLOT_DECORARMOR,ACCESSORY_SLOT_DECORSHIN, ACCESSORY_SLOT_DECORBRACER, ACCESSORY_SLOT_DECORNECK, ACCESSORY_SLOT_PAINT, ACCESSORY_SLOT_M3UTILITY, ACCESSORY_SLOT_PONCHO, ACCESSORY_SLOT_DECORKNEE)
+	restricted_accessory_slots = list(ACCESSORY_SLOT_DECORARMOR,ACCESSORY_SLOT_DECORBRACER, ACCESSORY_SLOT_DECORNECK, ACCESSORY_SLOT_DECORSHIN, ACCESSORY_SLOT_M3UTILITY, ACCESSORY_SLOT_PAINT, ACCESSORY_SLOT_DECORKNEE)
+	specialty = "\improper Type 26 CANC commando armor"
+
+
 /obj/item/clothing/suit/marine/faction/upp/jacket
 	name = "\improper UH4 camouflaged jacket"
 	icon_state = "upp_coat"

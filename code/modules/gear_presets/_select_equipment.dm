@@ -27,6 +27,7 @@
 	var/faction = FACTION_NEUTRAL
 	var/list/faction_group
 	var/origin_override
+	var/name_override = FALSE
 
 	var/minimap_icon = "private"
 	var/minimap_background = MINIMAP_ICON_BACKGROUND_USCM
@@ -357,7 +358,7 @@
 		new_human.create_hud()
 
 	load_race(new_human, mob_client)
-	if(randomise || uses_special_name)
+	if(randomise || uses_special_name || name_override)
 		load_name(new_human, randomise, mob_client)
 	else if(origin_override)
 		var/datum/origin/origin = GLOB.origins[origin_override]

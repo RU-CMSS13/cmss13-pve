@@ -666,6 +666,11 @@
 /obj/structure/machinery/cm_vending/sorted/medical/bolted
 	wrenchable = FALSE
 
+/obj/structure/machinery/cm_vending/sorted/medical/no_access/canc
+	name = "Weishengbu Plus"
+	desc = "Medical Pharmaceutical dispenser. Provided by Ministry of Health of CANC."
+	vendor_theme = VENDOR_THEME_UPP
+
 /obj/structure/machinery/cm_vending/sorted/medical/no_access/upp
 	name = "MinZdrav Plus"
 	desc = "Medical Pharmaceutical dispenser. Provided by Ministry of Health of UPP."
@@ -800,6 +805,12 @@
 	vendor_theme = VENDOR_THEME_CLF
 	allow_supply_link_restock = FALSE
 
+/obj/structure/machinery/cm_vending/sorted/medical/blood/canc
+	name = "Weishengbu Blood Dispenser"
+	desc = "Standard-issue Blood Dispenser. Provided by Ministry of Health of CANC."
+	req_access = list(ACCESS_CANC_MEDICAL)
+	allow_supply_link_restock = FALSE
+	vendor_theme = VENDOR_THEME_UPP
 
 //------------WALL MED VENDORS------------
 

@@ -386,6 +386,10 @@
 		remove_bullet_trait("iff")
 	SEND_SIGNAL(src, COMSIG_GUN_IFF_TOGGLED, iff_enabled)
 
+/obj/item/weapon/gun/pkp/iff/para/canc
+	name = "\improper QYJ-74 General Purpose Machine Gun"
+	desc = "The QYJ-74 is an experimental variant of common CANC GPMG featuring IFF capabilities which were developed by reverse-engineering USCM smartweapons. Aside from that, it has also had some internal parts stripped down to make it easier to deploy with commando units, sacrficing some performance in the process. It's still quite heavy and will overheat quickly, but the platform is able to lay down range unprecedented amounts of lead. \n<b>Alt-click it to open the feed cover and allow for reloading.</b>"
+
 /obj/item/weapon/gun/pkp/iff/ap
 	current_mag = /obj/item/ammo_magazine/pkp/ap
 

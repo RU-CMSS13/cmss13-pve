@@ -162,6 +162,104 @@
 /obj/structure/closet/secure_closet/marine_personal/forecon_upp/rto
 	job = JOB_SQUAD_RTO
 
+// ==VAI CONTRACTORS== //
+
+/obj/structure/closet/secure_closet/marine_personal/vai/spawn_gear()
+	new /obj/item/clothing/under/colonist/workwear/vai/ua_civvies(src)
+	new /obj/item/device/radio/headset/distress/contractor(src)
+	new /obj/item/clothing/shoes/marine/knife(src)
+
+/obj/structure/closet/secure_closet/marine_personal/vai/rifleman
+	job = JOB_SQUAD_MARINE
+
+/obj/structure/closet/secure_closet/marine_personal/vai/smartgunner
+	job = JOB_SQUAD_SMARTGUN
+
+/obj/structure/closet/secure_closet/marine_personal/vai/corpsman
+	job = JOB_SQUAD_MEDIC
+
+/obj/structure/closet/secure_closet/marine_personal/vai/squad_leader
+	job = JOB_SQUAD_TEAM_LEADER
+
+/obj/structure/closet/secure_closet/marine_personal/vai/platoon_leader
+	job = JOB_SQUAD_LEADER
+
+/obj/structure/closet/secure_closet/marine_personal/vai/platoon_leader/spawn_gear()
+	new /obj/item/clothing/under/colonist/workwear/vai/wy_davisone(src)
+	new /obj/item/device/radio/headset/distress/contractor(src)
+	new /obj/item/clothing/shoes/marine/knife(src)
+
+/obj/structure/closet/secure_closet/marine_personal/vai/platoon_commander
+	job = JOB_SO
+
+/obj/structure/closet/secure_closet/marine_personal/vai/platoon_commander/spawn_gear()
+	new /obj/item/clothing/under/colonist/workwear/vai(src)
+	new /obj/item/clothing/shoes/laceup(src)
+	new /obj/item/device/radio/headset/distress/contractor/cmd(src)
+	new /obj/item/clothing/suit/storage/jacket/marine/corporate/grey(src)
+
+// ==CANC== //
+
+/obj/structure/closet/secure_closet/marine_personal/canc/spawn_gear()
+	new /obj/item/clothing/under/marine/veteran/canc(src)
+	new /obj/item/device/radio/headset/almayer/marine/solardevils/canc(src)
+	new /obj/item/clothing/shoes/marine/upp/guard/canc(src)
+	new /obj/item/clothing/head/beret/cm/canc(src)
+	new /obj/item/clothing/accessory/ranks/canc/e2(src)
+
+/obj/structure/closet/secure_closet/marine_personal/canc/rifleman
+	job = JOB_SQUAD_MARINE
+
+/obj/structure/closet/secure_closet/marine_personal/canc/smartgunner
+	job = JOB_SQUAD_SMARTGUN
+
+/obj/structure/closet/secure_closet/marine_personal/canc/smartgunner/spawn_gear()
+	new /obj/item/clothing/under/marine/veteran/canc(src)
+	new /obj/item/device/radio/headset/almayer/marine/solardevils/canc(src)
+	new /obj/item/clothing/shoes/marine/upp/guard/canc(src)
+	new /obj/item/clothing/head/beret/cm/canc(src)
+	new /obj/item/clothing/accessory/ranks/canc/e3(src)
+
+/obj/structure/closet/secure_closet/marine_personal/canc/corpsman
+	job = JOB_SQUAD_MEDIC
+
+/obj/structure/closet/secure_closet/marine_personal/canc/corpsman/spawn_gear()
+	new /obj/item/clothing/under/marine/veteran/canc(src)
+	new /obj/item/device/radio/headset/almayer/marine/solardevils/canc(src)
+	new /obj/item/clothing/shoes/marine/upp/guard/canc(src)
+	new /obj/item/clothing/head/beret/cm/canc(src)
+	new /obj/item/clothing/accessory/ranks/canc/e4(src)
+
+/obj/structure/closet/secure_closet/marine_personal/canc/squad_leader
+	job = JOB_SQUAD_TEAM_LEADER
+
+/obj/structure/closet/secure_closet/marine_personal/canc/squad_leader/spawn_gear()
+	new /obj/item/clothing/under/marine/veteran/canc(src)
+	new /obj/item/device/radio/headset/almayer/marine/solardevils/canc(src)
+	new /obj/item/clothing/shoes/marine/upp/guard/canc(src)
+	new /obj/item/clothing/head/beret/cm/canc/leader(src)
+	new /obj/item/clothing/accessory/ranks/canc/e6(src)
+
+/obj/structure/closet/secure_closet/marine_personal/canc/platoon_leader
+	job = JOB_SQUAD_LEADER
+
+/obj/structure/closet/secure_closet/marine_personal/canc/platoon_leader/spawn_gear()
+	new /obj/item/clothing/under/marine/veteran/canc(src)
+	new /obj/item/device/radio/headset/almayer/marine/solardevils/canc(src)
+	new /obj/item/clothing/shoes/marine/upp/guard/canc(src)
+	new /obj/item/clothing/head/beret/cm/canc/leader(src)
+	new /obj/item/clothing/accessory/ranks/canc/e7(src)
+
+/obj/structure/closet/secure_closet/marine_personal/canc/rto
+	job = JOB_SQUAD_RTO
+
+/obj/structure/closet/secure_closet/marine_personal/canc/rto/spawn_gear()
+	new /obj/item/clothing/under/marine/veteran/canc(src)
+	new /obj/item/device/radio/headset/almayer/marine/solardevils/canc(src)
+	new /obj/item/clothing/shoes/marine/upp/guard/canc(src)
+	new /obj/item/clothing/head/beret/cm/canc(src)
+	new /obj/item/clothing/accessory/ranks/canc/e4(src)
+
 // ==WY PMC== //
 
 /obj/structure/closet/secure_closet/marine_personal/pmc/spawn_gear()

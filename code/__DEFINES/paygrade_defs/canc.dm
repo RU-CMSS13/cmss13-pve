@@ -22,8 +22,12 @@
 /// CA7,
 #define PAY_SHORT_CA7 "CA7"
 
-/// CA8,
-#define PAY_SHORT_CA8 "CA8"
+/// CO1,
+#define PAY_SHORT_CO1 "CO1"
+
+/// CO2,
+#define PAY_SHORT_CO2 "CO2"
+
 
 // CANC Brotherhood
 

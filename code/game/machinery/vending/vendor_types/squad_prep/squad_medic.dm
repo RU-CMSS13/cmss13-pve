@@ -218,6 +218,21 @@ GLOBAL_LIST_INIT(cm_vending_clothing_medic, list(
 		/obj/item/reagent_container/hypospray/autoinjector/adrenaline_concentrated,
 	)
 
+/obj/effect/essentials_set/medic/canc
+	spawned_gear_list = list(
+		/obj/item/storage/firstaid/softpack/adv/upp,
+		/obj/item/storage/firstaid/softpack/adv/upp,
+		/obj/item/storage/firstaid/softpack/synth/upp,
+		/obj/item/device/healthanalyzer/soul,
+		/obj/item/roller,
+		/obj/item/tool/surgery/surgical_line,
+		/obj/item/tool/surgery/synthgraft,
+		/obj/item/storage/firstaid/softpack/surgical/upp,
+		/obj/item/device/flashlight/pen,
+		/obj/item/reagent_container/hypospray/autoinjector/adrenaline_concentrated,
+		/obj/item/reagent_container/hypospray/autoinjector/adrenaline_concentrated,
+	)
+
 GLOBAL_LIST_INIT(cm_vending_clothing_upp_medic, list(
 		list("MEDICAL SET (MANDATORY)", 0, null, null, null),
 		list("Essential Medical Set", 0, /obj/effect/essentials_set/medic/upp, MARINE_CAN_BUY_ESSENTIALS, VENDOR_ITEM_MANDATORY),
@@ -427,4 +442,50 @@ GLOBAL_LIST_INIT(cm_vending_chemical_medic, list(
 	vendor_theme = VENDOR_THEME_COMPANY
 	vendor_role = list(JOB_TWE_RMC_MEDIC)
 
+/obj/structure/machinery/cm_vending/gear/medic_chemical/canc
+	name = "\improper ChiTech Squad Medical Chemical Rack"
+	req_access = list(ACCESS_CANC_MEDICAL)
+	vendor_theme = VENDOR_THEME_UPP
+
 //abra huyabra
+
+/obj/structure/machinery/cm_vending/clothing/medic/canc
+	name = "\improper ChiTech Squad Medical Equipment Rack"
+	desc = "An automated rack hooked up to a colossal storage of commando medics standard-issue equipment."
+	icon_state = "upp_gear"
+	req_access = list(ACCESS_CANC_MEDICAL)
+	vendor_role = list(JOB_SQUAD_MEDIC)
+	vendor_theme = VENDOR_THEME_UPP
+
+/obj/structure/machinery/cm_vending/clothing/medic/canc/get_listed_products(mob/user)
+	return GLOB.cm_vending_clothing_canc_medic
+
+GLOBAL_LIST_INIT(cm_vending_clothing_canc_medic, list(
+		list("MEDICAL SET (MANDATORY)", 0, null, null, null),
+		list("Essential Medical Set", 0, /obj/effect/essentials_set/medic/canc, MARINE_CAN_BUY_ESSENTIALS, VENDOR_ITEM_MANDATORY),
+
+		list("OVERWATCH & HUD EQUIPMENT (MANDATORY)", 0, null, null, null),
+		list("Type 67 Battle Medic sight", 0, /obj/item/clothing/glasses/night/medhud/no_nvg/canc, MARINE_CAN_BUY_GLASSES, VENDOR_ITEM_REGULAR),
+
+		list("BACKPACK (CHOOSE 1)", 0, null, null, null),
+		list("Medical Backpack", 0, /obj/item/storage/backpack/marine/upp/medic, MARINE_CAN_BUY_BACKPACK, VENDOR_ITEM_RECOMMENDED),
+		list("Medical Satchel", 0, /obj/item/storage/backpack/lightpack/upp, MARINE_CAN_BUY_BACKPACK, VENDOR_ITEM_REGULAR),
+
+		list("BELT (CHOOSE 1)", 0, null, null, null),
+		list("Type 41 Lifesaver Bag (Full)", 0, /obj/item/storage/belt/medical/lifesaver/upp/full, MARINE_CAN_BUY_BELT, VENDOR_ITEM_RECOMMENDED),
+		list("Type 41 Medical Storage Rig (Full)", 0, /obj/item/storage/belt/medical/upp/full, MARINE_CAN_BUY_BELT, VENDOR_ITEM_REGULAR),
+
+		list("POUCHES (CHOOSE 2)", 0, null, null, null),
+		list("Autoinjector Pouch", 0, /obj/item/storage/pouch/autoinjector, MARINE_CAN_BUY_POUCH, VENDOR_ITEM_REGULAR),
+		list("Medical Kit Pouch", 0, /obj/item/storage/pouch/medkit, MARINE_CAN_BUY_POUCH, VENDOR_ITEM_RECOMMENDED),
+		list("Pressurized Reagent Canister Pouch (Bicaridine)", 0, /obj/item/storage/pouch/pressurized_reagent_canister/bicaridine, MARINE_CAN_BUY_POUCH, VENDOR_ITEM_RECOMMENDED),
+		list("Pressurized Reagent Canister Pouch (Kelotane)", 0, /obj/item/storage/pouch/pressurized_reagent_canister/kelotane, MARINE_CAN_BUY_POUCH, VENDOR_ITEM_RECOMMENDED),
+		list("Pressurized Reagent Canister Pouch (Tricordrazine)", 0, /obj/item/storage/pouch/pressurized_reagent_canister/tricordrazine, MARINE_CAN_BUY_POUCH, VENDOR_ITEM_RECOMMENDED),
+		list("Vial Pouch (Full)", 0, /obj/item/storage/pouch/vials/full, MARINE_CAN_BUY_POUCH, VENDOR_ITEM_REGULAR),
+
+		list("ACCESSORIES (CHOOSE 1)", 0, null, null, null),
+		list("Drop Pouch", 0, /obj/item/clothing/accessory/storage/droppouch/upp, MARINE_CAN_BUY_ACCESSORY, VENDOR_ITEM_REGULAR),
+		list("Small Pouch", 0, /obj/item/clothing/accessory/storage/smallpouch/upp, MARINE_CAN_BUY_ACCESSORY, VENDOR_ITEM_REGULAR),
+		list("Shoulder Holster", 0, /obj/item/clothing/accessory/storage/holster, MARINE_CAN_BUY_ACCESSORY, VENDOR_ITEM_REGULAR),
+		list("Webbing", 0, /obj/item/clothing/accessory/storage/webbing, MARINE_CAN_BUY_ACCESSORY, VENDOR_ITEM_REGULAR),
+	))
