@@ -589,3 +589,15 @@
 
 /obj/item/clothing/accessory/ranks/canc/e5
 	rank_short = PAY_SHORT_CA5
+
+/obj/item/clothing/accessory/ranks/canc/e6
+	rank_short = PAY_SHORT_CA6
+
+/obj/item/clothing/accessory/ranks/canc/e7
+	rank_short = PAY_SHORT_CA7
+
+/obj/item/clothing/accessory/ranks/canc/o1
+	rank_short = PAY_SHORT_CO1
+
+/obj/item/clothing/accessory/ranks/canc/o2
+	rank_short = PAY_SHORT_CO2

@@ -25,6 +25,8 @@
 #define SQUAD_LRRP "Snake Eaters"
 #define SQUAD_LRRP_2 "Ocelot Grapplers"
 #define SQUAD_SISSI "Fox Stalkers"
+#define SQUAD_VAI "Desert Rats"
+#define SQUAD_CANC "Yinglong Reapers"
 
 // Job name defines
 #define JOB_SQUAD_MARINE "Rifleman"
@@ -334,6 +336,21 @@ GLOBAL_LIST_INIT(job_command_roles, JOB_COMMAND_ROLES_LIST)
 #define JOB_PMCPLAT_SMALL_STANDARD "Strike Tactical Unit"
 #define JOB_PMCPLAT_SMALL_MEDIC "Strike Medical Specialist"
 
+//-------- VAI PLATOON --------//
+#define JOB_VAIPLAT_OW "Coordinator"
+#define JOB_VAIPLAY_LEADER "Operations Leader"
+#define JOB_VAIPLAT_FTL "Team Leader"
+#define JOB_VAIPLAT_SG "Automatic Rifleman"
+#define JOB_VAIPLAT_STANDARD "Contractor"
+#define JOB_VAIPLAT_MEDIC "Medical Specialist"
+
+//-------- CANC PLATOON --------//
+#define JOB_SQUAD_LEADER_CANC "Operative Commander"
+#define JOB_SQUAD_TEAM_LEADER_CANC "Assistant Operative Commander"
+#define JOB_SQUAD_RTO_CANC "Radio Transmissions Operator"
+#define JOB_SQUAD_SMARTGUN_CANC "Heavy Weapons Operator"
+#define JOB_SQUAD_MARINE_CANC "Operative"
+#define JOB_SQUAD_MEDIC_CANC "Operative Combat Medic"
 
 //-------- Con-Amalagated --------//
 

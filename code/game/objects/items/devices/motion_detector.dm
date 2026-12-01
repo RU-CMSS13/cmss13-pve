@@ -382,5 +382,12 @@
 	desc = "A military grade, hand-held motion detection device that can penetrate most anything and has an approximate range of 28 meters. Can also be utilized to scan vehicle interiors. This one is programmed to operate with RMC IFF."
 	iff_signal = FACTION_TWE
 
+/obj/item/device/motiondetector/hacked/canc
+	name = "JZ-61 motion detector"
+	desc = "A military-grade, handheld motion detection device developed for use by the People's of CANC. Designed to detect movement through most conventional obstacles, it has an approximate detection range of 28 meters and can also be used to scan vehicle interiors. This unit is configured to operate with PLA military IFF systems."
+	icon_state = "detector"
+	item_state = "upp_motion_detector"
+	iff_signal = FACTION_CANC
+
 #undef MOTION_DETECTOR_RANGE_LONG
 #undef MOTION_DETECTOR_RANGE_SHORT

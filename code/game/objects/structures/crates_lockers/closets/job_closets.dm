@@ -153,15 +153,6 @@
 	new /obj/item/clothing/accessory/storage/webbing/m56(src)
 	new /obj/item/clothing/accessory/storage/webbing/m56/grenade(src)
 
-/obj/structure/closet/cryo/Initialize()
-	. = ..()
-	new /obj/item/clothing/under/marine(src)
-	new /obj/item/clothing/under/marine(src)
-	new /obj/item/clothing/shoes/marine/knife(src)
-	new /obj/item/clothing/shoes/marine/knife(src)
-	new /obj/item/device/radio/headset/almayer/marine(src)
-	new /obj/item/device/radio/headset/almayer/marine(src)
-	new /obj/item/clothing/glasses/night/m56_goggles/no_nightvision(src)
 
 /obj/structure/closet/secure_closet/rmc_troop_sergeant
 	name = "troop sergeant locker"
@@ -198,3 +189,88 @@
 	new /obj/item/ammo_magazine/smartgun/holo_targeting(src)
 	new /obj/item/ammo_magazine/smartgun/holo_targeting(src)
 	new /obj/item/clothing/glasses/night/m56_goggles/rmc(src)
+
+/obj/structure/closet/secure_closet/vai/platoon_sergeant
+	name = "section sergeant locker"
+	desc = "A secure storage unit for the section sergeant."
+	req_one_access = list(ACCESS_VAI_LEADER)
+
+/obj/structure/closet/secure_closet/vai/platoon_sergeant/Initialize()
+	. = ..()
+	new /obj/item/clothing/head/helmet/marine/leader(src)
+	new /obj/item/device/binoculars/range/designator/sergeant(src)
+	new /obj/item/device/whistle(src)
+
+/obj/structure/closet/secure_closet/job_locker/vai_smartgunner
+	name = "Automatic Rifleman locker"
+	req_access = list(ACCESS_VAI_GUNNER)
+var/claimed = FALSE
+var/role_lock = TRUE
+
+/obj/structure/closet/secure_closet/job_locker/vai_smartgunner/togglelock(mob/living/user)
+	if(!allowed(user))
+		to_chat(user, SPAN_WARNING("You do not have access to the contents of the locker."))
+		return
+	if(claimed)
+		return ..()
+	if(role_lock && ishuman(user))
+		var/mob/living/carbon/human/human = user
+		var/obj/item/card/id/card = human.get_idcard()
+		if(card)
+			if(human.job != "Automatic Rifleman")
+				to_chat(user, SPAN_WARNING("You aren't the right occupation for this locker."))
+				return
+			equipment_giver(user)
+		else if(!role_lock && ishuman(user))
+			equipment_giver(user)
+
+/obj/structure/closet/secure_closet/job_locker/vai_smartgunner/proc/equipment_giver(mob/living/user)
+	var/static/list/spec_equipment_list = list(
+		"Smartgun kit" = /obj/item/storage/box/vai_m56_system,
+		"LMG kit" = /obj/item/storage/box/guncase/heavy/hpr/vai,
+		)
+
+	var/chosen_kit = tgui_input_list(user, "Equipment Selection", "Select your equipment", spec_equipment_list)
+
+	if(!chosen_kit)
+		to_chat(user, SPAN_WARNING("You decide to think on it."))
+		return
+
+	if(claimed)
+		to_chat(user, SPAN_WARNING("You already got a kit!"))
+		return
+
+	chosen_kit = spec_equipment_list[chosen_kit]
+	claimed = TRUE
+	new chosen_kit(src)
+
+/obj/structure/closet/secure_closet/job_locker/vai_smartgunner/ft1
+	name = "fireteam one Automatic Rifleman locker"
+	req_access = list(ACCESS_VAI_GUNNER, ACCESS_VAI_SQUAD_ONE)
+
+/obj/structure/closet/secure_closet/job_locker/vai_smartgunner/ft2
+	name = "fireteam two Automatic Rifleman locker"
+	req_access = list(ACCESS_VAI_GUNNER, ACCESS_VAI_SQUAD_TWO)
+
+/obj/structure/closet/secure_closet/platoon_sergeant_forecon_canc
+	name = "operative commander locker"
+	desc = "A secure storage unit for the operative commander."
+	req_one_access = list(ACCESS_CANC_LEADER)
+
+/obj/structure/closet/secure_closet/platoon_sergeant_forecon_canc/Initialize()
+	. = ..()
+	new /obj/item/device/binoculars/range/designator/upp(src)
+	new /obj/item/device/whistle(src)
+	new /obj/item/clothing/head/cmcap/upp/peaked/canc(src)
+	new /obj/item/clothing/head/beret/cm/canc/leader(src)
+
+/obj/structure/closet/secure_closet/squad_sergeant_forecon_canc
+	name = "assistant operative commander locker"
+	desc = "A secure storage unit for an assistant operative commander."
+	req_one_access = list(ACCESS_CANC_TL)
+
+/obj/structure/closet/secure_closet/squad_sergeant_forecon_canc/Initialize()
+	. = ..()
+	new /obj/item/device/binoculars/range/designator/upp(src)
+	new /obj/item/device/whistle(src)
+	new /obj/item/clothing/head/beret/cm/canc/leader(src)

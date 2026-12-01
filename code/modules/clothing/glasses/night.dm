@@ -75,6 +75,14 @@
 	vision_flags = 0
 	lighting_alpha = 255
 
+/obj/item/clothing/glasses/night/medhud/no_nvg/canc
+	name = "\improper Type 67 Battle Medic sight"
+	desc = "A headset and biomonitor readout system. Allows the ability to view the biofunction monitor readouts of other marines and linking to the Command & Control network. Click it to toggle."
+	hud_type = list(MOB_HUD_FACTION_MARINE, MOB_HUD_FACTION_ARMY, MOB_HUD_FACTION_NAVY, MOB_HUD_MEDICAL_ADVANCED) // Need to redefine or it won't work
+	darkness_view = 0
+	vision_flags = 0
+	lighting_alpha = 255
+
 /obj/item/clothing/glasses/night/ghillie_goggles
 	name = "\improper BiMex M3 day/night goggles"
 	desc = "A set of enhanced-vision goggles often issued to the marksman of USCM scout-sniper teams. Allows highlighted imaging of surroundings. Click it to toggle."

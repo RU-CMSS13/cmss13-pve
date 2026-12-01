@@ -123,6 +123,26 @@ OverrideTimelock(/datum/job/marine/leader, list(
 	squad = SQUAD_LRRP
 	job = /datum/job/marine/leader/ai/forecon
 
+/datum/job/marine/leader/ai/vai
+	title = JOB_VAIPLAY_LEADER
+	gear_preset = /datum/equipment_preset/uscm/vai/sl
+	job_options = null
+
+/obj/effect/landmark/start/marine/leader/vai
+	name = JOB_VAIPLAY_LEADER
+	squad = SQUAD_VAI
+	job = /datum/job/marine/leader/ai/vai
+
+/datum/job/marine/leader/ai/canc
+	title = JOB_SQUAD_LEADER_CANC
+	gear_preset = /datum/equipment_preset/uscm/leader/canc_player
+	job_options = null
+
+/obj/effect/landmark/start/marine/leader/canc
+	name = JOB_SQUAD_LEADER_CANC
+	squad = SQUAD_CANC
+	job = /datum/job/marine/leader/ai/canc
+
 //-- RMC Platoon --//
 // Second-in-command under LT, handles the mortar calls //
 /datum/job/marine/leader/ai/rmc

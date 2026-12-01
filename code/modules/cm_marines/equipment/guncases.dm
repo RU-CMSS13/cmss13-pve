@@ -591,6 +591,50 @@
 	new /obj/item/ammo_magazine/hpr_box/recon(src)
 	new /obj/item/ammo_magazine/hpr_box/recon(src)
 
+/obj/item/storage/box/guncase/heavy/hpr/vai
+	storage_slots = 7
+
+/obj/item/storage/box/guncase/heavy/hpr/vai/fill_preset_inventory()
+	new /obj/item/weapon/gun/rifle/lmg(src)
+	new /obj/item/ammo_magazine/hpr_box/ap(src)
+	new /obj/item/ammo_magazine/hpr_box/holo_target(src)
+	new /obj/item/ammo_magazine/hpr_box/holo_target(src)
+	new /obj/item/ammo_magazine/hpr_box(src)
+	new /obj/item/ammo_magazine/hpr_box(src)
+	new /obj/item/ammo_magazine/hpr_box(src)
+
+/obj/item/storage/box/vai_m56_system
+	name = "\improper M56 smartgun system case"
+	desc = "A large case containing an M56A2 Smartgun, M56 combat harness, head mounted sight and powerpack.\nDrag this sprite into you to open it up! NOTE: You cannot put items back inside this case."
+	w_class = SIZE_HUGE
+	storage_slots = 11
+	slowdown = 1
+	can_hold = list() //Nada. Once you take the stuff out it doesn't fit back in.
+	foldable = null
+
+/obj/item/storage/box/vai_m56_system/Initialize()
+	. = ..()
+	new /obj/item/weapon/gun/smartgun/empty(src)
+	new /obj/item/smartgun_battery(src)
+	new /obj/item/clothing/suit/marine/smartgunner(src)
+	new /obj/item/storage/belt/gun/smartgunner/garrow(src)
+	new /obj/item/ammo_magazine/smartgun(src)
+	new /obj/item/ammo_magazine/smartgun(src)
+	new /obj/item/ammo_magazine/smartgun(src)
+	new /obj/item/clothing/glasses/night/m56_goggles/no_nightvision(src)
+	new /obj/item/storage/large_holster/machete/smartgunner/full(src)
+	new /obj/item/clothing/accessory/storage/webbing/m56(src)
+	new /obj/item/clothing/accessory/storage/webbing/m56/grenade(src)
+	update_icon()
+
+/obj/item/storage/box/vai_m56_system/update_icon()
+	LAZYCLEARLIST(overlays)
+	if(length(contents))
+		icon_state = "kit_case"
+		overlays += image(icon, "smartgun")
+	else
+		icon_state = "kit_case_e"
+
 /obj/item/storage/box/guncase/heavy/rmcsmg
 	name = "\improper L6A2 SMG CQWS case"
 	desc = "A heavy case for storing an L6A2 Close-Quarters-Weapon-System, along with several magazines of squad-head ammunition for it."
@@ -669,6 +713,18 @@
 	new /obj/item/device/motiondetector/hacked/pmc(src)
 	new /obj/item/device/motiondetector/hacked/pmc(src)
 
+/obj/item/storage/box/guncase/heavy/motiondetectors/contractors
+	name = "\improper motion detectors case"
+	desc = "A case containing four individual handheld motion detectors."
+	icon_state = "mdcase"
+	storage_slots = 4
+	can_hold = list(/obj/item/device/motiondetector/hacked/contractor)
+
+/obj/item/storage/box/guncase/heavy/motiondetectors/contractors/fill_preset_inventory()
+	new /obj/item/device/motiondetector/hacked/contractor(src)
+	new /obj/item/device/motiondetector/hacked/contractor(src)
+	new /obj/item/device/motiondetector/hacked/contractor(src)
+	new /obj/item/device/motiondetector/hacked/contractor(src)
 
 /obj/item/storage/box/guncase/heavy/motiondetectors/upp
 	name = "\improper motion detectors case"
@@ -708,6 +764,15 @@
 		source_image.pixel_x = 18
 		overlays += source_image
 
+/obj/item/storage/box/guncase/heavy/motiondetectors/upp/canc
+	name = "\improper motion detectors case"
+	desc = "A case containing four individual handheld motion detectors."
+
+/obj/item/storage/box/guncase/heavy/motiondetectors/upp/canc/fill_preset_inventory()
+	new /obj/item/device/motiondetector/hacked/canc(src)
+	new /obj/item/device/motiondetector/hacked/canc(src)
+	new /obj/item/device/motiondetector/hacked/canc(src)
+	new /obj/item/device/motiondetector/hacked/canc(src)
 
 /obj/item/storage/box/guncase/heavy/motiondetectors/rmc
 	name = "\improper motion detectors case"

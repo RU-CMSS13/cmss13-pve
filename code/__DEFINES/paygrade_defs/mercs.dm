@@ -44,6 +44,9 @@
 /// VAI-L, Team Leader
 #define PAY_SHORT_VAI_L "VAI-L"
 
+/// VAI-CRD, Coordinator
+#define PAY_SHORT_VAI_C "VAI-CRD"
+
 // BLACK DRAGOONS COMPANY LTD.
 /// BD-SY, Synthetic
 #define PAY_SHORT_BD_SY "BD-SY"

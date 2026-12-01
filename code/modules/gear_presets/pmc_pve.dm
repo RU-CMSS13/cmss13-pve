@@ -49,3 +49,54 @@
 	assignment = JOB_PMCPLAT_MEDIC
 	rank = JOB_SQUAD_MEDIC
 	skills = /datum/skills/combat_medic_pve
+
+// ------------- VAI PLATOON ------------- //
+
+/datum/equipment_preset/uscm/vai
+	name = "Contractor"
+	paygrades = list("VAI-CTR" = JOB_PLAYTIME_TIER_0)
+	role_comm_title = "CTR"
+	access = list(ACCESS_VAI_GENERAL)
+	faction_group = FACTION_CONTRACTOR
+	faction = FACTION_CONTRACTOR
+	idtype = /obj/item/card/id/dogtag
+	assignment = JOB_VAIPLAT_STANDARD
+	rank = JOB_SQUAD_MARINE
+	flags = EQUIPMENT_PRESET_START_OF_ROUND|EQUIPMENT_PRESET_MARINE
+	skills = /datum/skills/pfc
+
+/datum/equipment_preset/uscm/vai/sl
+	name = "Operations Leader"
+	paygrades = list("VAI-FOL" = JOB_PLAYTIME_TIER_0)
+	role_comm_title = "OpLead"
+	access = list(ACCESS_VAI_GENERAL, ACCESS_VAI_SENIOR_LEAD, ACCESS_VAI_ARMORY, ACCESS_VAI_LEADER, ACCESS_VAI_FLIGHT, ACCESS_VAI_ENGINEERING)
+	assignment = JOB_VAIPLAY_LEADER
+	rank = JOB_SQUAD_LEADER
+	skills = /datum/skills/SL
+
+/datum/equipment_preset/uscm/vai/tl
+	name = "Team Leader"
+	paygrades = list("VAI-TL" = JOB_PLAYTIME_TIER_0)
+	role_comm_title = "TL"
+	access = list(ACCESS_VAI_GENERAL, ACCESS_VAI_TL, ACCESS_VAI_ENGINEERING)
+	assignment = JOB_VAIPLAT_FTL
+	rank = JOB_SQUAD_TEAM_LEADER
+	skills = /datum/skills/tl
+
+/datum/equipment_preset/uscm/vai/sg
+	name = "Automatic Rifleman"
+	paygrades = list("VAI-AR" = JOB_PLAYTIME_TIER_0)
+	role_comm_title = "AR"
+	access = list(ACCESS_VAI_GENERAL, ACCESS_VAI_GUNNER)
+	assignment = JOB_VAIPLAT_SG
+	rank = JOB_SQUAD_SMARTGUN
+	skills = /datum/skills/smartgunner
+
+/datum/equipment_preset/uscm/vai/med
+	name = "Medical Specialist"
+	paygrades = list("VAI-MS" = JOB_PLAYTIME_TIER_0)
+	role_comm_title = "MS"
+	access = list(ACCESS_VAI_GENERAL, ACCESS_VAI_MEDICAL)
+	assignment = JOB_VAIPLAT_MEDIC
+	rank = JOB_SQUAD_MEDIC
+	skills = /datum/skills/combat_medic_pve
