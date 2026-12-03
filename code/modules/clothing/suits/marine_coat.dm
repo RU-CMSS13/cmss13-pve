@@ -242,7 +242,7 @@
 /obj/item/clothing/suit/storage/jacket/marine/dress/m62_jacket
 	name = "m62 field jacket"
 	desc = "M62 field jacket was commissioned by the United States Congress during the Dog War to meet the demanding colonial conditions of the CANC colonies. Developed by ARMAT, the jacket was capable of withstanding the harsh colonial environment and proved far more comfortable than the standard-issue M118. It remained in service until the end of the war, at which point it was replaced by the standard Marine Corps jacket."
-	has_buttons = FALSE
+	has_buttons = TRUE
 	item_state = "m62_jacket"
 	icon_state = "m62_jacket"
 	valid_accessory_slots = list(ACCESSORY_SLOT_ARMBAND, ACCESSORY_SLOT_RANK, ACCESSORY_SLOT_MEDAL)
