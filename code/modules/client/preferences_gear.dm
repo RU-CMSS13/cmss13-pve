@@ -830,7 +830,7 @@ GLOBAL_LIST_EMPTY_TYPED(gear_datums_by_name, /datum/gear)
 
 /datum/gear/clothing/uscm/m62_jacket
 	display_name = "USCM M62 field jacket"
-	path = /obj/item/clothing/suit/storage/jacket/marine/dress/m62_jacket
+	path = /obj/item/clothing/suit/storage/jacket/marine/service/old
 
 /datum/gear/clothing/uscm/tanker_jacket
 	display_name = "USCM tanker jacket"
