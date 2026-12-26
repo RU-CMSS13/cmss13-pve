@@ -849,6 +849,10 @@ GLOBAL_LIST_EMPTY_TYPED(gear_datums_by_name, /datum/gear)
 	display_name = "M67 flak jacket (Green)"
 	path = /obj/item/clothing/accessory/flak/od
 
+/datum/gear/clothing/uscm/m62_jacket
+	display_name = "M62 field jacket"
+	path = /obj/item/clothing/suit/storage/jacket/marine/service/old
+
 /datum/gear/clothing/upp
 	allowed_origins = UPP_ORIGINS
 

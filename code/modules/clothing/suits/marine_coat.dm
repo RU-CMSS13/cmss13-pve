@@ -136,6 +136,19 @@
 	icon_state = "jacket_tanker"
 	initial_icon_state = "jacket_tanker"
 
+/obj/item/clothing/suit/storage/jacket/marine/service/old
+    name = "m62 field jacket"
+    desc = "M62 field jacket was commissioned by the United States Congress during the Dog War to meet the demanding colonial conditions of the CANC colonies. Developed by ARMAT, the jacket was capable of withstanding the harsh colonial environment and proved far more comfortable than the standard-issue M118. It remained in service until the end of the war, at which point it was replaced by the standard Marine Corps jacket."
+    has_buttons = TRUE
+    flags_atom = NO_SNOW_TYPE
+    icon_state = "m62_jacket"
+    initial_icon_state = "m62_jacket"
+    icon = 'icons/obj/items/clothing/suits/suits_by_faction/UA.dmi'
+    item_icons = list(
+    	 WEAR_JACKET = 'icons/mob/humans/onmob/clothing/suits/suits_by_faction/UA.dmi'
+    )
+
+
 /obj/item/clothing/suit/storage/jacket/marine/chef
 	name = "mess technician jacket"
 	desc = "Smells like vanilla. Signifies prestige and power, if a little flashy."
