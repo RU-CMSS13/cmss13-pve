@@ -2891,6 +2891,8 @@
 #include "modular\combat_skills\_combat_skills.dme"
 #include "modular\mining\_mining.dme"
 #include "modular\game_master\code\laptops.dm"
+#include "modular\game_master\code\game_master_phone.dm"
+#include "modular\game_master\code\mission_hub.dm"
 #include "modular\scene_visuals\door_light.dm"
 #include "modular\colony_fire\_colony_fire.dme"
 #include "modular\soft_drinks\bottles.dm"

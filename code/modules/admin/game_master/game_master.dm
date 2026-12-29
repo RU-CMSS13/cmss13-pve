@@ -51,6 +51,10 @@ GLOBAL_VAR_INIT(radio_communication_clarity, 100)
 #define RECORD_CREATE_CLICK_INTERCEPT_ACTION "record_create_click_intercept_action"
 
 
+#define HUB_TRADER_PLACE_ACTION "hub_trader_place_action"
+#define HUB_STASH_PLACE_ACTION "hub_stash_place_action"
+#define HUB_MISSION_CONSOLE_PLACE_ACTION "hub_mission_console_place_action"
+
 /datum/game_master
 
 	var/client/game_master_client
@@ -82,7 +86,7 @@ GLOBAL_VAR_INIT(radio_communication_clarity, 100)
 	tgui_interact(game_master_client.mob)
 
 	game_master_phone = new(null)
-	game_master_phone.AddComponent(/datum/component/phone/virtual, "Game Master", "white", "Company Command", null, PHONE_DND_ON, list(FACTION_MARINE, FACTION_COLONIST, FACTION_PMC, FACTION_TWE, FACTION_UPP), list(FACTION_MARINE, FACTION_COLONIST, FACTION_PMC, FACTION_TWE, FACTION_UPP), null, using_client)
+	game_master_phone.AddComponent(/datum/component/phone/virtual/game_master, "Game Master", "white", "Company Command", null, PHONE_DND_ON, list(FACTION_MARINE, FACTION_COLONIST, FACTION_PMC, FACTION_TWE, FACTION_UPP), list(FACTION_MARINE, FACTION_COLONIST, FACTION_PMC, FACTION_TWE, FACTION_UPP), null, using_client)
 
 	game_master_client.click_intercept = src
 
@@ -116,6 +120,9 @@ GLOBAL_VAR_INIT(radio_communication_clarity, 100)
 	// Record stuff
 	data["record_create_click_intercept"] = record_create_click_intercept
 
+	data["mission_queue"] = GLOB.hub_campaign_state.mission_queue.Copy()
+	data["current_hub_mission"] = GLOB.hub_campaign_state.current_hub_mission
+	data["group_stash_stock"] = GLOB.hub_campaign_state.get_group_stash_summary()
 	dima_bot_ui_data(data)
 	return data
 
@@ -192,6 +199,33 @@ GLOBAL_VAR_INIT(radio_communication_clarity, 100)
 			remove_objective(objective_atom)
 
 		//Communication Section
+		if("queue_hub_mission")
+			queue_hub_mission(ui.user)
+			return TRUE
+
+		if("remove_hub_mission")
+			remove_hub_mission(ui.user, params["mission_id"])
+			return TRUE
+
+		if("issue_group_stash_item")
+			issue_group_stash_item(ui.user, params["item_type"])
+			return TRUE
+
+		if("place_hub_trader")
+			reset_click_overrides()
+			current_click_intercept_action = HUB_TRADER_PLACE_ACTION
+			return TRUE
+
+		if("place_hub_stash")
+			reset_click_overrides()
+			current_click_intercept_action = HUB_STASH_PLACE_ACTION
+			return TRUE
+
+		if("place_hub_mission_console")
+			reset_click_overrides()
+			current_click_intercept_action = HUB_MISSION_CONSOLE_PLACE_ACTION
+			return TRUE
+
 		if("use_game_master_phone")
 			game_master_phone.attack_hand(ui.user)
 
@@ -240,6 +274,33 @@ GLOBAL_VAR_INIT(radio_communication_clarity, 100)
 		return TRUE
 
 	switch(current_click_intercept_action)
+		if(HUB_TRADER_PLACE_ACTION)
+			var/turf/place_turf = get_turf(object)
+			if(!place_turf || !can_manage_hub(user))
+				return TRUE
+			var/trader_type = get_hub_trader_type("Quartermaster")
+			if(!trader_type)
+				return TRUE
+			new trader_type(place_turf)
+			reset_click_overrides()
+			return TRUE
+
+		if(HUB_STASH_PLACE_ACTION)
+			var/turf/stash_turf = get_turf(object)
+			if(!stash_turf || !can_manage_hub(user))
+				return TRUE
+			new /obj/structure/closet/hub_persistent_stash(stash_turf)
+			reset_click_overrides()
+			return TRUE
+
+		if(HUB_MISSION_CONSOLE_PLACE_ACTION)
+			var/turf/console_turf = get_turf(object)
+			if(!console_turf || !can_manage_hub(user))
+				return TRUE
+			new /obj/structure/machinery/computer/hub_mission_console(console_turf)
+			reset_click_overrides()
+			return TRUE
+
 		if(OBJECTIVE_CLICK_INTERCEPT_ACTION)
 			var/turf/object_turf = get_turf(object)
 
