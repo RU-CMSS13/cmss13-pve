@@ -18,6 +18,10 @@ export const GameMaster = (props, context) => {
       <Window.Content scrollable>
         <Stack direction="column" grow>
           <GameMasterSpawningPanel />
+          <Section title="Ноутбуки задания">
+              <Button icon="database" onClick={() => act('place_gm_laptop', { kind: 'data' })}>С данными</Button>
+              <Button icon="laptop" onClick={() => act('place_gm_laptop', { kind: 'info' })}>Информационный</Button>
+          </Section>
           <DimaBotPanel />
           <DimaDaylightPanel />
 
