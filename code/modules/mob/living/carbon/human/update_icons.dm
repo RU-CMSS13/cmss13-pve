@@ -319,6 +319,7 @@ Applied by gun suicide and high impact bullet executions, removed by rejuvenate,
 	update_inv_shoes()
 	update_inv_s_store()
 	update_inv_wear_mask()
+	update_mouth() // SS220 EDIT: PR13148 mouth overlay.
 	update_inv_head()
 	update_inv_belt()
 	update_inv_back()
@@ -467,6 +468,7 @@ Applied by gun suicide and high impact bullet executions, removed by rejuvenate,
 #define MAX_HEAD_GARB_ITEMS 5
 
 /mob/living/carbon/human/update_inv_head()
+	update_mouth() // SS220 EDIT: PR13148 helmet mouth visibility.
 	remove_overlay(HEAD_LAYER)
 	remove_overlay(HEAD_SQUAD_LAYER)
 	for(var/i in HEAD_GARB_LAYER to (HEAD_GARB_LAYER + MAX_HEAD_GARB_ITEMS - 1))
@@ -645,6 +647,7 @@ Applied by gun suicide and high impact bullet executions, removed by rejuvenate,
 	refresh_gas_mask_condensation()
 	remove_overlay(FACEMASK_LAYER)
 	if(!wear_mask)
+		update_mouth()
 		return
 	if(client && hud_used && hud_used.hud_shown && hud_used.inventory_shown && hud_used.ui_datum)
 		client.add_to_screen(wear_mask)
@@ -655,6 +658,7 @@ Applied by gun suicide and high impact bullet executions, removed by rejuvenate,
 		I.layer = -FACEMASK_LAYER
 		overlays_standing[FACEMASK_LAYER] = I
 		apply_overlay(FACEMASK_LAYER)
+	update_mouth() // SS220 EDIT: PR13148 mask visibility.
 
 /mob/living/carbon/human/update_inv_back()
 	remove_overlay(BACK_LAYER)

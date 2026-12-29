@@ -118,6 +118,10 @@
 /// Dictates whether we appear as unknown.
 #define HIDEFACE (1<<11)
 
+// SS220 EDIT: moving-mouth clothing visibility from PR13148.
+#define HIDEMOUTHCLENCHED (1<<12)
+#define HIDEMOUTH (1<<13)
+
 
 //==========================================================================================
 

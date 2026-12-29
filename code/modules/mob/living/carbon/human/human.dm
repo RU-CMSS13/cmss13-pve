@@ -15,6 +15,7 @@
 		change_real_name(src, "unknown")
 	AddElement(/datum/element/strippable, GLOB.strippable_human_items, TYPE_PROC_REF(/mob/living/carbon/human, should_strip))
 	. = ..()
+	apply_mouth_visibility_to_viewers() // SS220 EDIT: PR13148 viewer preference.
 
 	prev_gender = gender // Debug for plural genders
 

@@ -27,7 +27,7 @@
 	body_temperature = 350
 
 	mob_flags = KNOWS_TECHNOLOGY
-	flags = IS_WHITELISTED|NO_BREATHE|NO_CLONE_LOSS|NO_BLOOD|NO_POISON|IS_SYNTHETIC|NO_CHEM_METABOLIZATION|NO_NEURO|HAS_UNDERWEAR
+	flags = IS_WHITELISTED|NO_BREATHE|NO_CLONE_LOSS|NO_BLOOD|NO_POISON|IS_SYNTHETIC|NO_CHEM_METABOLIZATION|NO_NEURO|HAS_UNDERWEAR|HAS_MOUTH // SS220 EDIT: PR13148.
 
 	blood_color = BLOOD_COLOR_SYNTHETIC
 
@@ -58,6 +58,7 @@
 	return COMPONENT_NO_IMPREGNATE
 
 /datum/species/synthetic/gen_one
+	flags = parent_type::flags & ~HAS_MOUTH // SS220 EDIT: PR13148 first-generation face has no mouth art.
 	name = SYNTH_GEN_ONE
 	uses_skin_color = FALSE
 	special_body_types = FALSE

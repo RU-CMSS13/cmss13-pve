@@ -45,6 +45,8 @@
 
 	//updating atom HUD
 	refresh_huds()
+	if(client?.prefs && !client.prefs.show_mouths)
+		client.execute_moving_mouth_setting(FALSE) // SS220 EDIT: PR13148 viewer preference.
 
 	if(isnewplayer(src))
 		check_event_info()

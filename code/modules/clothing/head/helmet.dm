@@ -170,7 +170,7 @@
 	icon_state = "gladiator"
 	item_state = "gladiator"
 	flags_inventory = COVEREYES|BLOCKSHARPOBJ
-	flags_inv_hide = HIDEMASK|HIDEEARS|HIDEEYES|HIDEALLHAIR
+	flags_inv_hide = HIDEMASK|HIDEEARS|HIDEEYES|HIDEALLHAIR|HIDEMOUTH // SS220 EDIT: PR13148 mouth visibility.
 	siemens_coefficient = 1
 	armor_melee = CLOTHING_ARMOR_MEDIUM
 	armor_bullet = CLOTHING_ARMOR_LOW
@@ -1140,6 +1140,7 @@ GLOBAL_LIST_INIT(allowed_helmet_items, list(
 //=======================================================================\\
 
 /obj/item/clothing/head/helmet/marine/veteran/pmc/enclosed
+	flags_inv_hide = HIDEEARS|HIDEEYES|HIDEFACE|HIDEMASK|HIDEALLHAIR|HIDEMOUTH // SS220 EDIT: PR13148.
 	flags_marine_helmet = ARMOR_LAMP_OVERLAY
 	light_color = LIGHT_COLOR_FLARE
 	light_power = 3
@@ -1292,7 +1293,7 @@ GLOBAL_LIST_INIT(allowed_helmet_items, list(
 	armor_bio = CLOTHING_ARMOR_VERYHIGHPLUS
 	armor_internaldamage = CLOTHING_ARMOR_HIGH
 	flags_inventory = COVEREYES|COVERMOUTH|BLOCKSHARPOBJ|BLOCKGASEFFECT|FULL_DECAP_PROTECTION|SPOREPROOF
-	flags_inv_hide = HIDEEARS|HIDEEYES|HIDEFACE|HIDEMASK|HIDEALLHAIR
+	flags_inv_hide = HIDEEARS|HIDEEYES|HIDEFACE|HIDEMASK|HIDEALLHAIR|HIDEMOUTH // SS220 EDIT: PR13148 mouth visibility.
 	flags_marine_helmet = HELMET_DAMAGE_OVERLAY
 	unacidable = TRUE
 	anti_hug = 100
@@ -1346,13 +1347,13 @@ GLOBAL_LIST_INIT(allowed_helmet_items, list(
 	if(deactivated)
 		flags_armor_protection &= ~(BODY_FLAG_FACE|BODY_FLAG_EYES)
 		flags_inventory &= ~(COVEREYES|COVERMOUTH|BLOCKSHARPOBJ)
-		flags_inv_hide &= ~(HIDEEARS|HIDEEYES|HIDEFACE)
+		flags_inv_hide &= ~(HIDEEARS|HIDEEYES|HIDEFACE|HIDEMOUTH) // SS220 EDIT: PR13148.
 		icon_state = "[initial(icon_state)]_on"
 		to_chat(usr, SPAN_NOTICE("You active integrated face armor plate."))
 	else
 		flags_armor_protection |= BODY_FLAG_FACE|BODY_FLAG_EYES
 		flags_inventory |= COVEREYES|COVERMOUTH|BLOCKSHARPOBJ|BLOCKGASEFFECT
-		flags_inv_hide |= HIDEEARS|HIDEEYES|HIDEFACE|HIDEMASK|HIDEALLHAIR
+		flags_inv_hide |= HIDEEARS|HIDEEYES|HIDEFACE|HIDEMASK|HIDEALLHAIR|HIDEMOUTH // SS220 EDIT: PR13148.
 		icon_state = initial(icon_state)
 		to_chat(usr, SPAN_NOTICE("You deactivate integrated face armor plate."))
 	deactivated = !deactivated

@@ -37,6 +37,7 @@
 	var/b_skin = 0
 
 	var/lip_style = null //no lipstick by default- arguably misleading, as it could be used for general makeup
+	var/m_style = "toothy" // SS220 EDIT: PR13148 moving mouth style.
 
 	var/age = 30 //Player's age (pure fluff)
 	var/b_type = "A+" //Player's bloodtype

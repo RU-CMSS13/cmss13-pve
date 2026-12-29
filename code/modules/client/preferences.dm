@@ -98,6 +98,11 @@ GLOBAL_LIST_INIT(bgstate_options, list(
 	var/predator_gender = MALE
 	var/predator_age = 100
 	var/predator_h_style = "Standard"
+	var/predator_mouth_enabled = TRUE // SS220 EDIT: separate from human style to avoid overwriting it.
+	var/predator_mandible_ur = TRUE // SS220 EDIT: PR13148 mandibles.
+	var/predator_mandible_ul = TRUE
+	var/predator_mandible_lr = TRUE
+	var/predator_mandible_ll = TRUE
 	var/predator_skin_color = "tan"
 	var/predator_use_legacy = "None"
 	var/predator_translator_type = "Modern"
@@ -145,6 +150,7 @@ GLOBAL_LIST_INIT(bgstate_options, list(
 	var/preferred_armor = "Random" //preferred armor type (from their primary prep vendor)
 
 	var/h_style = "Crewcut" //Hair type
+	var/m_style = "toothy" // SS220 EDIT: PR13148 moving mouth style.
 	var/r_hair = 0 //Hair color
 	var/g_hair = 0 //Hair color
 	var/b_hair = 0 //Hair color
@@ -222,6 +228,7 @@ GLOBAL_LIST_INIT(bgstate_options, list(
 	var/lang_chat_disabled = FALSE
 
 	var/show_permission_errors = TRUE
+	var/show_mouths = TRUE // SS220 EDIT: PR13148 visibility preference.
 
 	var/key_buf // A buffer for setting macro keybinds
 	var/list/key_mod_buf // A buffer for macro modifiers
@@ -388,6 +395,7 @@ GLOBAL_LIST_INIT(bgstate_options, list(
 			dat += "<div id='column2'>"
 			dat += "<h2><b><u>Hair and Eyes:</u></b></h2>"
 			dat += "<b>Hair:</b> [h_style]"
+			dat += "<br><b>Mouth:</b> <a href='byond://?_src_=prefs;preference=mouth;task=input'>[m_style]</a>" // SS220 EDIT: PR13148 style picker.
 			dat += " | "
 			dat += "<span class='square' style='background-color: #[num2hex(r_hair, 2)][num2hex(g_hair, 2)][num2hex(b_hair)];'></span>"
 			dat += "<br>"
@@ -546,6 +554,9 @@ GLOBAL_LIST_INIT(bgstate_options, list(
 				dat += "<b>Yautja Age:</b> <a href='byond://?_src_=prefs;preference=pred_age;task=input'><b>[predator_age]</b></a><br>"
 				dat += "<b>Yautja Quill Style:</b> <a href='byond://?_src_=prefs;preference=pred_hair;task=input'><b>[predator_h_style]</b></a><br>"
 				dat += "<b>Yautja Skin Color:</b> <a href='byond://?_src_=prefs;preference=pred_skin;task=input'><b>[predator_skin_color]</b></a><br>"
+				dat += "<b>Moving Mandibles:</b> <a href='byond://?_src_=prefs;preference=pred_mouth'>[predator_mouth_enabled ? "Shown" : "Hidden"]</a><br>" // SS220 EDIT: PR13148.
+				dat += "<b>Upper right:</b> <a href='byond://?_src_=prefs;preference=pred_mandible_ur'>[predator_mandible_ur ? "On" : "Off"]</a> | <b>Upper left:</b> <a href='byond://?_src_=prefs;preference=pred_mandible_ul'>[predator_mandible_ul ? "On" : "Off"]</a><br>"
+				dat += "<b>Lower right:</b> <a href='byond://?_src_=prefs;preference=pred_mandible_lr'>[predator_mandible_lr ? "On" : "Off"]</a> | <b>Lower left:</b> <a href='byond://?_src_=prefs;preference=pred_mandible_ll'>[predator_mandible_ll ? "On" : "Off"]</a><br>"
 				dat += "<b>Yautja Flavor Text:</b> <a href='byond://?_src_=prefs;preference=pred_flavor_text;task=input'><b>[TextPreview(predator_flavor_text, 15)]</b></a><br>"
 				dat += "<b>Yautja Whitelist Status:</b> <a href='byond://?_src_=prefs;preference=yautja_status;task=input'><b>[yautja_status]</b></a>"
 				dat += "</div>"
@@ -612,6 +623,7 @@ GLOBAL_LIST_INIT(bgstate_options, list(
 			dat += "<b>Ghost Spy Radio:</b> <a href='byond://?_src_=prefs;preference=ghost_spyradio'><b>[(toggles_chat & CHAT_LISTENINGBUG) ? "Hear" : "Silence"] listening devices</b></a><br>"
 			dat += "<b>Ghost Hivemind:</b> <a href='byond://?_src_=prefs;preference=ghost_hivemind'><b>[(toggles_chat & CHAT_GHOSTHIVEMIND) ? "Show Hivemind" : "Hide Hivemind"]</b></a><br>"
 			dat += "<b>Abovehead Chat:</b> <a href='byond://?_src_=prefs;preference=lang_chat_disabled'><b>[lang_chat_disabled ? "Hide" : "Show"]</b></a><br>"
+			dat += "<b>Moving Mouths:</b> <a href='byond://?_src_=prefs;preference=show_mouths'><b>[show_mouths ? "Show" : "Hide"]</b></a><br>" // SS220 EDIT: PR13148 viewer toggle.
 			dat += "<b>Abovehead Emotes:</b> <a href='byond://?_src_=prefs;preference=langchat_emotes'><b>[(toggles_langchat & LANGCHAT_SEE_EMOTES) ? "Show" : "Hide"]</b></a><br>"
 			dat += "</div>"
 
@@ -1548,6 +1560,22 @@ GLOBAL_LIST_INIT(bgstate_options, list(
 					hair_picker.tgui_interact(user)
 					return
 
+				if("mouth") // SS220 EDIT: PR13148 style picker.
+					var/new_mouth = tgui_input_list(user, "Choose your character's mouth:", "Character Preference", GLOB.mouth_styles_list)
+					if(new_mouth != null)
+						m_style = new_mouth
+
+				if("pred_mouth") // SS220 EDIT: PR13148 yautja controls.
+					predator_mouth_enabled = !predator_mouth_enabled
+				if("pred_mandible_ur")
+					predator_mandible_ur = !predator_mandible_ur
+				if("pred_mandible_ul")
+					predator_mandible_ul = !predator_mandible_ul
+				if("pred_mandible_lr")
+					predator_mandible_lr = !predator_mandible_lr
+				if("pred_mandible_ll")
+					predator_mandible_ll = !predator_mandible_ll
+
 				if("body")
 					body_picker.tgui_interact(user)
 					return
@@ -1856,6 +1884,10 @@ GLOBAL_LIST_INIT(bgstate_options, list(
 				if("lang_chat_disabled")
 					lang_chat_disabled = !lang_chat_disabled
 
+				if("show_mouths") // SS220 EDIT: PR13148 viewer toggle.
+					show_mouths = !show_mouths
+					user.client?.execute_moving_mouth_setting(show_mouths)
+
 				if("viewmacros")
 					macros.tgui_interact(usr)
 
@@ -2094,6 +2126,7 @@ GLOBAL_LIST_INIT(bgstate_options, list(
 
 	character.h_style = h_style
 	character.f_style = f_style
+	character.m_style = m_style
 
 	character.origin = origin
 	character.accent_prefix = GLOB.origins[origin].tag_icon // RU PVE ADDITION
@@ -2179,6 +2212,7 @@ GLOBAL_LIST_INIT(bgstate_options, list(
 
 	character.h_style = h_style
 	character.f_style = f_style
+	character.m_style = m_style
 
 	// Destroy/cyborgize organs
 

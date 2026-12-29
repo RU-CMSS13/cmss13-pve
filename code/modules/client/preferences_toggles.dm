@@ -268,6 +268,7 @@
 	set desc = "Toggles a specific toggleable preference"
 
 	var/list/pref_buttons = list(
+		"<a href='byond://?src=\ref[src];action=proccall;procpath=/client/proc/toggle_moving_mouths'>Toggle Moving Mouths</a><br>", // SS220 EDIT: PR13148.
 		"<a href='byond://?src=\ref[src];action=proccall;procpath=/client/proc/toggle_ignore_self'>Toggle the Ability to Hurt Yourself</a><br>",
 		"<a href='byond://?src=\ref[src];action=proccall;procpath=/client/proc/toggle_help_intent_safety'>Toggle Help Intent Safety</a><br>",
 		"<a href='byond://?src=\ref[src];action=proccall;procpath=/client/proc/toggle_auto_eject'>Toggle Guns Auto-Ejecting Magazines</a><br>",
