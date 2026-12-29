@@ -116,10 +116,14 @@ GLOBAL_VAR_INIT(radio_communication_clarity, 100)
 	// Record stuff
 	data["record_create_click_intercept"] = record_create_click_intercept
 
+	dima_bot_ui_data(data)
 	return data
 
 /datum/game_master/ui_act(action, list/params, datum/tgui/ui, datum/ui_state/state)
 	. = ..()
+
+	if(dima_bot_ui_action(action, params, ui.user))
+		return TRUE
 
 	switch(action)
 
@@ -227,6 +231,9 @@ GLOBAL_VAR_INIT(radio_communication_clarity, 100)
 		game_master_client.images |= override.behavior_image
 
 /datum/game_master/proc/InterceptClickOn(mob/user, params, atom/object)
+
+	if(dima_bot_click(user, params, object))
+		return TRUE
 
 	switch(current_click_intercept_action)
 		if(OBJECTIVE_CLICK_INTERCEPT_ACTION)
