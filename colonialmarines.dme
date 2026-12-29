@@ -2870,4 +2870,6 @@
 #include "modular\kissel\kissel.dm"
 #include "modular\mre_desserts\desserts.dm"
 #include "modular\hardcore_rescue\rescue.dm"
+#include "modular\blast_concussion\concussion.dm"
+#include "modular\blast_concussion\concussion_audio.dm"
 // END_INCLUDE
