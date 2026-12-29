@@ -2875,4 +2875,5 @@
 #include "modular\imp_storage\mounts.dm"
 #include "modular\imp_storage\imp_storage.dm"
 #include "modular\gas_mask_visor\gas_mask_visor.dm"
+#include "modular\synth_bracer\_synth_bracer.dme"
 // END_INCLUDE
