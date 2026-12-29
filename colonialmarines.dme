@@ -2872,4 +2872,7 @@
 #include "modular\hardcore_rescue\rescue.dm"
 #include "modular\blast_concussion\concussion.dm"
 #include "modular\blast_concussion\concussion_audio.dm"
+#include "modular\imp_storage\mounts.dm"
+#include "modular\imp_storage\imp_storage.dm"
+#include "modular\gas_mask_visor\gas_mask_visor.dm"
 // END_INCLUDE

@@ -642,6 +642,7 @@ Applied by gun suicide and high impact bullet executions, removed by rejuvenate,
 
 
 /mob/living/carbon/human/update_inv_wear_mask()
+	refresh_gas_mask_condensation()
 	remove_overlay(FACEMASK_LAYER)
 	if(!wear_mask)
 		return
