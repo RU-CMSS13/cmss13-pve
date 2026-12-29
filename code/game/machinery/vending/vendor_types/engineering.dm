@@ -188,6 +188,8 @@
 /obj/structure/machinery/cm_vending/sorted/tech/robotics/populate_product_list(scale)
 	listed_products = list(
 		list("EQUIPMENT", -1, null, null),
+		list("W-Y Synthetic Reset Key", 2, /obj/item/device/defibrillator/synthetic, VENDOR_ITEM_REGULAR),
+		list("Hyperdyne Synthetic Reset Key", 1, /obj/item/device/defibrillator/synthetic/hyperdyne, VENDOR_ITEM_REGULAR),
 		list("Labcoat", 2, /obj/item/clothing/suit/storage/labcoat, VENDOR_ITEM_REGULAR),
 		list("Medical Mask", 2, /obj/item/clothing/mask/breath/medical, VENDOR_ITEM_REGULAR),
 		list("Roboticist's Jumpsuit", 2, /obj/item/clothing/under/rank/roboticist, VENDOR_ITEM_REGULAR),

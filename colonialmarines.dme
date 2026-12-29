@@ -2876,4 +2876,5 @@
 #include "modular\imp_storage\imp_storage.dm"
 #include "modular\gas_mask_visor\gas_mask_visor.dm"
 #include "modular\synth_bracer\_synth_bracer.dme"
+#include "modular\hardcore_rescue\synthetic_keys\synthetic_keys.dm"
 // END_INCLUDE

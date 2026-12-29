@@ -230,6 +230,7 @@
 
 /obj/structure/machinery/cm_vending/sorted/uniform_supply/squad_prep/upp/populate_product_list(scale)
 	listed_products = list(
+		list("UPP Synthetic Reset Key", 2, /obj/item/device/defibrillator/synthetic/upp, VENDOR_ITEM_REGULAR),
 		list("STANDARD EQUIPMENT", -1, null, null, null),
 		list("Military Combat Boots", round(scale * 15), /obj/item/clothing/shoes/marine/upp, VENDOR_ITEM_REGULAR),
 		list("Naval Infantry Uniform", round(scale * 15), /obj/item/clothing/under/marine/veteran/upp, VENDOR_ITEM_REGULAR),
@@ -419,6 +420,7 @@
 
 /obj/structure/machinery/cm_vending/sorted/uniform_supply/squad_prep/pmc/populate_product_list(scale)
 	listed_products = list(
+		list("W-Y Synthetic Reset Key", 2, /obj/item/device/defibrillator/synthetic, VENDOR_ITEM_REGULAR),
 		list("STANDARD EQUIPMENT", -1, null, null, null),
 		list("Combat Boots", round(scale * 15), /obj/item/clothing/shoes/veteran/pmc/knife, VENDOR_ITEM_REGULAR),
 		list("PMC Uniform", round(scale * 15), /obj/item/clothing/under/marine/veteran/pmc, VENDOR_ITEM_REGULAR),

@@ -140,7 +140,11 @@
 		user.visible_message(SPAN_WARNING("[icon2html(src, viewers(src))] \The [src] buzzes: Paddles registering >100,000 ohms, Possible cause: Suit or Armor interfering."))
 		return
 
-	if((!H.check_tod() && !issynth(H))) //synthetic species have no expiration date
+	if(issynth(H))
+		to_chat(user, SPAN_WARNING("Use a synthetic reset key to reboot [H]."))
+		return FALSE
+
+	if(!H.check_tod())
 		user.visible_message(SPAN_WARNING("[icon2html(src, viewers(src))] \The [src] buzzes: Patient is braindead."))
 		return
 
