@@ -443,6 +443,28 @@
 	fire_intensity_resistance = 100
 	max_heat_protection_temperature = ARMOR_MAX_HEAT_PROT
 
+/obj/item/clothing/suit/marine/faction/upp/heavy/nostrip/super/equipped(mob/user, slot)
+	..()
+	if(slot != WEAR_JACKET)
+		return
+	RegisterSignal(user, COMSIG_LIVING_PREIGNITION, PROC_REF(fire_shield_is_on))
+	RegisterSignal(user, list(COMSIG_LIVING_FLAMER_CROSSED, COMSIG_LIVING_FLAMER_FLAMED), PROC_REF(flamer_fire_callback))
+	ADD_TRAIT(user, TRAIT_SUPER_STRONG, TRAIT_SOURCE_EQUIPMENT(WEAR_JACKET))
+
+/obj/item/clothing/suit/marine/faction/upp/heavy/nostrip/super/dropped(mob/user)
+	if(istype(user))
+		UnregisterSignal(user, list(COMSIG_LIVING_PREIGNITION, COMSIG_LIVING_FLAMER_CROSSED, COMSIG_LIVING_FLAMER_FLAMED))
+		REMOVE_TRAIT(user, TRAIT_SUPER_STRONG, TRAIT_SOURCE_EQUIPMENT(WEAR_JACKET))
+	..()
+
+/obj/item/clothing/suit/marine/faction/upp/heavy/nostrip/super/proc/fire_shield_is_on(mob/living/burning_mob)
+	SIGNAL_HANDLER
+	return COMPONENT_CANCEL_IGNITION
+
+/obj/item/clothing/suit/marine/faction/upp/heavy/nostrip/super/proc/flamer_fire_callback(mob/living/burning_mob, datum/reagent/fire_reagent)
+	SIGNAL_HANDLER
+	return COMPONENT_NO_IGNITE|COMPONENT_NO_BURN
+
 /obj/item/clothing/suit/marine/smartgunner/upp/heavy
 	name = "\improper 6B99-4 pattern UPP heavy assault armor"
 	desc = "An extreme sidegrade of 6B92 armor, with the intent to increase soldier's survivability as much, as possible. An ablative layers of composite armor weighting more than 100 pounds, supported by the servo-assisters in each limb, and powered by the baterries for 24 hours of estimated work. This model kept the advanced computery and wire placement for the work with heavy machineguns without making suit itself too much heavy for the use. An extreme heat and bulkiness tho are still an issue."

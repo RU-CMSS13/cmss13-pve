@@ -4,9 +4,16 @@
 /obj/item/weapon/gun/minigun
 	name = "\improper Ol' Painless"
 	desc = "An enormous multi-barreled rotating gatling gun. This thing will no doubt pack a punch."
-	icon = 'icons/obj/items/weapons/guns/guns_by_faction/event.dmi'
+	icon = 'icons/obj/items/weapons/guns/guns_by_faction/minigun.dmi'
 	icon_state = "painless"
 	item_state = "painless"
+	item_icons = list(
+		WEAR_BACK = 'icons/mob/humans/onmob/clothing/back/guns_by_type/minigun.dmi',
+		WEAR_J_STORE = 'icons/mob/humans/onmob/clothing/suit_storage/guns_by_type/minigun.dmi',
+		WEAR_L_HAND = 'icons/mob/humans/onmob/inhands/weapons/guns/minigun_lefthand.dmi',
+		WEAR_R_HAND = 'icons/mob/humans/onmob/inhands/weapons/guns/minigun_righthand.dmi'
+	)
+	inhand_x_dimension = 64
 	mouse_pointer = 'icons/effects/mouse_pointer/lmg_mouse.dmi'
 
 	fire_sound = 'sound/weapons/gun_minigun.ogg'
@@ -43,6 +50,33 @@
 	Integrated.flags_attach_features &= ~ATTACH_REMOVABLE
 	Integrated.Attach(src)
 	update_attachable(Integrated.slot)
+
+//Minigun heavy (only synths or mini-bosses can use it)
+/obj/item/weapon/gun/minigun/heavy
+	var/move_delay_addition = 1.5
+
+/obj/item/weapon/gun/minigun/heavy/able_to_fire(mob/living/user)
+	. = ..()
+	if(!. || !istype(user))
+		return FALSE
+	if(!HAS_TRAIT(user, TRAIT_SUPER_STRONG))
+		to_chat(user, SPAN_WARNING("This weapon is too heavy for me to fire!"))
+		return FALSE
+
+/obj/item/weapon/gun/minigun/heavy/pickup(mob/user)
+	. = ..()
+	if(!HAS_TRAIT(user, TRAIT_SUPER_STRONG))
+		to_chat(user, SPAN_HIGHDANGER("You barely manage to lift [src] above your knees. This thing will probably be useless to you."))
+		user.apply_effect(3, EYE_BLUR)
+		RegisterSignal(user, COMSIG_HUMAN_POST_MOVE_DELAY, PROC_REF(handle_movedelay))
+
+/obj/item/weapon/gun/minigun/heavy/proc/handle_movedelay(mob/living/M, list/movedata)
+	SIGNAL_HANDLER
+	movedata["move_delay"] += move_delay_addition
+
+/obj/item/weapon/gun/minigun/heavy/dropped(mob/user, silent)
+	. = ..()
+	UnregisterSignal(user, COMSIG_HUMAN_POST_MOVE_DELAY)
 
 //Minigun UPP
 /obj/item/weapon/gun/minigun/upp

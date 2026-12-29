@@ -341,6 +341,10 @@
 /obj/effect/decal/cleanable/dirt,
 /turf/open/floor/prison/sterile_white,
 /area/bosenmori/interior_glass/fitness)
+"ajd" = (
+/obj/structure/prop/rock/brown,
+/turf/open/shuttle/dropship/light_grey_single_wide_up_to_down,
+/area/bosenmori/mountain/unknown_level_temple)
 "ajh" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/structure/pipes/standard/simple/hidden/supply{
@@ -822,6 +826,17 @@
 /obj/structure/machinery/gibber,
 /turf/open/floor/prison/sterile_white,
 /area/bosenmori/interior_regular/kitchen)
+"aue" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "N";
+	pixel_y = -1
+	},
+/obj/effect/decal/warning_stripes{
+	icon_state = "S";
+	pixel_y = 2
+	},
+/turf/open/shuttle/dropship/medium_grey_single_wide_left_to_right,
+/area/bosenmori/mountain/unknown_level_temple)
 "auv" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/structure/surface/table/reinforced{
@@ -1012,6 +1027,17 @@
 /obj/structure/machinery/computer/arcade,
 /turf/open/floor/prison/floor_plate,
 /area/bosenmori/interior_glass/living)
+"azz" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/prison/floor_plate,
+/area/bosenmori/interior_heavy/Mai_ops)
 "azF" = (
 /obj/effect/decal/cleanable/dirt,
 /turf/open/floor/prison/floor_plate,
@@ -1272,6 +1298,11 @@
 	},
 /turf/open/floor/prison/floor_plate,
 /area/bosenmori/interior_heavy/Mai_sewer)
+"aGx" = (
+/turf/closed/shuttle/dropship3/tornado{
+	icon_state = "47"
+	},
+/area/bosenmori/mountain/unknown_level_temple)
 "aGB" = (
 /obj/structure/bed/chair/comfy/lime,
 /obj/effect/decal/cleanable/dirt,
@@ -1875,12 +1906,11 @@
 /turf/open/gm/river/desert/shallow_edge/southeast/no_overlay,
 /area/bosenmori/outside/river)
 "aXj" = (
-/obj/structure/stairs/perspective{
-	color = "#b29082";
-	icon_state = "p_stair_full";
-	dir = 4
+/obj/structure/platform/mineral/sandstone/runed{
+	dir = 8
 	},
-/turf/open/floor/kutjevo/tiles,
+/obj/effect/decal/cleanable/blood/squirt,
+/turf/open/gm/dirt2,
 /area/bosenmori/mountain/unknown_level_temple)
 "aXo" = (
 /obj/structure/prop/rock,
@@ -1929,9 +1959,9 @@
 /turf/open/auto_turf/sand/layer0,
 /area/bosenmori/outside/west_area)
 "baf" = (
-/obj/structure/prop/brazier/frame,
-/obj/effect/decal/cleanable/dirt,
-/turf/open/floor/kutjevo/multi_tiles,
+/obj/item/prop/rock,
+/obj/effect/decal/cleanable/blood/squirt,
+/turf/open/gm/dirt2,
 /area/bosenmori/mountain/unknown_level_temple)
 "baw" = (
 /obj/item/stack/sheet/aluminum{
@@ -2024,12 +2054,19 @@
 /turf/open/auto_turf/sand/layer0,
 /area/bosenmori/outside/filtration)
 "bdI" = (
-/obj/structure/machinery/light/small/blue{
-	light_color = "#dae2ff";
-	light_power = 0.25
+/obj/structure/blocker/forcefield/multitile_vehicles,
+/obj/structure/machinery/door/airlock/hatch/cockpit/three{
+	dir = 1;
+	locked = 1
 	},
-/turf/open/floor/strata/fake_wood,
-/area/bosenmori/interior_heavy/Mai_cargo)
+/turf/open/shuttle/dropship/medium_grey_single_wide_up_to_down,
+/area/bosenmori/mountain/unknown_level_temple)
+"bdL" = (
+/obj/structure/shuttle/part/tornado/transparent{
+	icon_state = "74"
+	},
+/turf/open/gm/dirt2,
+/area/bosenmori/mountain/unknown_level_temple)
 "bdS" = (
 /obj/structure/machinery/power/apc/power/north,
 /turf/open/floor/prison/floor_marked,
@@ -2233,6 +2270,12 @@
 	},
 /turf/open/floor/dark,
 /area/bosenmori/mountain/mining)
+"bia" = (
+/obj/structure/shuttle/part/tornado/transparent{
+	icon_state = "38"
+	},
+/turf/open/gm/dirt2,
+/area/bosenmori/mountain/unknown_level_temple)
 "bih" = (
 /obj/structure/surface/table{
 	color = "#8B7B5B"
@@ -2432,7 +2475,6 @@
 /obj/structure/surface/rack{
 	color = "#8B7B5B"
 	},
-/obj/item/device/motiondetector/intel,
 /turf/open/floor/interior/wood,
 /area/bosenmori/mountain/unknown_level_temple)
 "bmG" = (
@@ -2459,6 +2501,11 @@
 	},
 /turf/open/gm/dirt2,
 /area/bosenmori/mountain/unknown_level_caves)
+"bmZ" = (
+/turf/closed/shuttle/dropship3/transparent{
+	icon_state = "96"
+	},
+/area/bosenmori/mountain/unknown_level_temple)
 "bna" = (
 /turf/open/floor/prison/cell_stripe/west,
 /area/bosenmori/outside/east_area)
@@ -2486,6 +2533,16 @@
 	},
 /turf/open/auto_turf/sand/layer0,
 /area/bosenmori/outside/north_barrens)
+"bon" = (
+/obj/structure/blocker/invisible_wall,
+/obj/structure/machinery/computer/cameras/dropship/three,
+/obj/structure/prop/hybrisa/misc/blood/blood2,
+/obj/structure/prop/hybrisa/misc/blood/blood2{
+	pixel_x = 16;
+	pixel_y = -2
+	},
+/turf/open/shuttle/dropship/medium_grey_single_wide_up_to_down,
+/area/bosenmori/mountain/unknown_level_temple)
 "box" = (
 /obj/item/device/flashlight/lamp/tripod/grey,
 /turf/open/gm/dirt2,
@@ -3178,6 +3235,9 @@
 	color = "#ffe6e6"
 	},
 /obj/structure/machinery/faxmachine,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
 /turf/open/floor/prison/floor_plate,
 /area/bosenmori/interior_heavy/Mai_ops)
 "bIe" = (
@@ -3401,6 +3461,13 @@
 	},
 /turf/open/floor/prison/floor_plate,
 /area/bosenmori/interior_heavy/Mai_nexus)
+"bMR" = (
+/obj/structure/machinery/light/double{
+	dir = 4;
+	pixel_y = -5
+	},
+/turf/open/shuttle/dropship/medium_grey_single_wide_up_to_down,
+/area/bosenmori/mountain/unknown_level_temple)
 "bMW" = (
 /obj/structure/machinery/medical_pod/bodyscanner,
 /turf/open/floor/prison/bright_clean2,
@@ -4084,6 +4151,12 @@
 	},
 /turf/open/floor/plating/prison,
 /area/bosenmori/interior_heavy/Mai_cargo)
+"ciS" = (
+/obj/structure/shuttle/part/tornado/transparent{
+	icon_state = "20"
+	},
+/turf/open/gm/dirt2,
+/area/bosenmori/mountain/unknown_level_temple)
 "ciT" = (
 /obj/structure/machinery/power/apc/power/west,
 /turf/open/floor/plating,
@@ -4366,6 +4439,25 @@
 /obj/structure/flora/grass/desert,
 /turf/open/auto_turf/sand/layer1,
 /area/bosenmori/outside/west_barrens)
+"cpV" = (
+/obj/structure/prop/rock/brown{
+	pixel_x = 0;
+	pixel_y = 5
+	},
+/obj/structure/prop/rock{
+	pixel_x = -9;
+	pixel_y = -7
+	},
+/obj/structure/prop/rock{
+	pixel_x = -15;
+	pixel_y = 5
+	},
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/prison/floor_plate,
+/area/bosenmori/interior_heavy/Mai_ops)
 "cqn" = (
 /turf/open/floor/plating/plating_catwalk/shiva,
 /area/bosenmori/interior_regular/operations)
@@ -4502,11 +4594,11 @@
 /turf/open/auto_turf/sand/layer0,
 /area/bosenmori/outside/north_barrens)
 "cto" = (
-/obj/item/stack/sheet/animalhide/xeno/kinghide{
-	anchored = 1
-	},
-/turf/closed/wall/mineral/sandstone/runed,
-/area/bosenmori/mountain/unknown_level_temple)
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/prison/floor_plate,
+/area/bosenmori/interior_heavy/Mai_ops)
 "ctA" = (
 /obj/effect/decal/cleanable/generic,
 /turf/open/floor/prison/floor_plate,
@@ -4693,13 +4785,10 @@
 /obj/structure/surface/table/holotable{
 	color = "#424a50"
 	},
-/obj/item/clothing/head/fedora/light{
-	pixel_x = 1;
-	pixel_y = 7
-	},
-/obj/item/weapon/yautja/chain{
-	desc = "a long stretch of leather designed to strike using physics. Neat!";
-	name = "whip"
+/obj/item/storage/backpack/marine/satchel/rto/canc{
+	pixel_x = 0;
+	pixel_y = 10;
+	anchored = 1
 	},
 /turf/open/floor/interior/wood,
 /area/bosenmori/mountain/unknown_level_temple)
@@ -5638,6 +5727,14 @@
 /obj/effect/decal/cleanable/dirt,
 /turf/open/floor/almayer/plating,
 /area/bosenmori/mountain/field_post)
+"dch" = (
+/obj/structure/pipes/standard/simple/hidden/supply{
+	dir = 1
+	},
+/turf/closed/wall/rock{
+	color = "#967e73"
+	},
+/area/bosenmori/interior_heavy/Mai_cargo)
 "dcn" = (
 /obj/item/trash/candy,
 /turf/open/auto_turf/sand/layer1,
@@ -5966,8 +6063,8 @@
 /turf/open/auto_turf/sand/layer0,
 /area/bosenmori/outside/north_area)
 "dls" = (
-/obj/effect/decal/remains/xeno,
-/turf/open/floor/kutjevo/tiles,
+/obj/effect/decal/cleanable/blood,
+/turf/open/shuttle/dropship/light_grey_single_wide_up_to_down,
 /area/bosenmori/mountain/unknown_level_temple)
 "dlv" = (
 /obj/effect/decal/cleanable/dirt,
@@ -6224,6 +6321,12 @@
 /obj/effect/decal/cleanable/dirt,
 /turf/open/floor/sandstone/runed,
 /area/bosenmori/mountain/unknown_level_caves)
+"dqh" = (
+/obj/structure/shuttle/part/tornado/transparent{
+	icon_state = "22"
+	},
+/turf/open/gm/dirt2,
+/area/bosenmori/mountain/unknown_level_temple)
 "dql" = (
 /obj/structure/machinery/faxmachine,
 /obj/structure/surface/table/reinforced/prison{
@@ -6305,10 +6408,12 @@
 /turf/open/floor/prison/sterile_white,
 /area/bosenmori/interior_glass/hospital)
 "dtl" = (
+/obj/effect/decal/cleanable/generic,
 /obj/effect/decal/cleanable/dirt,
-/obj/effect/decal/remains/xeno,
-/turf/open/floor/kutjevo/tiles,
-/area/bosenmori/mountain/unknown_level_temple)
+/turf/closed/wall/rock{
+	color = "#967e73"
+	},
+/area/bosenmori/interior_heavy/Mai_hall)
 "dtm" = (
 /obj/item/weapon/yautja/combistick,
 /turf/open/floor/sandstone/runed,
@@ -6394,6 +6499,17 @@
 	},
 /turf/open/auto_turf/sand/layer1,
 /area/bosenmori/outside/west_barrens)
+"dwT" = (
+/obj/structure/shuttle/part/tornado/transparent{
+	icon_state = "40";
+	density = 0;
+	layer = 4.2
+	},
+/obj/structure/shuttle/part/tornado/transparent{
+	icon_state = "65"
+	},
+/turf/open/gm/dirt2,
+/area/bosenmori/mountain/unknown_level_temple)
 "dxv" = (
 /obj/structure/sign/nosmoking_1{
 	pixel_x = 25;
@@ -6569,13 +6685,7 @@
 /turf/open/void,
 /area/bosenmori/mountain/temple_under)
 "dBI" = (
-/obj/structure/surface/table/reinforced/prison{
-	color = "#6b675e"
-	},
-/obj/item/storage/medicomp/full{
-	anchored = 1
-	},
-/turf/open/floor/kutjevo/multi_tiles,
+/turf/open/shuttle/dropship/medium_grey_single_wide_up_to_down,
 /area/bosenmori/mountain/unknown_level_temple)
 "dCi" = (
 /obj/structure/largecrate/random/secure,
@@ -6600,13 +6710,8 @@
 /turf/open/floor/prison/sterile_white,
 /area/bosenmori/interior_heavy/Mai_research)
 "dCr" = (
-/obj/effect/decal/cleanable/dirt,
-/obj/item/weapon/gun/energy/yautja/plasma_caster{
-	desc = "A powerful, shoulder-mounted energy weapon. This one is damaged beyond use.";
-	name = "damaged plasma caster";
-	anchored = 1
-	},
-/turf/open/floor/kutjevo/multi_tiles,
+/obj/structure/prop/rock/black_ground,
+/turf/open/shuttle/dropship/medium_grey_single_wide_up_to_down,
 /area/bosenmori/mountain/unknown_level_temple)
 "dCx" = (
 /obj/structure/bed/chair{
@@ -6832,6 +6937,18 @@
 "dHG" = (
 /turf/open/desert/desert_shore/desert_shore1/north,
 /area/bosenmori/outside/river)
+"dHM" = (
+/obj/structure/bed/chair/dropship/passenger/folded{
+	pixel_y = 8;
+	buckling_y = 8
+	},
+/turf/open/shuttle/dropship/medium_grey_single_wide_up_to_down,
+/area/bosenmori/mountain/unknown_level_temple)
+"dIl" = (
+/turf/closed/shuttle/dropship3/tornado{
+	icon_state = "18"
+	},
+/area/bosenmori/mountain/unknown_level_temple)
 "dIp" = (
 /obj/structure/surface/table/reinforced{
 	dir = 1;
@@ -6865,11 +6982,23 @@
 	},
 /turf/open/floor/prison/floor_plate,
 /area/bosenmori/interior_heavy/Mai_hall)
+"dIx" = (
+/obj/structure/machinery/light/double{
+	dir = 8;
+	pixel_y = -5
+	},
+/obj/structure/bed/chair/dropship/passenger{
+	dir = 4
+	},
+/obj/effect/decal/cleanable/blood,
+/turf/open/shuttle/dropship/medium_grey_single_wide_up_to_down,
+/area/bosenmori/mountain/unknown_level_temple)
 "dIz" = (
 /obj/structure/inflatable,
 /obj/structure/platform_decoration/mineral/sandstone/runed{
 	dir = 4
 	},
+/obj/effect/decal/cleanable/blood/squirt,
 /turf/open/gm/dirt2,
 /area/bosenmori/mountain/unknown_level_temple)
 "dIF" = (
@@ -7397,6 +7526,9 @@
 /area/bosenmori/interior_glass/fitness)
 "dWP" = (
 /obj/structure/machinery/message_server,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
 /turf/open/floor/prison/floor_plate,
 /area/bosenmori/interior_heavy/Mai_ops)
 "dXf" = (
@@ -7442,6 +7574,14 @@
 	},
 /turf/open/floor/prison/bright_clean2,
 /area/bosenmori/interior_glass/offices)
+"dYh" = (
+/obj/structure/barricade/sandbags/wired{
+	dir = 8;
+	pixel_y = 0;
+	pixel_x = 0
+	},
+/turf/open/gm/dirt2,
+/area/bosenmori/mountain/unknown_level_temple)
 "dYi" = (
 /obj/structure/platform/strata/metal{
 	dir = 8;
@@ -7679,6 +7819,8 @@
 	req_one_access = list(106,110);
 	req_access = null
 	},
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
 /turf/open/floor/plating/plating_catwalk/shiva,
 /area/bosenmori/interior_heavy/Mai_ops)
 "ecT" = (
@@ -7745,6 +7887,8 @@
 	pixel_x = 4;
 	pixel_y = 29
 	},
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
 /obj/effect/decal/cleanable/dirt,
 /turf/open/floor/prison/sterile_white,
 /area/bosenmori/interior_heavy/Mai_ops)
@@ -7839,11 +7983,11 @@
 /turf/open/floor/plating/plating_catwalk/shiva,
 /area/bosenmori/interior_regular/telecommunication)
 "efZ" = (
-/obj/item/storage/large_holster/ceremonial_sword/full{
-	anchored = 1
+/obj/effect/decal/cleanable/dirt,
+/turf/closed/wall/rock{
+	color = "#967e73"
 	},
-/turf/closed/wall/mineral/sandstone/runed,
-/area/bosenmori/mountain/unknown_level_temple)
+/area/bosenmori/interior_heavy/Mai_ops)
 "egE" = (
 /obj/structure/pipes/standard/simple/hidden/supply{
 	dir = 5
@@ -8157,15 +8301,8 @@
 /turf/open/floor/asteroidfloor,
 /area/bosenmori/interior_heavy/Mai_sewer)
 "erB" = (
-/obj/structure/surface/table/reinforced/prison{
-	color = "#6b675e"
-	},
-/obj/item/tool/surgery/stabilizer_gel,
-/obj/item/tool/surgery/stabilizer_gel{
-	pixel_x = 6;
-	pixel_y = -11
-	},
-/turf/open/floor/kutjevo/multi_tiles,
+/obj/item/prop/rock,
+/turf/open/shuttle/dropship/medium_grey_single_wide_up_to_down,
 /area/bosenmori/mountain/unknown_level_temple)
 "erR" = (
 /obj/structure/stairs/perspective{
@@ -8234,11 +8371,13 @@
 /turf/open/floor/asteroidfloor,
 /area/bosenmori/interior_heavy/Mai_sewer)
 "etw" = (
-/obj/item/clothing/head/helmet/marine/veteran/mercenary{
-	anchored = 1
+/obj/structure/pipes/standard/simple/hidden/supply{
+	dir = 8
 	},
-/turf/closed/wall/mineral/sandstone/runed,
-/area/bosenmori/mountain/unknown_level_temple)
+/turf/closed/wall/rock{
+	color = "#967e73"
+	},
+/area/bosenmori/interior_heavy/Mai_nexus)
 "etT" = (
 /obj/structure/prop/ice_colony/surveying_device{
 	dir = 1;
@@ -8752,6 +8891,12 @@
 /obj/effect/decal/cleanable/dirt,
 /turf/open/floor/plating/plating_catwalk/shiva,
 /area/bosenmori/interior_heavy/Mai_shipment)
+"eHE" = (
+/obj/structure/shuttle/part/dropship3/transparent/nose_center,
+/turf/closed/wall/rock{
+	color = "#967e73"
+	},
+/area/bosenmori/mountain/unknown_level_temple)
 "eHK" = (
 /obj/structure/flora/pottedplant{
 	icon_state = "pottedplant_22";
@@ -8858,6 +9003,14 @@
 	},
 /turf/open/floor/prison/bright_clean2,
 /area/bosenmori/interior_glass/filtration)
+"eKD" = (
+/obj/structure/barricade/sandbags/wired{
+	dir = 8;
+	pixel_x = 0;
+	pixel_y = 1
+	},
+/turf/open/gm/dirt2,
+/area/bosenmori/mountain/unknown_level_temple)
 "eKG" = (
 /obj/structure/platform/kutjevo/smooth{
 	dir = 4;
@@ -8909,6 +9062,11 @@
 "eLe" = (
 /turf/open/auto_turf/sand/layer2,
 /area/bosenmori/outside/west_area)
+"eLv" = (
+/turf/closed/shuttle/dropship3/tornado{
+	icon_state = "72"
+	},
+/area/bosenmori/mountain/unknown_level_temple)
 "eLE" = (
 /obj/effect/step_trigger/clone_cleaner,
 /obj/structure/roof/cargocrane_tracks/vertical/endcap2,
@@ -9332,6 +9490,14 @@
 /obj/structure/flora/jungle/vines/light_3,
 /turf/closed/wall/mineral/sandstone/runed/decor,
 /area/bosenmori/mountain/temple_proper)
+"eTM" = (
+/obj/structure/prop/rock/black_ground,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/prison/floor_plate,
+/area/bosenmori/interior_heavy/Mai_ops)
 "eUf" = (
 /obj/structure/flora/grass/tallgrass/desert/corner{
 	color = "#bfff00";
@@ -9924,16 +10090,9 @@
 /turf/open/floor/almayer/test_floor4,
 /area/bosenmori/interior_heavy/Mai_research)
 "fji" = (
-/obj/structure/toilet{
-	dir = 8
-	},
-/obj/structure/machinery/light/small/blue{
-	light_color = "#dae2ff";
-	light_power = 0.25;
-	dir = 4
-	},
-/turf/open/floor/plating/plating_catwalk/aicore,
-/area/bosenmori/interior_heavy/Mai_ops)
+/obj/effect/decal/cleanable/blood/squirt,
+/turf/open/floor/sandstone/runed,
+/area/bosenmori/mountain/unknown_level_temple)
 "fjl" = (
 /obj/structure/flora/grass/tallgrass/desert/corner{
 	color = "#bfff00";
@@ -10168,6 +10327,16 @@
 "fpg" = (
 /turf/open/gm/river/desert/shallow_corner/east/no_overlay,
 /area/bosenmori/outside/river)
+"fpF" = (
+/obj/structure/bed/chair/dropship/passenger{
+	dir = 8
+	},
+/obj/structure/machinery/cm_vending/sorted/medical/wall_med{
+	pixel_y = 26;
+	pixel_x = -10
+	},
+/turf/open/shuttle/dropship/medium_grey_single_wide_up_to_down,
+/area/bosenmori/mountain/unknown_level_temple)
 "fpN" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/structure/pipes/standard/simple/hidden/supply{
@@ -10275,9 +10444,12 @@
 /turf/open/floor/plating,
 /area/bosenmori/shuttles/drop1)
 "fsz" = (
-/obj/structure/largecrate/random/secure,
 /obj/structure/platform/mineral/sandstone/runed{
 	dir = 1
+	},
+/obj/structure/barricade/sandbags/wired{
+	dir = 8;
+	pixel_y = -4
 	},
 /turf/open/gm/dirt2,
 /area/bosenmori/mountain/unknown_level_temple)
@@ -10437,6 +10609,9 @@
 /area/bosenmori/interior_glass/cargo)
 "fwD" = (
 /obj/structure/machinery/blackbox_recorder,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
 /turf/open/floor/prison/floor_plate,
 /area/bosenmori/interior_heavy/Mai_ops)
 "fxa" = (
@@ -10456,6 +10631,13 @@
 "fxL" = (
 /turf/open/floor/prison/cell_stripe/east,
 /area/bosenmori/interior_heavy/Mai_tree)
+"fxO" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/turf/closed/wall/solaris/reinforced,
+/area/bosenmori/interior_heavy/Mai_ops)
 "fxZ" = (
 /obj/structure/disposalpipe/segment{
 	dir = 4
@@ -10642,6 +10824,23 @@
 	},
 /turf/open/floor/prison/floor_plate,
 /area/bosenmori/interior_regular/operations)
+"fDb" = (
+/obj/structure/filingcabinet{
+	pixel_x = 7;
+	pixel_y = 21;
+	density = 0
+	},
+/obj/structure/filingcabinet/chestdrawer{
+	density = 0;
+	pixel_x = -9;
+	pixel_y = 21
+	},
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/prison/floor_plate,
+/area/bosenmori/interior_heavy/Mai_ops)
 "fDk" = (
 /obj/effect/decal/remains/xeno,
 /obj/structure/prop/ice_colony/ground_wire{
@@ -10830,6 +11029,10 @@
 	pixel_x = 5;
 	pixel_y = -2
 	},
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
 /turf/open/floor/prison/floor_plate,
 /area/bosenmori/interior_heavy/Mai_ops)
 "fHB" = (
@@ -11318,7 +11521,7 @@
 /turf/open/floor/asteroidfloor,
 /area/bosenmori/outside/filtration)
 "fUB" = (
-/obj/structure/fence,
+/obj/structure/fence/slim/dark,
 /turf/open/floor/sandstone/runed,
 /area/bosenmori/mountain/unknown_level_temple)
 "fUD" = (
@@ -11400,6 +11603,16 @@
 /obj/structure/platform/stair_cut/alt,
 /turf/open/floor/prison/floor_plate,
 /area/bosenmori/interior_heavy/Mai_nexus)
+"fVZ" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/prison/floor_plate,
+/area/bosenmori/interior_heavy/Mai_ops)
 "fWg" = (
 /obj/item/device/flashlight/lantern,
 /turf/open/auto_turf/strata_grass,
@@ -11466,6 +11679,11 @@
 /obj/item/storage/firstaid/regular{
 	pixel_y = 28
 	},
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
 /turf/open/floor/prison/floor_plate,
 /area/bosenmori/interior_heavy/Mai_ops)
 "fYd" = (
@@ -11613,16 +11831,14 @@
 /area/bosenmori/interior_heavy/Mai_research)
 "gaU" = (
 /obj/effect/decal/cleanable/dirt,
-/obj/structure/filingcabinet{
-	pixel_x = 7;
-	pixel_y = 21;
-	density = 0
+/obj/structure/ladder{
+	pixel_x = 0;
+	id = "nexus_cic";
+	height = 1
 	},
-/obj/structure/filingcabinet/chestdrawer{
-	density = 0;
-	pixel_x = -9;
-	pixel_y = 21
-	},
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
 /turf/open/floor/prison/floor_plate,
 /area/bosenmori/interior_heavy/Mai_ops)
 "gbr" = (
@@ -11698,6 +11914,15 @@
 	},
 /turf/open/floor/prison/bright_clean2,
 /area/bosenmori/interior_regular/engineering)
+"gdj" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating/plating_catwalk/shiva,
+/area/bosenmori/interior_heavy/Mai_ops)
 "gdw" = (
 /obj/structure/stairs/perspective{
 	color = "#8B7B5B";
@@ -11791,6 +12016,12 @@
 /obj/effect/decal/cleanable/dirt,
 /turf/open/floor/prison/floor_plate,
 /area/bosenmori/interior_regular/store)
+"gea" = (
+/obj/structure/shuttle/part/tornado/transparent{
+	icon_state = "32"
+	},
+/turf/open/gm/dirt2,
+/area/bosenmori/mountain/unknown_level_temple)
 "geI" = (
 /obj/item/prop/rock,
 /turf/open/gm/dirt2,
@@ -11823,13 +12054,10 @@
 /turf/open/auto_turf/strata_grass/layer1,
 /area/bosenmori/mountain/pilgrim)
 "gfN" = (
-/obj/structure/window/framed/solaris/reinforced,
-/obj/structure/machinery/door/poddoor/almayer/open{
-	name = "Nexus Lockdown Shutter";
-	id = "nexus_blast"
-	},
-/turf/open/floor/plating,
-/area/bosenmori/interior_regular/operations)
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/blood/squirt,
+/turf/open/floor/sandstone/runed,
+/area/bosenmori/mountain/unknown_level_temple)
 "gfW" = (
 /obj/structure/machinery/light/small/blue{
 	light_color = "#dae2ff";
@@ -11841,6 +12069,11 @@
 /obj/effect/decal/cleanable/dirt,
 /turf/open/floor/prison/sterile_white,
 /area/bosenmori/interior_glass/hospital)
+"ggs" = (
+/turf/closed/shuttle/dropship3/tornado{
+	icon_state = "83"
+	},
+/area/bosenmori/mountain/unknown_level_temple)
 "ggB" = (
 /turf/open/floor/almayer/test_floor4,
 /area/bosenmori/outside/cargo)
@@ -12167,9 +12400,9 @@
 /obj/structure/surface/table/holotable{
 	color = "#424a50"
 	},
-/obj/item/storage/fancy/trading_card{
-	pixel_x = -2;
-	pixel_y = 8
+/obj/item/weapon/gun/rifle/m41aMK1/army{
+	pixel_x = -1;
+	pixel_y = 7
 	},
 /turf/open/floor/plating/plating_catwalk/shiva,
 /area/bosenmori/mountain/unknown_level_temple)
@@ -12252,6 +12485,11 @@
 	},
 /turf/open/floor/prison/floor_marked,
 /area/bosenmori/interior_glass/cargo)
+"grr" = (
+/turf/closed/shuttle/dropship3/tornado{
+	icon_state = "31"
+	},
+/area/bosenmori/mountain/unknown_level_temple)
 "grE" = (
 /obj/effect/decal/cleanable/dirt,
 /turf/open/floor/shiva/multi_tiles/north,
@@ -12469,6 +12707,13 @@
 "gxf" = (
 /turf/open/floor/plating/prison,
 /area/bosenmori/interior_heavy/Mai_sewer)
+"gxk" = (
+/obj/item/ammo_box/magazine/mk1{
+	pixel_x = -2;
+	pixel_y = 14
+	},
+/turf/open/floor/plating/plating_catwalk/shiva,
+/area/bosenmori/mountain/unknown_level_temple)
 "gxr" = (
 /obj/structure/platform{
 	dir = 1;
@@ -12622,6 +12867,15 @@
 /obj/effect/decal/cleanable/liquid_fuel,
 /turf/open/floor/prison/floor_plate,
 /area/bosenmori/interior_glass/nexus)
+"gAQ" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/pipes/standard/simple/hidden/supply{
+	dir = 8
+	},
+/turf/closed/wall/rock{
+	color = "#967e73"
+	},
+/area/bosenmori/interior_heavy/Mai_nexus)
 "gBh" = (
 /obj/effect/decal/cleanable/dirt,
 /turf/open/floor/kutjevo/multi_tiles/north,
@@ -12672,12 +12926,11 @@
 /turf/open/auto_turf/sand/layer1,
 /area/bosenmori/outside/west_barrens)
 "gCN" = (
-/obj/structure/machinery/shower{
-	dir = 8
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/turf/closed/wall/rock{
+	color = "#967e73"
 	},
-/obj/structure/machinery/door/window/westright,
-/obj/structure/window/reinforced/tinted/frosted,
-/turf/open/floor/plating/plating_catwalk/aicore,
 /area/bosenmori/interior_heavy/Mai_ops)
 "gCO" = (
 /obj/structure/machinery/floodlight,
@@ -12939,6 +13192,13 @@
 	},
 /turf/open/floor/prison/floor_plate,
 /area/bosenmori/interior_heavy/Mai_sewer)
+"gHC" = (
+/obj/structure/machinery/light/double{
+	dir = 8;
+	pixel_y = -5
+	},
+/turf/open/shuttle/dropship/medium_grey_single_wide_up_to_down,
+/area/bosenmori/mountain/unknown_level_temple)
 "gHG" = (
 /obj/structure/flora/jungle/vines/light_3,
 /turf/open/auto_turf/sand_white/layer0,
@@ -12950,6 +13210,11 @@
 	},
 /turf/open/floor/prison/floor_plate,
 /area/bosenmori/interior_heavy/Mai_food)
+"gHT" = (
+/obj/effect/attach_point/crew_weapon/tornado,
+/obj/effect/decal/cleanable/blood,
+/turf/open/shuttle/dropship/medium_grey_single_wide_up_to_down,
+/area/bosenmori/mountain/unknown_level_temple)
 "gIy" = (
 /obj/effect/decal/cleanable/dirt,
 /turf/open/floor/plating/plating_catwalk/shiva,
@@ -13076,13 +13341,8 @@
 /turf/open/auto_turf/sand/layer1,
 /area/bosenmori/outside/south_area)
 "gNg" = (
-/obj/structure/stairs/perspective{
-	color = "#b29082";
-	icon_state = "p_stair_full";
-	dir = 10
-	},
-/obj/effect/decal/remains/xeno,
-/turf/open/floor/kutjevo/tiles,
+/obj/effect/decal/cleanable/blood,
+/turf/open/gm/dirt2,
 /area/bosenmori/mountain/unknown_level_temple)
 "gNl" = (
 /turf/closed/wall/solaris/reinforced,
@@ -13156,6 +13416,14 @@
 /obj/structure/machinery/vending/cola/research,
 /turf/open/floor/prison/greenblue/north,
 /area/bosenmori/interior_heavy/Mai_food)
+"gOH" = (
+/obj/item/device/flashlight/lamp/tripod/grey{
+	light_power = 0.3;
+	light_range = 4
+	},
+/obj/effect/decal/cleanable/blood/squirt,
+/turf/open/floor/interior/wood,
+/area/bosenmori/mountain/unknown_level_temple)
 "gON" = (
 /obj/structure/barricade/handrail/strata{
 	dir = 1
@@ -13426,6 +13694,13 @@
 "gXG" = (
 /turf/closed/wall/solaris/reinforced,
 /area/bosenmori/mountain/abandoned_dome_under)
+"gXI" = (
+/obj/item/ammo_box/magazine/nade_box{
+	pixel_x = 5;
+	pixel_y = 11
+	},
+/turf/open/floor/interior/wood,
+/area/bosenmori/mountain/unknown_level_temple)
 "gXJ" = (
 /obj/structure/surface/table/almayer,
 /obj/structure/phone_base/colony_net/rotary{
@@ -13812,6 +14087,11 @@
 	pixel_x = -2;
 	pixel_y = 11
 	},
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
 /turf/open/floor/prison/floor_plate,
 /area/bosenmori/interior_heavy/Mai_ops)
 "hjL" = (
@@ -14518,6 +14798,17 @@
 /obj/structure/platform,
 /turf/open/floor/prison/floor_plate,
 /area/bosenmori/interior_heavy/Mai_sewer)
+"hBZ" = (
+/obj/structure/shuttle/part/tornado/transparent{
+	icon_state = "41";
+	layer = 4.2;
+	density = 0
+	},
+/obj/structure/platform_decoration/mineral/sandstone/runed{
+	dir = 8
+	},
+/turf/open/gm/dirt2,
+/area/bosenmori/mountain/unknown_level_temple)
 "hCb" = (
 /obj/structure/largecrate/random,
 /obj/effect/decal/cleanable/dirt,
@@ -15071,6 +15362,11 @@
 	},
 /turf/open/floor/prison/floor_plate,
 /area/bosenmori/interior_heavy/Mai_nexus)
+"hOA" = (
+/turf/closed/shuttle/dropship3/tornado{
+	icon_state = "24"
+	},
+/area/bosenmori/mountain/unknown_level_temple)
 "hOO" = (
 /obj/structure/flora/tree/joshua,
 /turf/open/auto_turf/sand/layer1,
@@ -15189,6 +15485,12 @@
 /obj/effect/decal/cleanable/dirt,
 /turf/open/floor/shiva/multi_tiles/east,
 /area/bosenmori/interior_glass/corporate)
+"hRN" = (
+/obj/structure/shuttle/part/tornado/transparent{
+	icon_state = "21"
+	},
+/turf/open/gm/dirt2,
+/area/bosenmori/mountain/unknown_level_temple)
 "hSb" = (
 /obj/structure/barricade/handrail/kutjevo{
 	dir = 4
@@ -15359,8 +15661,10 @@
 /turf/open/floor/prison/floor_plate,
 /area/bosenmori/interior_regular/operations)
 "hXi" = (
-/obj/effect/decal/cleanable/dirt,
-/turf/open/floor/kutjevo/multi_tiles,
+/obj/structure/shuttle/part/tornado/transparent{
+	icon_state = "28"
+	},
+/turf/open/gm/dirt2,
 /area/bosenmori/mountain/unknown_level_temple)
 "hXo" = (
 /obj/structure/cryofeed/right{
@@ -15455,14 +15759,12 @@
 /turf/open/floor/prison/floor_marked,
 /area/bosenmori/interior_heavy/Mai_shipment)
 "hZH" = (
-/obj/structure/machinery/light/small{
-	light_color = "#C02526";
-	color = "#C02526";
-	dir = 1
+/obj/structure/bed/chair/dropship/passenger{
+	dir = 8
 	},
-/obj/structure/fence,
-/turf/open/floor/plating/plating_catwalk/shiva,
-/area/bosenmori/interior_heavy/Mai_nexus)
+/obj/effect/decal/cleanable/blood,
+/turf/open/shuttle/dropship/medium_grey_single_wide_up_to_down,
+/area/bosenmori/mountain/unknown_level_temple)
 "hZQ" = (
 /turf/open/floor/kutjevo/fake_wood,
 /area/bosenmori/outside/river)
@@ -15915,6 +16217,14 @@
 "imF" = (
 /turf/closed/wall/solaris,
 /area/bosenmori/interior_regular/operations)
+"imU" = (
+/obj/structure/shuttle/part/tornado/transparent{
+	icon_state = "41";
+	layer = 4.2;
+	density = 0
+	},
+/turf/open/gm/dirt2,
+/area/bosenmori/mountain/unknown_level_temple)
 "inh" = (
 /obj/structure/surface/table/gamblingtable{
 	color = "#aeaeae"
@@ -16139,6 +16449,12 @@
 /obj/structure/surface/table/reinforced/prison,
 /turf/open/floor/wood/ship,
 /area/bosenmori/interior_heavy/Mai_corpo)
+"itC" = (
+/obj/effect/decal/strata_decals/grime/grime3,
+/turf/closed/wall/rock{
+	color = "#967e73"
+	},
+/area/bosenmori/interior_heavy/Mai_nexus)
 "itF" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/structure/pipes/standard/simple/hidden/supply{
@@ -16613,8 +16929,10 @@
 /turf/closed/wall/solaris/reinforced/hull,
 /area/bosenmori/outside/west_barrens)
 "iFI" = (
-/obj/effect/decal/cleanable/dirt,
-/turf/open/floor/kutjevo/tiles,
+/obj/structure/bed/chair/dropship/passenger{
+	dir = 4
+	},
+/turf/open/shuttle/dropship/medium_grey_single_wide_up_to_down,
 /area/bosenmori/mountain/unknown_level_temple)
 "iFT" = (
 /obj/structure/prop/invuln/minecart_tracks{
@@ -16644,6 +16962,13 @@
 "iHa" = (
 /turf/open/auto_turf/sand_white/layer0,
 /area/bosenmori/mountain/abandoned_dome_under)
+"iHf" = (
+/obj/structure/prop/rock/black_ground/dense,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/prison/floor_plate,
+/area/bosenmori/interior_heavy/Mai_ops)
 "iHy" = (
 /obj/structure/platform/mineral/sandstone/runed,
 /obj/effect/decal/cleanable/dirt,
@@ -16832,9 +17157,10 @@
 /turf/open/floor/plating/plating_catwalk/shiva,
 /area/bosenmori/interior_heavy/Mai_food)
 "iOa" = (
-/obj/structure/largecrate/random,
 /obj/effect/decal/cleanable/dirt,
-/turf/open/floor/plating/prison,
+/turf/closed/wall/rock{
+	color = "#967e73"
+	},
 /area/bosenmori/interior_heavy/Mai_hall)
 "iOi" = (
 /obj/item/tool/warning_cone{
@@ -17004,12 +17330,9 @@
 /turf/open/floor/warningcorner/north,
 /area/bosenmori/shuttles/drop1)
 "iRS" = (
-/obj/effect/decal/cleanable/dirt{
-	icon_state = "thermite";
-	name = "impact"
-	},
-/turf/open/floor/kutjevo/plate,
-/area/bosenmori/mountain/unknown_level_temple)
+/obj/effect/decal/cleanable/dirt,
+/turf/closed/wall/solaris/reinforced,
+/area/bosenmori/interior_heavy/Mai_ops)
 "iSb" = (
 /obj/structure/machinery/power/port_gen/pacman,
 /turf/open/floor/dark,
@@ -17115,6 +17438,15 @@
 	dir = 8;
 	pixel_x = -6;
 	pixel_y = -15
+	},
+/obj/structure/barricade/sandbags/wired{
+	pixel_x = 3;
+	pixel_y = 0
+	},
+/obj/structure/barricade/sandbags/wired{
+	dir = 8;
+	pixel_x = 0;
+	pixel_y = 8
 	},
 /turf/open/gm/dirt2,
 /area/bosenmori/mountain/unknown_level_temple)
@@ -17230,6 +17562,12 @@
 	},
 /turf/open/floor/almayer/test_floor4,
 /area/bosenmori/mountain/mining)
+"iYz" = (
+/obj/structure/bed/chair/dropship/passenger{
+	dir = 8
+	},
+/turf/open/shuttle/dropship/medium_grey_single_wide_up_to_down,
+/area/bosenmori/mountain/unknown_level_temple)
 "iZa" = (
 /obj/effect/decal/warning_stripes{
 	icon_state = "S";
@@ -17350,6 +17688,7 @@
 	color = "#424a50"
 	},
 /obj/item/device/flashlight/lamp,
+/obj/effect/decal/cleanable/blood/squirt,
 /turf/open/floor/interior/wood,
 /area/bosenmori/mountain/unknown_level_temple)
 "jcs" = (
@@ -17432,7 +17771,9 @@
 	layer = 2.1
 	},
 /obj/structure/platform,
-/turf/open/floor/prison/floor_plate,
+/turf/closed/wall/rock{
+	color = "#967e73"
+	},
 /area/bosenmori/interior_heavy/Mai_nexus)
 "jek" = (
 /obj/effect/decal/strata_decals/grime/grime4,
@@ -17526,6 +17867,17 @@
 	},
 /turf/open/gm/dirt2,
 /area/bosenmori/mountain/pilgrim)
+"jif" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/prop/rock/black_ground,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/prison/floor_plate,
+/area/bosenmori/interior_heavy/Mai_ops)
 "jil" = (
 /obj/structure/blocker/invisible_wall,
 /obj/structure/machinery/light/small/blue{
@@ -17549,13 +17901,19 @@
 /turf/open/floor/plating,
 /area/bosenmori/interior_glass/tree)
 "jiY" = (
-/obj/structure/surface/table/reinforced/prison{
-	color = "#6b675e"
+/obj/structure/prop/invuln/lattice_prop{
+	icon_state = "lattice12";
+	pixel_y = 24;
+	pixel_x = 16
 	},
 /obj/effect/decal/cleanable/dirt,
-/obj/item/reagent_container/hypospray/autoinjector/yautja,
-/turf/open/floor/kutjevo/multi_tiles,
-/area/bosenmori/mountain/unknown_level_temple)
+/obj/structure/pipes/standard/simple/hidden/supply{
+	dir = 8
+	},
+/turf/closed/wall/rock{
+	color = "#967e73"
+	},
+/area/bosenmori/interior_heavy/Mai_nexus)
 "jju" = (
 /obj/structure/machinery/portable_atmospherics/canister/air,
 /obj/effect/decal/cleanable/dirt,
@@ -17791,10 +18149,10 @@
 /turf/open/gm/dirt2,
 /area/bosenmori/mountain/field_post)
 "jpj" = (
-/obj/structure/fence,
 /obj/structure/barricade/handrail/kutjevo{
 	dir = 4
 	},
+/obj/structure/fence/slim/dark,
 /turf/open/gm/dirt2,
 /area/bosenmori/mountain/unknown_level_temple)
 "jpq" = (
@@ -18076,6 +18434,13 @@
 	},
 /turf/open/floor/prison/bright_clean2,
 /area/bosenmori/mountain/mining)
+"jvf" = (
+/obj/structure/machinery/camera/autoname/golden_arrow/tornado{
+	pixel_y = 32
+	},
+/obj/item/prop/rock,
+/turf/open/shuttle/dropship/light_grey_top_left,
+/area/bosenmori/mountain/unknown_level_temple)
 "jvx" = (
 /turf/open/desert/desert_shore/shore_edge1/east,
 /area/bosenmori/outside/west_barrens)
@@ -18412,6 +18777,8 @@
 	id = "emergency_blast";
 	dir = 4
 	},
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
 /turf/open/floor/almayer/test_floor4,
 /area/bosenmori/interior_heavy/Mai_ops)
 "jCU" = (
@@ -18711,6 +19078,18 @@
 /obj/effect/decal/cleanable/dirt,
 /turf/open/floor/prison/floor_plate,
 /area/bosenmori/interior_heavy/Mai_cargo)
+"jIy" = (
+/obj/structure/barricade/sandbags/wired{
+	pixel_x = 3;
+	pixel_y = 0
+	},
+/obj/structure/barricade/sandbags/wired{
+	dir = 8;
+	pixel_x = 0;
+	pixel_y = 8
+	},
+/turf/open/floor/plating/plating_catwalk/shiva,
+/area/bosenmori/mountain/unknown_level_temple)
 "jIz" = (
 /obj/structure/platform_decoration/mineral/sandstone/runed{
 	dir = 8
@@ -18787,6 +19166,22 @@
 	},
 /turf/open/floor/plating/prison,
 /area/bosenmori/interior_heavy/Mai_hall)
+"jKi" = (
+/obj/structure/bed/chair/dropship/pilot{
+	dir = 1
+	},
+/obj/structure/prop/hybrisa/misc/blood{
+	pixel_x = -7;
+	pixel_y = 23;
+	layer = 5
+	},
+/obj/structure/prop/hybrisa/misc/blood{
+	pixel_x = 13;
+	pixel_y = -12;
+	layer = 5
+	},
+/turf/open/shuttle/dropship/medium_grey_single_wide_up_to_down,
+/area/bosenmori/mountain/unknown_level_temple)
 "jKl" = (
 /obj/structure/surface/table/reinforced/prison,
 /obj/structure/machinery/light/small/blue{
@@ -19221,6 +19616,9 @@
 	phone_category = "Bosenmori Site";
 	phone_id = "Colony Operations - EMERGENCY LINE"
 	},
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
 /turf/open/floor/prison/floor_plate,
 /area/bosenmori/interior_heavy/Mai_ops)
 "jWE" = (
@@ -19238,6 +19636,13 @@
 /turf/open/floor/prison/darkbrown2/north,
 /area/bosenmori/interior_glass/shipment)
 "jWP" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
 /turf/open/floor/plating/plating_catwalk/shiva,
 /area/bosenmori/interior_heavy/Mai_ops)
 "jWR" = (
@@ -19381,19 +19786,16 @@
 /turf/open/floor/prison/bright_clean2,
 /area/bosenmori/interior_heavy/Mai_engineering)
 "kcN" = (
-/obj/structure/sink{
-	dir = 4;
-	pixel_x = 11
-	},
-/obj/structure/mirror{
-	pixel_x = 28
-	},
 /obj/effect/decal/warning_stripes{
 	icon_state = "N";
 	pixel_y = 2
 	},
 /obj/effect/decal/cleanable/dirt,
-/turf/open/floor/prison/sterile_white,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/turf/closed/wall/rock{
+	color = "#967e73"
+	},
 /area/bosenmori/interior_heavy/Mai_ops)
 "kcQ" = (
 /obj/structure/largecrate/random/barrel/true_random{
@@ -19417,12 +19819,13 @@
 /turf/open/floor/almayer/test_floor4,
 /area/bosenmori/mountain/mining)
 "kdx" = (
-/obj/structure/surface/table/reinforced/prison{
-	color = "#6b675e"
+/obj/structure/pipes/standard/simple/hidden/supply/no_boom{
+	dir = 4
 	},
-/obj/item/reagent_container/hypospray/autoinjector/yautja,
-/turf/open/floor/kutjevo/multi_tiles,
-/area/bosenmori/mountain/unknown_level_temple)
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/turf/closed/wall/solaris/reinforced/hull,
+/area/bosenmori/interior_heavy/Mai_hall)
 "kdA" = (
 /obj/structure/pipes/standard/simple/hidden/supply,
 /obj/effect/decal/cleanable/dirt,
@@ -19450,7 +19853,12 @@
 /turf/closed/wall/solaris,
 /area/bosenmori/mountain/abandoned_dome_under)
 "keU" = (
-/turf/open/floor/kutjevo/tiles,
+/obj/structure/shuttle/part/tornado/transparent{
+	icon_state = "3";
+	density = 0;
+	layer = 4.2
+	},
+/turf/open/gm/dirt2,
 /area/bosenmori/mountain/unknown_level_temple)
 "kfk" = (
 /obj/effect/decal/cleanable/dirt,
@@ -19788,6 +20196,12 @@
 	},
 /turf/open/floor/plating/prison,
 /area/bosenmori/interior_heavy/Mai_hall)
+"koY" = (
+/obj/structure/shuttle/part/tornado{
+	icon_state = "2"
+	},
+/turf/open/gm/dirt2,
+/area/bosenmori/mountain/unknown_level_temple)
 "kpc" = (
 /obj/structure/barricade/handrail/wire{
 	layer = 3.1;
@@ -19808,14 +20222,9 @@
 /turf/open/gm/dirt2,
 /area/bosenmori/mountain/pilgrim)
 "kpM" = (
-/obj/structure/prop/ice_colony/ground_wire{
-	dir = 1
+/turf/closed/shuttle/dropship3/tornado{
+	icon_state = "64"
 	},
-/obj/item/device/flashlight/lamp/tripod/grey{
-	light_power = 0.3;
-	light_range = 4
-	},
-/turf/open/gm/dirt2,
 /area/bosenmori/mountain/unknown_level_temple)
 "kqk" = (
 /obj/structure/machinery/portable_atmospherics/hydroponics,
@@ -19825,6 +20234,14 @@
 "kqt" = (
 /turf/open/floor/prison/greenblue/southeast,
 /area/bosenmori/interior_heavy/Mai_food)
+"kqA" = (
+/obj/structure/pipes/standard/simple/hidden/supply{
+	dir = 8
+	},
+/turf/closed/wall/rock{
+	color = "#967e73"
+	},
+/area/bosenmori/interior_heavy/Mai_hall)
 "kqD" = (
 /obj/effect/step_trigger/clone_cleaner,
 /obj/structure/barricade/handrail/wire{
@@ -19835,6 +20252,10 @@
 	},
 /turf/open/gm/dirt2,
 /area/bosenmori/mountain/temple_proper)
+"kqE" = (
+/obj/effect/decal/cleanable/blood/squirt,
+/turf/closed/wall/mineral/sandstone/runed,
+/area/bosenmori/mountain/unknown_level_temple)
 "kqP" = (
 /obj/effect/step_trigger/clone_cleaner,
 /turf/open/gm/dirt2,
@@ -20103,6 +20524,13 @@
 "kyg" = (
 /turf/open/floor/prison/bright_clean2,
 /area/bosenmori/mountain/mining)
+"kyl" = (
+/obj/structure/barricade/handrail/kutjevo{
+	dir = 4
+	},
+/obj/effect/decal/cleanable/blood/squirt,
+/turf/open/gm/dirt2,
+/area/bosenmori/mountain/unknown_level_temple)
 "kyu" = (
 /obj/structure/machinery/light/double/blue,
 /turf/open/desert/desert_shore/desert_shore1,
@@ -20595,6 +21023,9 @@
 	light_power = 0.25;
 	dir = 4
 	},
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
 /turf/open/floor/prison/floor_plate,
 /area/bosenmori/interior_heavy/Mai_ops)
 "kKq" = (
@@ -20675,7 +21106,9 @@
 /obj/structure/pipes/standard/simple/hidden/supply{
 	dir = 8
 	},
-/turf/open/floor/prison/floor_plate,
+/turf/closed/wall/rock{
+	color = "#967e73"
+	},
 /area/bosenmori/interior_heavy/Mai_nexus)
 "kMS" = (
 /obj/structure/disposalpipe/up{
@@ -21059,6 +21492,11 @@
 	},
 /turf/open/floor/plating,
 /area/bosenmori/interior_regular/store)
+"kVX" = (
+/turf/closed/shuttle/dropship3/tornado{
+	icon_state = "75"
+	},
+/area/bosenmori/mountain/unknown_level_temple)
 "kWa" = (
 /obj/structure/prop/invuln/minecart_tracks{
 	dir = 4
@@ -21287,6 +21725,15 @@
 /area/bosenmori/mountain/unknown_level_temple)
 "ldM" = (
 /obj/structure/machinery/prop/almayer/CICmap/table/horizontal/segment/six,
+/obj/structure/prop/rock/black_ground/dense{
+	pixel_x = -7;
+	pixel_y = -6
+	},
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
 /turf/open/floor/prison/floor_plate,
 /area/bosenmori/interior_heavy/Mai_ops)
 "ldT" = (
@@ -21528,6 +21975,16 @@
 /obj/structure/prop/invuln/darkness,
 /turf/open/floor/plating/plating_catwalk/shiva,
 /area/bosenmori/outside/Mai_cargo_under)
+"lla" = (
+/obj/structure/stairs/perspective{
+	icon_state = "p_stair_full";
+	can_block_movement = 0
+	},
+/obj/structure/platform{
+	dir = 8
+	},
+/turf/open/shuttle/dropship/medium_grey_single_wide_up_to_down,
+/area/bosenmori/mountain/unknown_level_temple)
 "lle" = (
 /obj/item/ammo_magazine/lever_action/marksman{
 	pixel_x = -1;
@@ -21753,7 +22210,11 @@
 /obj/structure/sign/poster/pinup{
 	pixel_x = -30
 	},
-/turf/open/floor/prison/sterile_white,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/turf/closed/wall/rock{
+	color = "#967e73"
+	},
 /area/bosenmori/interior_heavy/Mai_ops)
 "lsL" = (
 /obj/structure/bed/chair/comfy/bench/north,
@@ -21967,12 +22428,8 @@
 /turf/open/floor/almayer/test_floor4,
 /area/bosenmori/interior_glass/corporate)
 "lxS" = (
-/obj/structure/surface/table/reinforced/prison{
-	color = "#6b675e"
-	},
-/obj/effect/decal/cleanable/dirt,
-/obj/item/tool/surgery/healing_gun,
-/turf/open/floor/kutjevo/multi_tiles,
+/obj/effect/decal/cleanable/blood/squirt,
+/turf/open/gm/dirt2,
 /area/bosenmori/mountain/unknown_level_temple)
 "lxY" = (
 /obj/structure/surface/table/reinforced/prison{
@@ -21980,12 +22437,25 @@
 	},
 /obj/effect/decal/cleanable/dirt,
 /obj/item/device/working_joe_pda,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
 /turf/open/floor/prison/floor_plate,
 /area/bosenmori/interior_heavy/Mai_ops)
 "lyb" = (
 /obj/structure/tunnel,
 /turf/open/auto_turf/sand_white/layer0,
 /area/bosenmori/interior_heavy/Mai_cargo)
+"lyn" = (
+/obj/structure/shuttle/part/dropship3/transparent/nose_top_right,
+/turf/closed/wall/rock{
+	color = "#967e73"
+	},
+/area/bosenmori/mountain/unknown_level_temple)
 "lyq" = (
 /obj/structure/largecrate/supply/supplies{
 	fill_from_loc = 1;
@@ -22091,6 +22561,14 @@
 /obj/structure/machinery/door/airlock/multi_tile/almayer/generic2/glass/autoname{
 	req_one_access = list(106,110)
 	},
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
 /turf/open/floor/plating/plating_catwalk/shiva,
 /area/bosenmori/interior_heavy/Mai_ops)
 "lAD" = (
@@ -22101,10 +22579,10 @@
 /turf/open/floor/plating/prison,
 /area/bosenmori/mountain/abandoned_dome_under)
 "lAO" = (
-/obj/structure/machinery/door/airlock/multi_tile/almayer/generic2/glass/autoname{
+/obj/structure/pipes/standard/simple/hidden/supply,
+/obj/structure/machinery/door/airlock/multi_tile/almayer/generic2{
 	req_one_access = list(106,110)
 	},
-/obj/structure/pipes/standard/simple/hidden/supply,
 /turf/open/floor/plating/plating_catwalk/shiva,
 /area/bosenmori/interior_regular/operations)
 "lBo" = (
@@ -22122,11 +22600,17 @@
 "lBL" = (
 /turf/open/floor,
 /area/bosenmori/outside/west_barrens)
+"lBM" = (
+/obj/structure/shuttle/part/tornado/transparent{
+	icon_state = "4";
+	density = 0;
+	layer = 4.2
+	},
+/turf/open/gm/dirt2,
+/area/bosenmori/mountain/unknown_level_temple)
 "lCc" = (
-/obj/structure/prop/ice_colony/ground_wire{
-	dir = 4;
-	pixel_x = -1;
-	pixel_y = 8
+/obj/structure/shuttle/part/tornado/transparent{
+	icon_state = "70"
 	},
 /turf/open/gm/dirt2,
 /area/bosenmori/mountain/unknown_level_temple)
@@ -22220,6 +22704,8 @@
 /obj/item/bedsheet/brown{
 	pixel_y = 13
 	},
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
 /turf/open/floor/prison/floor_plate,
 /area/bosenmori/interior_heavy/Mai_ops)
 "lEk" = (
@@ -22490,6 +22976,9 @@
 	},
 /turf/open/floor/prison/floor_plate,
 /area/bosenmori/interior_heavy/Mai_food)
+"lLm" = (
+/turf/open/shuttle/dropship/light_grey_bottom_left,
+/area/bosenmori/mountain/unknown_level_temple)
 "lLS" = (
 /obj/structure/platform{
 	dir = 4;
@@ -22864,10 +23353,17 @@
 /turf/open/desert/desert_shore/desert_shore1/north,
 /area/bosenmori/outside/river)
 "lVf" = (
-/obj/structure/prop/ice_colony/ground_wire,
-/turf/open/gm/dirt2,
+/turf/closed/shuttle/dropship3/tornado{
+	icon_state = "69"
+	},
 /area/bosenmori/mountain/unknown_level_temple)
 "lVk" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
 /turf/closed/wall/solaris/reinforced,
 /area/bosenmori/interior_heavy/Mai_ops)
 "lVp" = (
@@ -22929,7 +23425,6 @@
 	pixel_x = 11;
 	pixel_y = 17
 	},
-/obj/item/tool/kitchen/utensil/knife,
 /turf/open/floor/plating/plating_catwalk/shiva,
 /area/bosenmori/mountain/unknown_level_temple)
 "lXS" = (
@@ -23079,7 +23574,9 @@
 /obj/structure/pipes/standard/manifold/hidden/supply{
 	dir = 1
 	},
-/turf/open/floor/plating/plating_catwalk/shiva,
+/turf/closed/wall/rock{
+	color = "#967e73"
+	},
 /area/bosenmori/interior_heavy/Mai_nexus)
 "maP" = (
 /obj/structure/prop/dam/truck/mining{
@@ -23407,6 +23904,9 @@
 /obj/structure/pipes/standard/simple/hidden/supply/no_boom{
 	dir = 4
 	},
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
 /turf/closed/wall/solaris/reinforced,
 /area/bosenmori/interior_heavy/Mai_ops)
 "mji" = (
@@ -23794,9 +24294,9 @@
 /turf/open/floor/shiva/multi_tiles,
 /area/bosenmori/interior_regular/telecommunication)
 "mrG" = (
-/obj/effect/decal/cleanable/dirt,
-/obj/effect/decal/remains/xeno,
-/turf/open/floor/kutjevo/multi_tiles,
+/turf/closed/shuttle/dropship3/tornado{
+	icon_state = "76"
+	},
 /area/bosenmori/mountain/unknown_level_temple)
 "mrO" = (
 /obj/structure/surface/table{
@@ -24006,11 +24506,16 @@
 	req_one_access = list(103,106,201);
 	name = "Secure Research Crate"
 	},
+/obj/effect/decal/cleanable/blood/squirt,
 /turf/open/gm/dirt2,
 /area/bosenmori/mountain/unknown_level_temple)
 "mwx" = (
 /turf/closed/wall/solaris,
 /area/bosenmori/interior_glass/fitness)
+"mwC" = (
+/obj/effect/decal/cleanable/dirt,
+/turf/closed/wall/solaris/reinforced/hull,
+/area/bosenmori/interior_heavy/Mai_hall)
 "mwM" = (
 /obj/structure/surface/table/woodentable{
 	color = "#8B7B5B"
@@ -24121,14 +24626,9 @@
 /turf/open/floor/prison/floor_plate,
 /area/bosenmori/interior_heavy/Mai_corpo)
 "mAG" = (
-/obj/structure/surface/table/reinforced/prison{
-	color = "#6b675e"
+/turf/closed/shuttle/dropship3/tornado{
+	icon_state = "30"
 	},
-/obj/item/tool/surgery/FixOVein/predatorFixOVein{
-	pixel_x = 5;
-	pixel_y = 4
-	},
-/turf/open/floor/kutjevo/multi_tiles,
 /area/bosenmori/mountain/unknown_level_temple)
 "mBa" = (
 /obj/structure/prop/invuln/lattice_prop{
@@ -24144,7 +24644,9 @@
 /obj/structure/pipes/standard/simple/hidden/supply{
 	dir = 8
 	},
-/turf/open/floor/prison/floor_plate,
+/turf/closed/wall/rock{
+	color = "#967e73"
+	},
 /area/bosenmori/interior_heavy/Mai_nexus)
 "mBe" = (
 /obj/effect/decal/warning_stripes{
@@ -24324,6 +24826,17 @@
 	},
 /turf/open/floor/prison/floor_marked,
 /area/bosenmori/interior_glass/cargo)
+"mHI" = (
+/obj/structure/barricade/sandbags/wired{
+	dir = 8;
+	pixel_y = -10
+	},
+/obj/structure/barricade/sandbags/wired{
+	dir = 1;
+	pixel_y = 5
+	},
+/turf/open/gm/dirt2,
+/area/bosenmori/mountain/unknown_level_temple)
 "mHQ" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/structure/largecrate/random,
@@ -24373,6 +24886,12 @@
 "mIS" = (
 /turf/closed/wall/solaris,
 /area/bosenmori/interior_regular/telecommunication)
+"mIT" = (
+/obj/structure/shuttle/part/dropship3/nose_front_right,
+/turf/closed/wall/rock{
+	color = "#967e73"
+	},
+/area/bosenmori/mountain/unknown_level_temple)
 "mIV" = (
 /obj/structure/machinery/mill,
 /turf/open/floor/prison/floor_plate,
@@ -24397,6 +24916,9 @@
 	},
 /turf/open/floor/prison/floor_plate,
 /area/bosenmori/interior_heavy/Mai_engineering)
+"mJK" = (
+/turf/open/shuttle/dropship/light_grey_single_wide_up_to_down,
+/area/bosenmori/mountain/unknown_level_temple)
 "mJO" = (
 /turf/closed/wall/solaris,
 /area/bosenmori/outside/west_barrens)
@@ -24461,6 +24983,25 @@
 	},
 /turf/open/auto_turf/sand/layer0,
 /area/bosenmori/outside/north_barrens)
+"mLG" = (
+/obj/structure/prop/rock/brown{
+	pixel_x = -12;
+	pixel_y = 11
+	},
+/obj/structure/prop/rock{
+	pixel_x = -11;
+	pixel_y = -11
+	},
+/obj/structure/prop/rock{
+	pixel_x = -1;
+	pixel_y = -1
+	},
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/prison/floor_plate,
+/area/bosenmori/interior_heavy/Mai_ops)
 "mLL" = (
 /obj/effect/decal/warning_stripes{
 	icon_state = "NW-out";
@@ -24779,6 +25320,13 @@
 "mVX" = (
 /turf/open/floor/warningcorner/east,
 /area/bosenmori/mountain/clearing)
+"mVZ" = (
+/obj/structure/barricade/sandbags/wired{
+	dir = 1;
+	pixel_y = 5
+	},
+/turf/open/gm/dirt2,
+/area/bosenmori/mountain/unknown_level_temple)
 "mWw" = (
 /obj/structure/platform/kutjevo/rock{
 	color = "#9494b8"
@@ -24976,7 +25524,12 @@
 /area/bosenmori/interior_glass/shipment)
 "naP" = (
 /obj/effect/decal/cleanable/dirt,
-/turf/open/floor/prison/floor_plate,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/turf/closed/wall/rock{
+	color = "#967e73"
+	},
 /area/bosenmori/interior_heavy/Mai_ops)
 "naV" = (
 /obj/vehicle/train/cargo/trolley,
@@ -25128,6 +25681,11 @@
 "nfL" = (
 /turf/open/gm/dirt,
 /area/bosenmori/mountain/river)
+"nfM" = (
+/turf/closed/shuttle/dropship3/transparent{
+	icon_state = "97"
+	},
+/area/bosenmori/mountain/unknown_level_temple)
 "nfR" = (
 /obj/structure/cargo_container/grant/right{
 	pixel_x = -14;
@@ -25193,6 +25751,11 @@
 	pixel_x = 21;
 	layer = 3.02
 	},
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
 /turf/open/floor/prison/floor_plate,
 /area/bosenmori/interior_heavy/Mai_ops)
 "ngJ" = (
@@ -26002,6 +26565,10 @@
 /obj/structure/bed/chair/office/light{
 	dir = 4
 	},
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
 /turf/open/floor/prison/floor_plate,
 /area/bosenmori/interior_heavy/Mai_ops)
 "nET" = (
@@ -26031,6 +26598,12 @@
 	},
 /turf/open/floor/corsat/retrosquareslight,
 /area/bosenmori/interior_glass/fitness)
+"nGJ" = (
+/obj/structure/shuttle/part/dropship3/transparent/outer_left_weapons,
+/turf/closed/wall/rock{
+	color = "#967e73"
+	},
+/area/bosenmori/mountain/unknown_level_temple)
 "nGP" = (
 /obj/structure/reagent_dispensers/acidtank{
 	icon = 'icons/obj/structures/props/generic_props.dmi';
@@ -26060,7 +26633,7 @@
 /turf/open/floor/prison/floor_plate,
 /area/bosenmori/interior_glass/nexus)
 "nHz" = (
-/obj/structure/fence,
+/obj/structure/fence/slim/dark,
 /turf/open/gm/dirt2,
 /area/bosenmori/mountain/unknown_level_temple)
 "nHA" = (
@@ -26334,6 +26907,14 @@
 /obj/structure/machinery/power/port_gen/pacman,
 /turf/open/floor/elevatorshaft,
 /area/bosenmori/outside/Mai_cargo_under)
+"nPj" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/prison/floor_plate,
+/area/bosenmori/interior_heavy/Mai_ops)
 "nPv" = (
 /turf/open/floor/prison/floor_plate,
 /area/bosenmori/interior_heavy/Mai_corpo)
@@ -26843,6 +27424,14 @@
 "odU" = (
 /turf/open/desert/desert_shore/shore_corner2/east,
 /area/bosenmori/outside/east_barrens)
+"odV" = (
+/obj/effect/decal/cleanable/blood/squirt,
+/obj/structure/barricade/sandbags/wired{
+	dir = 1;
+	pixel_y = 5
+	},
+/turf/open/gm/dirt2,
+/area/bosenmori/mountain/unknown_level_temple)
 "oeC" = (
 /obj/structure/pipes/standard/simple/hidden/supply{
 	dir = 8
@@ -26918,6 +27507,10 @@
 /obj/structure/surface/table/holotable{
 	color = "#424a50"
 	},
+/obj/item/device/taperecorder/basho_exchange{
+	pixel_x = -2;
+	pixel_y = 6
+	},
 /turf/open/floor/interior/wood,
 /area/bosenmori/mountain/unknown_level_temple)
 "ohu" = (
@@ -26946,12 +27539,20 @@
 /turf/open/floor/prison/bright_clean2,
 /area/bosenmori/interior_glass/hospital)
 "ohG" = (
-/obj/structure/bed/chair/hunter{
-	dir = 4;
-	name = "strange chair"
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/turf/closed/wall/rock{
+	color = "#967e73"
 	},
-/turf/open/floor/kutjevo/multi_tiles,
-/area/bosenmori/mountain/unknown_level_temple)
+/area/bosenmori/interior_heavy/Mai_ops)
+"ohK" = (
+/obj/structure/prop/rock/black_ground,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/prison/floor_plate,
+/area/bosenmori/interior_heavy/Mai_ops)
 "ohL" = (
 /obj/effect/decal/warning_stripes{
 	icon_state = "N";
@@ -27066,6 +27667,12 @@
 /obj/structure/machinery/light/small/blue{
 	light_color = "#dae2ff";
 	dir = 1
+	},
+/obj/structure/ladder{
+	pixel_x = 0;
+	pixel_y = 20;
+	id = "nexus_cic";
+	height = 2
 	},
 /turf/open/floor/shiva/multi_tiles/east,
 /area/bosenmori/interior_regular/operations)
@@ -27258,6 +27865,11 @@
 "onR" = (
 /turf/closed/wall/solaris/reinforced,
 /area/bosenmori/shuttles/drop2)
+"onS" = (
+/turf/closed/shuttle/dropship3/tornado{
+	icon_state = "19"
+	},
+/area/bosenmori/mountain/unknown_level_temple)
 "ooi" = (
 /obj/effect/decal/cleanable/generic,
 /turf/open/floor/plating/prison,
@@ -27316,6 +27928,11 @@
 	},
 /turf/open/auto_turf/sand_white/layer0,
 /area/bosenmori/interior_glass/cargo)
+"oqU" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/turf/closed/wall/solaris/reinforced,
+/area/bosenmori/interior_heavy/Mai_hall)
 "org" = (
 /obj/structure/flora/bush/desert{
 	icon_state = "tree_3"
@@ -27377,9 +27994,11 @@
 /turf/open/floor/prison/floor_plate,
 /area/bosenmori/interior_regular/security)
 "osA" = (
-/obj/structure/window/framed/solaris/reinforced,
-/turf/open/floor/plating,
-/area/bosenmori/interior_regular/operations)
+/obj/structure/shuttle/part/dropship3/nose_front_left,
+/turf/closed/wall/rock{
+	color = "#967e73"
+	},
+/area/bosenmori/mountain/unknown_level_temple)
 "osL" = (
 /obj/structure/pipes/standard/simple/hidden/supply{
 	dir = 1
@@ -27600,12 +28219,8 @@
 /turf/open/auto_turf/strata_grass/layer0_mud_alt,
 /area/bosenmori/mountain/abandoned_dome_under)
 "oAd" = (
-/obj/effect/decal/cleanable/dirt,
-/obj/structure/bed/chair/hunter{
-	dir = 4;
-	name = "strange chair"
-	},
-/turf/open/floor/kutjevo/multi_tiles,
+/obj/item/ammo_box/magazine/mk1/large/ap/empty,
+/turf/open/gm/dirt2,
 /area/bosenmori/mountain/unknown_level_temple)
 "oAS" = (
 /obj/structure/platform{
@@ -27650,6 +28265,10 @@
 	color = "#967e73"
 	},
 /area/bosenmori/outside/west_barrens)
+"oCk" = (
+/obj/effect/attach_point/crew_weapon/tornado,
+/turf/open/shuttle/dropship/light_grey_single_wide_up_to_down,
+/area/bosenmori/mountain/unknown_level_temple)
 "oCn" = (
 /turf/closed/wall/rock{
 	color = "#967e73"
@@ -27871,6 +28490,12 @@
 	},
 /turf/open/void,
 /area/bosenmori/outside/cargo)
+"oHm" = (
+/obj/structure/shuttle/part/tornado/transparent{
+	icon_state = "23"
+	},
+/turf/open/gm/dirt2,
+/area/bosenmori/mountain/unknown_level_temple)
 "oHn" = (
 /obj/effect/decal/grass_overlay/grass1/inner{
 	dir = 9
@@ -27955,19 +28580,10 @@
 	color = "#ffe6e6"
 	},
 /obj/effect/decal/cleanable/dirt,
-/obj/item/reagent_container/food/drinks/coffeecup{
-	pixel_x = -7;
-	pixel_y = 10
-	},
-/obj/item/reagent_container/food/drinks/coffeecup{
-	pixel_x = -2;
-	pixel_y = -1
-	},
-/obj/item/reagent_container/food/drinks/coffeecup/uscm{
-	pixel_x = 7;
-	pixel_y = 12;
-	desc = "This mug is signed with lipstick and a signature with the words HELLO SWEETIE";
-	name = "Signature mug"
+/obj/item/storage/backpack/marine/satchel/rto/canc{
+	pixel_x = 6;
+	pixel_y = 16;
+	anchored = 1
 	},
 /turf/open/floor/prison/sterile_white,
 /area/bosenmori/interior_regular/operations)
@@ -29130,7 +29746,9 @@
 /obj/structure/pipes/standard/simple/hidden/supply{
 	dir = 1
 	},
-/turf/open/floor/plating/plating_catwalk/shiva,
+/turf/closed/wall/rock{
+	color = "#967e73"
+	},
 /area/bosenmori/interior_heavy/Mai_nexus)
 "pnG" = (
 /obj/structure/phone_base/colony_net{
@@ -29435,6 +30053,21 @@
 	color = "#967e73"
 	},
 /area/bosenmori/mountain/unknown_level_caves)
+"pug" = (
+/obj/structure/prop/rock/brown{
+	pixel_x = 4;
+	pixel_y = 1
+	},
+/obj/structure/prop/rock{
+	pixel_x = -9;
+	pixel_y = -7
+	},
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/prison/floor_plate,
+/area/bosenmori/interior_heavy/Mai_ops)
 "puh" = (
 /obj/effect/decal/cleanable/vomit,
 /turf/open/floor/plating/plating_catwalk/shiva,
@@ -29957,6 +30590,17 @@
 /obj/item/reagent_container/glass/watertank,
 /turf/open/floor/prison/floor_plate,
 /area/bosenmori/interior_heavy/Mai_food)
+"pIS" = (
+/obj/structure/shuttle/part/tornado/transparent{
+	icon_state = "39"
+	},
+/turf/open/gm/dirt2,
+/area/bosenmori/mountain/unknown_level_temple)
+"pIV" = (
+/turf/closed/shuttle/dropship3/tornado{
+	icon_state = "103"
+	},
+/area/bosenmori/mountain/unknown_level_temple)
 "pIZ" = (
 /obj/structure/surface/table/holotable{
 	color = "#424a50"
@@ -30171,6 +30815,11 @@
 "pNG" = (
 /turf/open/auto_turf/sand/layer0,
 /area/bosenmori/shuttles/drop1)
+"pNT" = (
+/turf/closed/shuttle/dropship3/transparent{
+	icon_state = "86"
+	},
+/area/bosenmori/mountain/unknown_level_temple)
 "pNZ" = (
 /obj/structure/barricade/handrail/strata{
 	dir = 1
@@ -30285,8 +30934,10 @@
 /turf/open/floor/prison/floor_plate,
 /area/bosenmori/interior_glass/living)
 "pPN" = (
-/obj/item/weapon/twohanded/yautja/glaive/damaged,
-/turf/open/floor/sandstone/runed,
+/obj/structure/shuttle/part/tornado/transparent{
+	icon_state = "17"
+	},
+/turf/open/gm/dirt2,
 /area/bosenmori/mountain/unknown_level_temple)
 "pQj" = (
 /obj/structure/closet/firecloset,
@@ -30353,6 +31004,12 @@
 	light_power = 0.25;
 	dir = 8
 	},
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
 /turf/open/floor/prison/floor_plate,
 /area/bosenmori/interior_heavy/Mai_ops)
 "pQL" = (
@@ -30417,6 +31074,11 @@
 /obj/structure/surface/table/reinforced,
 /turf/open/floor/warning/north,
 /area/bosenmori/shuttles/drop1)
+"pSD" = (
+/turf/closed/shuttle/dropship3/tornado{
+	icon_state = "77"
+	},
+/area/bosenmori/mountain/unknown_level_temple)
 "pSH" = (
 /obj/structure/closet/crate/trashcart,
 /obj/item/weapon/broken_glass,
@@ -30443,6 +31105,12 @@
 /obj/item/device/flash,
 /turf/open/floor/shiva/multi_tiles,
 /area/bosenmori/interior_regular/store)
+"pTb" = (
+/obj/structure/shuttle/part/tornado/transparent{
+	icon_state = "26"
+	},
+/turf/open/gm/dirt2,
+/area/bosenmori/mountain/unknown_level_temple)
 "pTf" = (
 /obj/item/storage/backpack/marine/satchel{
 	desc = "It's the heavy-duty black polymer kind. Time to take out the trash!";
@@ -30646,6 +31314,9 @@
 /obj/item/bedsheet/brown{
 	pixel_y = 13
 	},
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
 /obj/effect/decal/cleanable/dirt,
 /turf/open/floor/prison/floor_plate,
 /area/bosenmori/interior_heavy/Mai_ops)
@@ -31134,7 +31805,6 @@
 /obj/structure/surface/table/holotable{
 	color = "#424a50"
 	},
-/obj/item/device/working_joe_pda,
 /obj/item/device/flashlight/tnr{
 	pixel_x = -11;
 	pixel_y = 4
@@ -31421,6 +32091,13 @@
 	},
 /turf/open/floor/prison/floor_plate,
 /area/bosenmori/interior_heavy/secured_armory)
+"qvc" = (
+/obj/structure/barricade/handrail/kutjevo{
+	dir = 8
+	},
+/obj/effect/decal/cleanable/blood/squirt,
+/turf/open/gm/dirt2,
+/area/bosenmori/mountain/unknown_level_temple)
 "qvf" = (
 /obj/effect/decal/warning_stripes{
 	icon_state = "S";
@@ -31480,6 +32157,10 @@
 /turf/open/floor/prison/bright_clean2,
 /area/bosenmori/interior_glass/tree)
 "qvu" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
 /turf/open/floor/prison/floor_plate,
 /area/bosenmori/interior_heavy/Mai_ops)
 "qvy" = (
@@ -31635,10 +32316,10 @@
 /turf/open/auto_turf/strata_grass,
 /area/bosenmori/interior_heavy/Mai_tree)
 "qyj" = (
-/obj/structure/fence,
 /obj/structure/platform/mineral/sandstone/runed{
 	dir = 8
 	},
+/obj/structure/fence/slim/dark,
 /turf/open/gm/dirt2,
 /area/bosenmori/mountain/unknown_level_temple)
 "qym" = (
@@ -32002,6 +32683,9 @@
 /obj/structure/machinery/prop/almayer/computer/PC{
 	dir = 1
 	},
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
 /turf/open/floor/prison/floor_plate,
 /area/bosenmori/interior_heavy/Mai_ops)
 "qGx" = (
@@ -32129,6 +32813,13 @@
 	},
 /turf/open/auto_turf/sand_white/layer0,
 /area/bosenmori/interior_glass/cargo)
+"qIn" = (
+/obj/structure/barricade/sandbags/wired{
+	dir = 8;
+	pixel_y = -4
+	},
+/turf/open/gm/dirt2,
+/area/bosenmori/mountain/unknown_level_temple)
 "qIo" = (
 /obj/effect/decal/strata_decals/grime/grime4,
 /turf/open/floor/prison/floor_marked,
@@ -32450,6 +33141,11 @@
 /area/bosenmori/interior_regular/telecommunication)
 "qOt" = (
 /obj/structure/machinery/prop/almayer/CICmap/table/horizontal/segment/four,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
 /turf/open/floor/prison/floor_plate,
 /area/bosenmori/interior_heavy/Mai_ops)
 "qOy" = (
@@ -32694,6 +33390,23 @@
 /obj/structure/platform/kutjevo/smooth,
 /turf/open/floor/plating/plating_catwalk/shiva,
 /area/bosenmori/mountain/field_post)
+"qUz" = (
+/obj/item/device/radio/intercom/saipan{
+	layer = 3.5;
+	pixel_x = 21;
+	pixel_y = 43
+	},
+/obj/structure/prop/hybrisa/misc/blood/blood3,
+/obj/structure/prop/hybrisa/misc/blood/blood3{
+	pixel_x = -11;
+	pixel_y = 10
+	},
+/obj/structure/prop/hybrisa/misc/blood{
+	pixel_x = -9;
+	pixel_y = -15
+	},
+/turf/open/shuttle/dropship/medium_grey_single_wide_up_to_down,
+/area/bosenmori/mountain/unknown_level_temple)
 "qUA" = (
 /obj/structure/stairs/perspective{
 	color = "#b29082";
@@ -33031,6 +33744,12 @@
 /obj/effect/decal/cleanable/dirt,
 /turf/open/floor/prison/floor_plate,
 /area/bosenmori/interior_heavy/Mai_corpo)
+"reF" = (
+/obj/structure/blocker/invisible_wall,
+/obj/structure/machinery/computer/shuttle/dropship/flight,
+/obj/structure/prop/hybrisa/misc/blood/blood2,
+/turf/open/shuttle/dropship/medium_grey_single_wide_up_to_down,
+/area/bosenmori/mountain/unknown_level_temple)
 "reG" = (
 /obj/effect/decal/cleanable/generic,
 /turf/open/floor/prison/bright_clean2,
@@ -33114,9 +33833,10 @@
 /turf/open/auto_turf/strata_grass/layer0_mud,
 /area/bosenmori/mountain/field_post)
 "rgW" = (
-/obj/structure/prop/brazier/frame,
-/turf/open/floor/kutjevo/multi_tiles,
-/area/bosenmori/mountain/unknown_level_temple)
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/turf/closed/wall/solaris/reinforced,
+/area/bosenmori/interior_heavy/Mai_ops)
 "rhn" = (
 /obj/structure/pipes/standard/simple/hidden/supply,
 /turf/open/floor/almayer/plating,
@@ -33279,6 +33999,12 @@
 "rlx" = (
 /turf/open/floor/asteroidwarning/northeast,
 /area/bosenmori/outside/filtration)
+"rlJ" = (
+/obj/structure/shuttle/part/tornado{
+	icon_state = "5"
+	},
+/turf/open/gm/dirt2,
+/area/bosenmori/mountain/unknown_level_temple)
 "rlW" = (
 /obj/structure/platform/strata/metal,
 /obj/structure/pipes/standard/simple/hidden/supply{
@@ -33379,6 +34105,9 @@
 	pixel_x = 2;
 	pixel_y = 9
 	},
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
 /turf/open/floor/prison/floor_plate,
 /area/bosenmori/interior_heavy/Mai_ops)
 "roG" = (
@@ -33464,10 +34193,9 @@
 /obj/structure/surface/table/holotable{
 	color = "#424a50"
 	},
-/obj/item/clothing/gloves/latex,
 /obj/item/device/flashlight/lamp/on{
-	pixel_x = 1;
-	pixel_y = -8
+	pixel_x = 2;
+	pixel_y = 1
 	},
 /turf/open/floor/interior/wood,
 /area/bosenmori/mountain/unknown_level_temple)
@@ -33703,11 +34431,15 @@
 /turf/open/floor/prison/sterile_white,
 /area/bosenmori/interior_glass/nexus)
 "rzu" = (
-/obj/structure/surface/table/reinforced/prison{
-	color = "#6b675e"
+/obj/effect/decal/warning_stripes{
+	icon_state = "S";
+	pixel_y = 2
 	},
-/obj/effect/decal/cleanable/dirt,
-/turf/open/floor/kutjevo/multi_tiles,
+/obj/effect/decal/warning_stripes{
+	icon_state = "N";
+	pixel_y = -1
+	},
+/turf/open/shuttle/dropship/medium_grey_single_wide_left_to_right,
 /area/bosenmori/mountain/unknown_level_temple)
 "rzv" = (
 /obj/structure/pipes/standard/simple/hidden/supply{
@@ -33835,10 +34567,10 @@
 /turf/open/floor/prison/floor_marked,
 /area/bosenmori/interior_heavy/Mai_secure_arm)
 "rCD" = (
-/obj/structure/surface/table/reinforced/prison{
-	color = "#6b675e"
+/obj/structure/shuttle/part/tornado/transparent{
+	icon_state = "29"
 	},
-/turf/open/floor/kutjevo/multi_tiles,
+/turf/open/gm/dirt2,
 /area/bosenmori/mountain/unknown_level_temple)
 "rCJ" = (
 /obj/item/stack/sheet/cardboard/small_stack,
@@ -34061,8 +34793,7 @@
 /turf/open/floor/prison/floor_plate,
 /area/bosenmori/interior_heavy/Mai_cargo)
 "rHw" = (
-/obj/item/stack/yautja_rope,
-/turf/open/floor/sandstone/runed,
+/turf/open/shuttle/dropship/light_grey_single_wide_left_to_right,
 /area/bosenmori/mountain/unknown_level_temple)
 "rHz" = (
 /obj/structure/pipes/standard/simple/hidden/supply{
@@ -34149,12 +34880,20 @@
 	},
 /turf/open/floor/prison/floor_plate,
 /area/bosenmori/interior_glass/living)
+"rJf" = (
+/obj/structure/prop/rock/black_ground,
+/turf/open/shuttle/dropship/light_grey_single_wide_up_to_down,
+/area/bosenmori/mountain/unknown_level_temple)
 "rJp" = (
 /obj/structure/pipes/standard/simple/hidden/supply{
 	dir = 4
 	},
 /turf/open/floor/prison/floor_plate,
 /area/bosenmori/interior_heavy/Mai_engineering)
+"rJr" = (
+/obj/effect/attach_point/crew_weapon/tornado,
+/turf/open/shuttle/dropship/medium_grey_single_wide_up_to_down,
+/area/bosenmori/mountain/unknown_level_temple)
 "rJB" = (
 /obj/structure/flora/jungle/alienplant1,
 /turf/open/gm/river/desert/shallow_edge/southeast/no_overlay,
@@ -34165,6 +34904,13 @@
 	},
 /turf/open/auto_turf/sand_white/layer0,
 /area/bosenmori/mountain/temple_under)
+"rJS" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/turf/closed/wall/solaris,
+/area/bosenmori/interior_heavy/Mai_hall)
 "rJX" = (
 /obj/structure/surface/table/holotable{
 	color = "#424a50"
@@ -34297,6 +35043,14 @@
 	},
 /turf/open/desert/desert_shore/shore_edge1,
 /area/bosenmori/outside/river)
+"rNa" = (
+/obj/structure/machinery/camera/autoname/golden_arrow/tornado{
+	dir = 8;
+	pixel_x = 24
+	},
+/obj/effect/decal/cleanable/blood,
+/turf/open/gm/dirt2,
+/area/bosenmori/mountain/unknown_level_temple)
 "rNb" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/item/stack/sheet/xenochitin,
@@ -34661,6 +35415,11 @@
 	},
 /turf/open/floor/prison/floor_plate,
 /area/bosenmori/interior_heavy/Mai_cargo)
+"rXZ" = (
+/turf/closed/shuttle/dropship3/tornado{
+	icon_state = "25"
+	},
+/area/bosenmori/mountain/unknown_level_temple)
 "rYb" = (
 /obj/structure/pipes/standard/simple/hidden/supply{
 	dir = 8
@@ -34692,11 +35451,15 @@
 "rYT" = (
 /obj/structure/machinery/prop/almayer/CICmap/table/horizontal/segment/one,
 /obj/structure/machinery/door_control/brbutton/alt{
-	pixel_y = 0;
-	pixel_x = 1;
+	pixel_y = 9;
+	pixel_x = 0;
 	id = "emergency_blast";
 	name = "Emergency Shelter Shutter-Control"
 	},
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
 /turf/open/floor/prison/floor_plate,
 /area/bosenmori/interior_heavy/Mai_ops)
 "rYX" = (
@@ -34805,6 +35568,12 @@
 /obj/structure/girder/reinforced,
 /turf/open/floor/plating/plating_catwalk/shiva,
 /area/bosenmori/interior_heavy/Mai_tree)
+"sbs" = (
+/obj/effect/decal/cleanable/dirt,
+/turf/closed/wall/rock{
+	color = "#967e73"
+	},
+/area/bosenmori/interior_heavy/Mai_nexus)
 "sbB" = (
 /obj/structure/surface/table/holotable{
 	color = "#424a50"
@@ -34845,6 +35614,16 @@
 	},
 /turf/open/floor/plating/plating_catwalk/shiva,
 /area/bosenmori/interior_heavy/Mai_food)
+"scl" = (
+/obj/structure/machinery/light/double{
+	dir = 4;
+	pixel_y = -5
+	},
+/obj/structure/bed/chair/dropship/passenger{
+	dir = 8
+	},
+/turf/open/shuttle/dropship/medium_grey_single_wide_up_to_down,
+/area/bosenmori/mountain/unknown_level_temple)
 "scF" = (
 /obj/structure/machinery/colony_floodlight,
 /turf/open/auto_turf/sand/layer1,
@@ -35155,6 +35934,14 @@
 /obj/structure/fence,
 /turf/open/floor/plating/plating_catwalk/shiva,
 /area/bosenmori/interior_heavy/Mai_nexus)
+"slS" = (
+/obj/structure/machinery/light/double{
+	dir = 8;
+	pixel_y = -5
+	},
+/obj/effect/decal/cleanable/blood,
+/turf/open/shuttle/dropship/medium_grey_single_wide_up_to_down,
+/area/bosenmori/mountain/unknown_level_temple)
 "sma" = (
 /obj/structure/stairs/perspective{
 	color = "#8B7B5B";
@@ -35210,6 +35997,11 @@
 "smQ" = (
 /turf/closed/wall/solaris/reinforced,
 /area/bosenmori/interior_regular/security_armory)
+"smR" = (
+/turf/closed/shuttle/dropship3{
+	icon_state = "92"
+	},
+/area/bosenmori/mountain/unknown_level_temple)
 "sna" = (
 /obj/item/weapon/broken_glass,
 /turf/open/floor/plating/platebot,
@@ -35688,6 +36480,11 @@
 	light_power = 0.25;
 	dir = 4
 	},
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
 /turf/open/floor/prison/floor_plate,
 /area/bosenmori/interior_heavy/Mai_ops)
 "sAW" = (
@@ -36051,6 +36848,15 @@
 "sJW" = (
 /turf/open/desert/desert_shore/shore_edge1/north,
 /area/bosenmori/outside/east_barrens)
+"sKk" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/pipes/vents/pump{
+	dir = 4
+	},
+/turf/closed/wall/rock{
+	color = "#967e73"
+	},
+/area/bosenmori/interior_heavy/Mai_nexus)
 "sKx" = (
 /turf/open/auto_turf/sand_white/layer0,
 /area/bosenmori/shuttles/drop1)
@@ -36344,6 +37150,19 @@
 	},
 /turf/open/floor/prison/sterile_white,
 /area/bosenmori/interior_glass/hospital)
+"sTa" = (
+/obj/structure/machinery/computer/dropship_weapons/dropship3,
+/obj/structure/phone_base/rotary{
+	name = "saipan Telephone";
+	phone_category = "Dropship";
+	phone_id = "saipan";
+	pixel_x = 11;
+	pixel_y = 16;
+	networks_receive = list("UPP")
+	},
+/obj/structure/blocker/invisible_wall,
+/turf/open/shuttle/dropship/medium_grey_single_wide_up_to_down,
+/area/bosenmori/mountain/unknown_level_temple)
 "sTm" = (
 /obj/structure/pipes/standard/simple/hidden/supply,
 /obj/structure/cable/heavyduty{
@@ -37051,7 +37870,9 @@
 /obj/effect/decal/strata_decals/grime/grime2{
 	dir = 8
 	},
-/turf/open/floor/prison/floor_plate,
+/turf/closed/wall/rock{
+	color = "#967e73"
+	},
 /area/bosenmori/interior_heavy/Mai_nexus)
 "toX" = (
 /obj/structure/pipes/standard/simple/hidden/supply{
@@ -37231,10 +38052,9 @@
 /turf/open/floor/prison/darkbrown2/southeast,
 /area/bosenmori/interior_glass/cargo)
 "tsC" = (
-/obj/item/stack/sheet/animalhide/cat{
-	anchored = 1
+/turf/closed/shuttle/dropship3/tornado{
+	icon_state = "67"
 	},
-/turf/closed/wall/mineral/sandstone/runed,
 /area/bosenmori/mountain/unknown_level_temple)
 "tsP" = (
 /obj/structure/largecrate/random/case/small,
@@ -37571,6 +38391,13 @@
 /obj/structure/platform,
 /turf/open/floor/prison/floor_plate,
 /area/bosenmori/interior_glass/living)
+"tCj" = (
+/obj/structure/barricade/sandbags/wired{
+	pixel_x = 3;
+	pixel_y = 0
+	},
+/turf/open/gm/dirt2,
+/area/bosenmori/mountain/unknown_level_temple)
 "tCl" = (
 /turf/closed/wall/solaris,
 /area/bosenmori/interior_heavy/Mai_food)
@@ -37737,17 +38564,9 @@
 /obj/structure/surface/table/holotable{
 	color = "#424a50"
 	},
-/obj/item/device/camera{
-	pixel_x = -3;
-	pixel_y = 11
-	},
 /obj/item/device/camera_film{
 	pixel_x = 17;
 	pixel_y = 14
-	},
-/obj/item/device/camera_film{
-	pixel_x = 11;
-	pixel_y = 7
 	},
 /obj/item/tool/hand_labeler,
 /turf/open/floor/interior/wood,
@@ -37797,6 +38616,12 @@
 /obj/structure/largecrate/supply/supplies/water,
 /turf/open/floor/prison/floor_marked,
 /area/bosenmori/interior_glass/cargo)
+"tIO" = (
+/obj/structure/shuttle/part/dropship3/transparent/nose_top_left,
+/turf/closed/wall/rock{
+	color = "#967e73"
+	},
+/area/bosenmori/mountain/unknown_level_temple)
 "tIS" = (
 /obj/structure/machinery/door_control/brbutton/alt{
 	id = "temple_actual3";
@@ -37875,9 +38700,14 @@
 	},
 /area/bosenmori/mountain/temple_proper)
 "tMy" = (
-/obj/effect/decal/remains/xeno,
-/turf/open/floor/kutjevo/plate,
-/area/bosenmori/mountain/unknown_level_temple)
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/prison/floor_plate,
+/area/bosenmori/interior_heavy/Mai_ops)
 "tMB" = (
 /obj/structure/filingcabinet/medical{
 	pixel_y = 17;
@@ -37906,6 +38736,12 @@
 	pixel_y = -5
 	},
 /obj/structure/blocker/invisible_wall,
+/obj/item/storage/backpack/marine/satchel/rto/army{
+	pixel_x = 12;
+	pixel_y = -14;
+	anchored = 1;
+	layer = 6.01
+	},
 /turf/open/gm/dirt2,
 /area/bosenmori/mountain/unknown_level_temple)
 "tMQ" = (
@@ -37982,6 +38818,13 @@
 	pixel_x = 0;
 	pixel_y = 7
 	},
+/turf/open/floor/interior/wood,
+/area/bosenmori/mountain/unknown_level_temple)
+"tOn" = (
+/obj/structure/bed/chair{
+	dir = 8
+	},
+/obj/effect/decal/cleanable/blood/squirt,
 /turf/open/floor/interior/wood,
 /area/bosenmori/mountain/unknown_level_temple)
 "tOp" = (
@@ -38184,6 +39027,11 @@
 /obj/effect/decal/cleanable/dirt,
 /turf/open/floor/prison/floor_plate,
 /area/bosenmori/interior_heavy/Mai_engineering)
+"tQK" = (
+/turf/closed/shuttle/dropship3/tornado{
+	icon_state = "104"
+	},
+/area/bosenmori/mountain/unknown_level_temple)
 "tQP" = (
 /obj/structure/closet/crate/construction,
 /obj/item/stack/sheet/metal/medium_stack,
@@ -38387,7 +39235,9 @@
 /obj/structure/pipes/standard/simple/hidden/supply{
 	dir = 8
 	},
-/turf/open/floor/plating/plating_catwalk/shiva,
+/turf/closed/wall/rock{
+	color = "#967e73"
+	},
 /area/bosenmori/interior_heavy/Mai_nexus)
 "tUu" = (
 /turf/open/floor/plating/platebot,
@@ -38486,6 +39336,10 @@
 /obj/structure/machinery/computer/communications/simple{
 	dir = 8
 	},
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
 /turf/open/floor/prison/floor_plate,
 /area/bosenmori/interior_heavy/Mai_ops)
 "tWD" = (
@@ -38753,6 +39607,10 @@
 "ueG" = (
 /obj/structure/prop/brazier/frame,
 /turf/open/gm/dirt2,
+/area/bosenmori/mountain/unknown_level_temple)
+"ueK" = (
+/obj/effect/decal/cleanable/blood/squirt,
+/turf/open/floor/interior/wood,
 /area/bosenmori/mountain/unknown_level_temple)
 "ufb" = (
 /obj/structure/window_frame/solaris/reinforced,
@@ -39089,6 +39947,11 @@
 	},
 /turf/open/floor/plating/prison,
 /area/bosenmori/interior_heavy/Mai_hall)
+"umr" = (
+/turf/closed/shuttle/dropship3/transparent{
+	icon_state = "98"
+	},
+/area/bosenmori/mountain/unknown_level_temple)
 "umy" = (
 /obj/structure/machinery/light/small/blue{
 	light_color = "#dae2ff";
@@ -39325,11 +40188,21 @@
 /turf/open/floor/strata/white_cyan1,
 /area/bosenmori/interior_heavy/Mai_food)
 "upQ" = (
-/obj/structure/bed/chair/hunter{
-	dir = 8;
-	name = "strange chair"
+/obj/structure/bed/chair/dropship/pilot{
+	dir = 1
 	},
-/turf/open/floor/kutjevo/multi_tiles,
+/obj/structure/prop/hybrisa/misc/blood/blood3,
+/obj/structure/prop/hybrisa/misc/blood{
+	pixel_x = -1;
+	pixel_y = 24;
+	layer = 5
+	},
+/obj/structure/prop/hybrisa/misc/blood{
+	pixel_x = -19;
+	pixel_y = -2;
+	layer = 5
+	},
+/turf/open/shuttle/dropship/medium_grey_single_wide_up_to_down,
 /area/bosenmori/mountain/unknown_level_temple)
 "upS" = (
 /obj/structure/cargo_container/horizontal/blue/top{
@@ -39530,6 +40403,16 @@
 /obj/effect/decal/cleanable/dirt,
 /turf/open/floor/kutjevo/tan/plate,
 /area/bosenmori/interior_glass/fitness)
+"uxv" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/turf/closed/wall/solaris/reinforced,
+/area/bosenmori/interior_heavy/Mai_ops)
 "uxC" = (
 /obj/structure/cargo_container/seegson/left,
 /turf/open/floor/plating,
@@ -39767,6 +40650,10 @@
 	},
 /turf/open/floor/prison/bright_clean2,
 /area/bosenmori/interior_regular/store)
+"uCD" = (
+/obj/effect/decal/cleanable/blood/squirt,
+/turf/open/floor/plating/plating_catwalk/shiva,
+/area/bosenmori/mountain/unknown_level_temple)
 "uCF" = (
 /obj/structure/stairs/perspective{
 	color = "#6e6e6e";
@@ -39809,6 +40696,18 @@
 /obj/structure/machinery/prop/almayer/computer/PC,
 /turf/open/floor/prison/sterile_white,
 /area/bosenmori/interior_regular/operations)
+"uDG" = (
+/obj/structure/barricade/sandbags/wired{
+	dir = 8;
+	pixel_y = -8;
+	pixel_x = 0
+	},
+/obj/structure/barricade/sandbags/wired{
+	dir = 1;
+	pixel_y = 5
+	},
+/turf/open/gm/dirt2,
+/area/bosenmori/mountain/unknown_level_temple)
 "uDT" = (
 /obj/structure/machinery/power/apc/power/north,
 /turf/open/floor/plating,
@@ -39911,10 +40810,20 @@
 	pixel_x = -7;
 	pixel_y = 3
 	},
-/obj/item/book/codebook/twe{
+/obj/item/book/codebook/clf{
 	pixel_x = 10;
-	pixel_y = 11
+	pixel_y = 9
 	},
+/obj/structure/sign/banners/clf_worn{
+	pixel_x = 0;
+	pixel_y = 29;
+	layer = 2.4
+	},
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
 /turf/open/floor/prison/floor_plate,
 /area/bosenmori/interior_heavy/Mai_ops)
 "uGz" = (
@@ -39938,6 +40847,12 @@
 /obj/effect/decal/cleanable/dirt,
 /turf/open/floor/prison/floor_plate,
 /area/bosenmori/interior_heavy/Mai_shipment)
+"uJH" = (
+/obj/structure/shuttle/part/tornado{
+	icon_state = "6"
+	},
+/turf/open/gm/dirt2,
+/area/bosenmori/mountain/unknown_level_temple)
 "uJJ" = (
 /turf/closed/wall/solaris/reinforced,
 /area/bosenmori/interior_heavy/Mai_shipment)
@@ -40140,6 +41055,14 @@
 /obj/effect/decal/cleanable/dirt,
 /turf/open/floor/prison/floor_plate,
 /area/bosenmori/interior_glass/offices)
+"uPH" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/turf/closed/wall/solaris/reinforced,
+/area/bosenmori/interior_heavy/Mai_ops)
 "uQd" = (
 /obj/structure/tent_curtain,
 /obj/effect/decal/siding{
@@ -40217,7 +41140,14 @@
 /turf/open/floor/prison/sterile_white,
 /area/bosenmori/interior_glass/food_processing)
 "uTJ" = (
-/turf/open/floor/kutjevo/multi_tiles,
+/obj/structure/shuttle/part/tornado/transparent{
+	icon_state = "32"
+	},
+/obj/effect/attach_point/fuel/tornado{
+	layer = 3.1;
+	dir = 1
+	},
+/turf/open/gm/dirt2,
 /area/bosenmori/mountain/unknown_level_temple)
 "uTM" = (
 /obj/structure/platform/mineral/sandstone/runed,
@@ -40995,6 +41925,13 @@
 /obj/effect/decal/cleanable/dirt,
 /turf/open/floor/prison/sterile_white,
 /area/bosenmori/interior_glass/hospital)
+"vqD" = (
+/obj/item/ammo_box/magazine/mk1/large/ap{
+	pixel_x = -11;
+	pixel_y = -9
+	},
+/turf/open/gm/dirt2,
+/area/bosenmori/mountain/unknown_level_temple)
 "vqI" = (
 /obj/structure/surface/rack{
 	color = "#8B7B5B"
@@ -41082,6 +42019,12 @@
 	},
 /turf/open/floor/prison/west,
 /area/bosenmori/interior_glass/nexus)
+"vsU" = (
+/obj/structure/platform_decoration{
+	dir = 4
+	},
+/turf/open/shuttle/dropship/medium_grey_single_wide_up_to_down,
+/area/bosenmori/mountain/unknown_level_temple)
 "vsZ" = (
 /obj/structure/machinery/colony_floodlight,
 /turf/open/floor/warningcorner/north,
@@ -41229,12 +42172,10 @@
 /turf/open/gm/dirt,
 /area/bosenmori/mountain/temple_ruins)
 "vxU" = (
-/obj/effect/decal/cleanable/dirt,
-/obj/structure/bed/chair/hunter{
-	dir = 8;
-	name = "strange chair"
+/obj/effect/decal/cleanable/blood/squirt,
+/turf/closed/wall/rock{
+	color = "#967e73"
 	},
-/turf/open/floor/kutjevo/multi_tiles,
 /area/bosenmori/mountain/unknown_level_temple)
 "vyA" = (
 /obj/structure/tunnel/maint_tunnel/no_xeno_desc{
@@ -41242,6 +42183,12 @@
 	},
 /turf/open/floor/prison/floor_plate,
 /area/bosenmori/interior_heavy/Mai_sewer)
+"vyS" = (
+/obj/effect/decal/cleanable/dirt,
+/turf/closed/wall/rock{
+	color = "#967e73"
+	},
+/area/bosenmori/interior_heavy/Mai_cargo)
 "vza" = (
 /obj/structure/disposalpipe/segment{
 	dir = 4
@@ -41485,6 +42432,11 @@
 	},
 /turf/open/floor/asteroidfloor,
 /area/bosenmori/interior_heavy/Mai_sewer)
+"vEv" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/turf/closed/wall/solaris,
+/area/bosenmori/interior_heavy/Mai_hall)
 "vEA" = (
 /obj/structure/machinery/vending/dinnerware,
 /obj/structure/machinery/light/small/blue{
@@ -41543,6 +42495,13 @@
 	light_power = 0.25;
 	dir = 4
 	},
+/obj/structure/prop/rock/black_ground,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
 /turf/open/floor/prison/floor_plate,
 /area/bosenmori/interior_heavy/Mai_ops)
 "vFh" = (
@@ -41600,6 +42559,11 @@
 	},
 /turf/open/gm/river/no_overlay,
 /area/bosenmori/interior_heavy/Mai_tree)
+"vGv" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/turf/closed/wall/solaris/reinforced/hull,
+/area/bosenmori/interior_heavy/Mai_hall)
 "vGU" = (
 /obj/structure/fence,
 /turf/open/auto_turf/sand_white/layer0,
@@ -41668,6 +42632,12 @@
 /obj/structure/machinery/power/apc/upgraded/power/north{
 	pixel_y = 25
 	},
+/obj/structure/prop/rock/black_ground,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
 /turf/open/floor/prison/floor_plate,
 /area/bosenmori/interior_heavy/Mai_ops)
 "vIZ" = (
@@ -41740,6 +42710,14 @@
 /obj/structure/flora/bush/ausbushes/ausbush,
 /turf/open/gm/dirt2,
 /area/bosenmori/mountain/clearing)
+"vLi" = (
+/obj/structure/shuttle/part/tornado/transparent{
+	icon_state = "46";
+	density = 0;
+	layer = 4.2
+	},
+/turf/open/gm/dirt2,
+/area/bosenmori/mountain/unknown_level_temple)
 "vLj" = (
 /obj/effect/decal/cleanable/dirt,
 /turf/open/floor/almayer/plating,
@@ -41754,6 +42732,10 @@
 /area/bosenmori/mountain/clearing)
 "vLo" = (
 /obj/structure/machinery/prop/almayer/CICmap/table/horizontal/segment/three,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
 /turf/open/floor/prison/floor_plate,
 /area/bosenmori/interior_heavy/Mai_ops)
 "vLx" = (
@@ -41919,6 +42901,11 @@
 "vOR" = (
 /turf/closed/wall/solaris/reinforced,
 /area/bosenmori/outside/north_barrens)
+"vPf" = (
+/obj/structure/prop/rock/black_ground,
+/obj/effect/decal/cleanable/blood/squirt,
+/turf/open/gm/dirt2,
+/area/bosenmori/mountain/unknown_level_temple)
 "vPs" = (
 /obj/structure/prop/invuln/lattice_prop{
 	icon_state = "lattice12";
@@ -42723,6 +43710,11 @@
 	},
 /turf/open/floor/plating,
 /area/bosenmori/shuttles/drop2)
+"woq" = (
+/obj/item/stool,
+/obj/effect/decal/cleanable/blood,
+/turf/open/gm/dirt2,
+/area/bosenmori/mountain/unknown_level_temple)
 "woF" = (
 /turf/open/auto_turf/strata_grass/layer0_mud,
 /area/bosenmori/outside/west_barrens)
@@ -42922,6 +43914,13 @@
 "wuD" = (
 /turf/open/auto_turf/strata_grass/layer0_mud,
 /area/bosenmori/mountain/temple_proper)
+"wuG" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/plating/plating_catwalk/shiva,
+/area/bosenmori/interior_heavy/Mai_ops)
 "wvl" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/structure/sign/safety/fridge{
@@ -43174,12 +44173,10 @@
 /turf/open/auto_turf/sand/layer0,
 /area/bosenmori/outside/east_barrens)
 "wDU" = (
-/obj/structure/stairs/perspective{
-	color = "#b29082";
-	icon_state = "p_stair_full";
-	dir = 8
+/obj/structure/shuttle/part/tornado/transparent{
+	icon_state = "16"
 	},
-/turf/open/floor/kutjevo/tiles,
+/turf/open/gm/dirt2,
 /area/bosenmori/mountain/unknown_level_temple)
 "wDX" = (
 /obj/docking_port/stationary/emergency_response/port2{
@@ -43230,7 +44227,11 @@
 	pixel_x = 1
 	},
 /obj/effect/decal/cleanable/dirt,
-/turf/open/floor/prison/sterile_white,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/turf/closed/wall/rock{
+	color = "#967e73"
+	},
 /area/bosenmori/interior_heavy/Mai_ops)
 "wFD" = (
 /obj/structure/surface/rack{
@@ -43555,12 +44556,12 @@
 /turf/open/floor/almayer/plating,
 /area/bosenmori/interior_glass/corporate)
 "wOL" = (
-/obj/structure/stairs/perspective{
-	color = "#b29082";
-	icon_state = "p_stair_full"
-	},
-/turf/open/floor/kutjevo/tiles,
-/area/bosenmori/mountain/unknown_level_temple)
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/turf/closed/wall/solaris/reinforced,
+/area/bosenmori/interior_heavy/Mai_hall)
 "wPb" = (
 /obj/structure/closet/secure_closet/freezer/fridge/full,
 /turf/open/floor/prison/blue/west,
@@ -43573,12 +44574,20 @@
 /obj/effect/decal/cleanable/dirt,
 /turf/open/floor/prison/sterile_white,
 /area/bosenmori/interior_heavy/Mai_research)
+"wPL" = (
+/obj/effect/decal/cleanable/blood/splatter,
+/turf/open/gm/dirt2,
+/area/bosenmori/mountain/unknown_level_temple)
 "wPM" = (
 /mob/living/simple_animal/cow{
 	name = "Irene"
 	},
 /turf/open/auto_turf/sand/layer0,
 /area/bosenmori/outside/north_area)
+"wPP" = (
+/obj/structure/prop/rock/brown,
+/turf/open/shuttle/dropship/light_grey_top_right,
+/area/bosenmori/mountain/unknown_level_temple)
 "wPU" = (
 /obj/structure/machinery/door/airlock/multi_tile/almayer/generic2/glass/autoname{
 	req_one_access = list(100,200)
@@ -43713,10 +44722,10 @@
 /turf/open/floor/wood/ship,
 /area/bosenmori/interior_heavy/Mai_corpo)
 "wSw" = (
-/obj/structure/fence,
 /obj/structure/platform/mineral/sandstone/runed{
 	dir = 1
 	},
+/obj/structure/fence/slim/dark,
 /turf/open/gm/dirt2,
 /area/bosenmori/mountain/unknown_level_temple)
 "wSL" = (
@@ -43993,13 +45002,11 @@
 /turf/open/floor/strata/faux_wood,
 /area/bosenmori/interior_glass/living)
 "xbr" = (
-/obj/structure/stairs/perspective{
-	color = "#b29082";
-	icon_state = "p_stair_full";
-	dir = 6
-	},
-/turf/open/floor/kutjevo/tiles,
-/area/bosenmori/mountain/unknown_level_temple)
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/turf/closed/wall/solaris/reinforced,
+/area/bosenmori/interior_heavy/Mai_ops)
 "xbv" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/effect/projector{
@@ -44029,9 +45036,13 @@
 /area/bosenmori/interior_glass/corporate)
 "xcv" = (
 /obj/effect/decal/cleanable/dirt,
-/obj/effect/decal/remains/xeno,
-/turf/open/floor/kutjevo/plate,
-/area/bosenmori/mountain/unknown_level_temple)
+/obj/structure/pipes/standard/simple/hidden/supply{
+	dir = 1
+	},
+/turf/closed/wall/rock{
+	color = "#967e73"
+	},
+/area/bosenmori/interior_heavy/Mai_nexus)
 "xcy" = (
 /obj/structure/pipes/vents/pump{
 	dir = 4
@@ -44122,6 +45133,12 @@
 	},
 /turf/open/auto_turf/strata_grass/layer0_mud,
 /area/bosenmori/outside/west_area)
+"xef" = (
+/obj/structure/shuttle/part/tornado/transparent{
+	icon_state = "33"
+	},
+/turf/open/gm/dirt2,
+/area/bosenmori/mountain/unknown_level_temple)
 "xeg" = (
 /obj/effect/step_trigger/clone_cleaner,
 /obj/structure/barricade/handrail/wire{
@@ -44238,6 +45255,13 @@
 /obj/structure/pipes/standard/simple/hidden/supply,
 /turf/open/floor/plating/plating_catwalk/shiva,
 /area/bosenmori/interior_glass/offices)
+"xhI" = (
+/obj/structure/platform_decoration/mineral/sandstone/runed{
+	dir = 8
+	},
+/obj/structure/shuttle/part/dropship3/transparent/outer_right_weapons,
+/turf/open/gm/dirt2,
+/area/bosenmori/mountain/unknown_level_temple)
 "xhJ" = (
 /obj/structure/flora/grass/tallgrass/desert/corner{
 	color = "#bfff00";
@@ -44332,6 +45356,11 @@
 	},
 /turf/open/auto_turf/sand_white/layer0,
 /area/bosenmori/mountain/unknown_level_temple)
+"xlF" = (
+/turf/closed/shuttle/dropship3/tornado{
+	icon_state = "73"
+	},
+/area/bosenmori/mountain/unknown_level_temple)
 "xlK" = (
 /turf/open/desert/desert_shore/shore_corner2,
 /area/bosenmori/outside/west_barrens)
@@ -44417,6 +45446,14 @@
 /obj/effect/decal/cleanable/dirt,
 /turf/open/floor/prison/sterile_white,
 /area/bosenmori/interior_glass/living)
+"xom" = (
+/obj/structure/shuttle/part/tornado/transparent{
+	icon_state = "40";
+	density = 0;
+	layer = 4.2
+	},
+/turf/open/gm/dirt2,
+/area/bosenmori/mountain/unknown_level_temple)
 "xoo" = (
 /obj/effect/decal/siding{
 	icon_state = "siding8"
@@ -44923,10 +45960,6 @@
 	color = "#ffe6e6"
 	},
 /obj/effect/decal/cleanable/dirt,
-/obj/item/book/codebook/twe{
-	pixel_x = -3;
-	pixel_y = 7
-	},
 /obj/item/storage/box/pdt_kit{
 	pixel_x = 4;
 	pixel_y = 2
@@ -44962,8 +45995,18 @@
 /obj/effect/decal/cleanable/dirt,
 /turf/open/floor/prison/bright_clean2,
 /area/bosenmori/interior_glass/cargo)
+"xCI" = (
+/obj/structure/shuttle/part/tornado/transparent{
+	icon_state = "27"
+	},
+/turf/open/gm/dirt2,
+/area/bosenmori/mountain/unknown_level_temple)
 "xCS" = (
 /obj/structure/bed/chair,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
 /turf/open/floor/prison/floor_plate,
 /area/bosenmori/interior_heavy/Mai_ops)
 "xCY" = (
@@ -45088,9 +46131,9 @@
 /obj/structure/surface/table/holotable{
 	color = "#424a50"
 	},
-/obj/item/storage/fancy/trading_card/green{
+/obj/item/weapon/gun/rifle/m41aMK1/army{
 	pixel_x = 4;
-	pixel_y = -1
+	pixel_y = -7
 	},
 /turf/open/floor/plating/plating_catwalk/shiva,
 /area/bosenmori/mountain/unknown_level_temple)
@@ -45344,8 +46387,18 @@
 /turf/open/floor/plating/plating_catwalk/shiva,
 /area/bosenmori/interior_glass/shipment)
 "xLw" = (
-/obj/effect/decal/remains/xeno,
-/turf/open/floor/kutjevo/multi_tiles,
+/obj/structure/bed/chair/dropship/passenger{
+	dir = 4
+	},
+/obj/structure/machinery/cm_vending/sorted/medical/wall_med{
+	pixel_y = 26;
+	pixel_x = 10
+	},
+/obj/structure/extinguisher_cabinet/lifeboat{
+	pixel_y = 27;
+	pixel_x = -2
+	},
+/turf/open/shuttle/dropship/medium_grey_single_wide_up_to_down,
 /area/bosenmori/mountain/unknown_level_temple)
 "xLB" = (
 /obj/structure/flora/tree/joshua,
@@ -45559,6 +46612,11 @@
 	},
 /turf/open/floor/plating/plating_catwalk/shiva,
 /area/bosenmori/interior_regular/engineering)
+"xRL" = (
+/turf/closed/shuttle/dropship3{
+	icon_state = "94"
+	},
+/area/bosenmori/mountain/unknown_level_temple)
 "xSb" = (
 /obj/structure/prop/invuln/overhead_pipe,
 /turf/closed/wall/solaris/reinforced,
@@ -45833,6 +46891,11 @@
 	},
 /turf/open/floor/prison/sterile_white,
 /area/bosenmori/interior_regular/store)
+"yai" = (
+/obj/structure/prop/rock/black_ground,
+/obj/effect/decal/cleanable/blood,
+/turf/open/shuttle/dropship/light_grey_single_wide_up_to_down,
+/area/bosenmori/mountain/unknown_level_temple)
 "yan" = (
 /obj/effect/decal/cleanable/dirt,
 /obj/effect/projector{
@@ -46042,6 +47105,14 @@
 	},
 /turf/open/floor/prison/sterile_white,
 /area/bosenmori/interior_regular/store)
+"ydo" = (
+/obj/effect/decal/cleanable/blood/squirt,
+/obj/structure/barricade/sandbags/wired{
+	pixel_x = 3;
+	pixel_y = 0
+	},
+/turf/open/gm/dirt2,
+/area/bosenmori/mountain/unknown_level_temple)
 "ydA" = (
 /obj/structure/disposalpipe/segment{
 	dir = 4
@@ -46263,6 +47334,11 @@
 	},
 /turf/open/floor/prison/sterile_white,
 /area/bosenmori/interior_glass/hospital)
+"yjm" = (
+/turf/closed/shuttle/dropship3/transparent{
+	icon_state = "89"
+	},
+/area/bosenmori/mountain/unknown_level_temple)
 "yjI" = (
 /obj/structure/surface/rack,
 /obj/item/stack/sheet/metal/large_stack,
@@ -74207,16 +75283,16 @@ rLt
 doZ
 wXf
 wXf
-osA
-osA
+wXf
+wXf
 imF
 imF
-osA
-osA
+wXf
+wXf
 imF
 imF
-osA
-osA
+wXf
+wXf
 wXf
 gYa
 tJx
@@ -74434,7 +75510,7 @@ jTi
 rLt
 rLt
 nJj
-gfN
+wXf
 eQu
 nwA
 qtK
@@ -74662,7 +75738,7 @@ iXM
 fSW
 nJj
 nJj
-gfN
+wXf
 xCd
 aNh
 haF
@@ -75119,7 +76195,7 @@ dbE
 dbE
 bNp
 bNp
-gfN
+wXf
 cIy
 skZ
 ldh
@@ -75132,7 +76208,7 @@ eAP
 eAP
 eAP
 hWY
-osA
+wXf
 tJx
 qfr
 jkD
@@ -75816,7 +76892,7 @@ eAP
 haF
 eAP
 yfr
-osA
+wXf
 iur
 djy
 jkD
@@ -76044,7 +77120,7 @@ eAP
 iay
 opf
 fCX
-osA
+wXf
 nHC
 dkL
 jkD
@@ -121958,11 +123034,11 @@ dOC
 dOC
 dOC
 dOC
-vXP
-vXP
-vXP
-dOC
-dOC
+klm
+klm
+klm
+klm
+klm
 klm
 klm
 dOC
@@ -122184,15 +123260,15 @@ dOC
 dOC
 dOC
 dOC
-vXP
-vXP
-rvQ
-rvQ
-rvQ
-klm
 dOC
+dOC
+xom
+hXi
+dqh
+ciS
 klm
-vXP
+klm
+klm
 vXP
 rvQ
 rvQ
@@ -122401,24 +123477,24 @@ dOC
 dOC
 dOC
 dOC
-biv
-biv
-biv
-dOC
-vXP
-bBo
-tiU
-xFr
-biv
 dOC
 dOC
 dOC
-tdi
+nGJ
+kVX
+eLv
+tsC
+dOC
 rvQ
-rvQ
-rvQ
-klm
-dOC
+dIl
+mAG
+hOA
+vLi
+imU
+rCD
+oHm
+hRN
+koY
 dOC
 rvQ
 rvQ
@@ -122629,24 +123705,24 @@ dOC
 dOC
 dOC
 dOC
-biv
-biv
-biv
-xFr
-tiU
-vXP
-vXP
-qDZ
-biv
-biv
-biv
-biv
-blc
-rvQ
-rvQ
-rvQ
-dOC
-klm
+tIO
+osA
+smR
+pNT
+mrG
+xLw
+dIx
+dBI
+dCr
+iFI
+slS
+iFI
+aGx
+dIl
+mAG
+hOA
+pIV
+keU
 rvQ
 rvQ
 rvQ
@@ -122857,26 +123933,26 @@ dOC
 dOC
 dOC
 dOC
-biv
-biv
-biv
-qDZ
-vXP
-tAQ
-vXP
-biv
-biv
-biv
-biv
-biv
-blc
+eHE
+bmZ
+bon
+upQ
+pSD
+jvf
+dls
+mJK
+mJK
+ajd
+dls
+lLm
+lla
+vsU
+gHC
+dBI
+aue
+rvQ
+rvQ
 buL
-rvQ
-rvQ
-klm
-klm
-rvQ
-rvQ
 rvQ
 dOC
 dOC
@@ -123085,24 +124161,24 @@ biv
 dOC
 dOC
 dOC
-biv
-biv
-biv
-biv
-vXP
-vXP
-vXP
-biv
-biv
-biv
-biv
-biv
-blc
+eHE
+nfM
+reF
+qUz
+bdI
+rHw
+rJr
+dHM
+erB
+dHM
+gHT
+rHw
+gNg
+yai
+oCk
+mJK
+rzu
 rvQ
-rvQ
-rvQ
-klm
-qzo
 rvQ
 rvQ
 rvQ
@@ -123313,25 +124389,25 @@ biv
 dOC
 dOC
 dOC
-biv
-biv
-biv
-biv
-biv
-biv
-biv
-biv
-biv
-dOC
-klm
-dOC
-jdt
+eHE
+umr
+sTa
+jKi
+pSD
+wPP
+mJK
+rJf
+dls
+mJK
+mJK
+buL
 rvQ
+rNa
+bMR
+dBI
+rzu
 rvQ
-rvQ
-rvQ
-rvQ
-rvQ
+mIk
 rvQ
 rvQ
 qSc
@@ -123469,7 +124545,7 @@ fOZ
 hBU
 gVJ
 jbF
-fhs
+sbs
 xjp
 gVJ
 qQu
@@ -123541,27 +124617,27 @@ biv
 dOC
 dOC
 dOC
-dOC
-dOC
-lly
-ykD
-ykD
-ykD
-ykD
-ykD
-ykD
-dOC
-klm
-klm
+lyn
+mIT
+xRL
+yjm
+mrG
+fpF
+scl
+dBI
+hZH
+iYz
+scl
+gNg
 rvQ
+onS
+grr
+rXZ
 rvQ
-rvQ
-rvQ
-mIk
 rvQ
 etT
-rvQ
-rvQ
+tQK
+lBM
 rvQ
 rvQ
 rvQ
@@ -123697,7 +124773,7 @@ kMK
 jee
 gVJ
 tUp
-gdQ
+sxk
 gVJ
 gVJ
 gVJ
@@ -123772,24 +124848,24 @@ dOC
 dOC
 dOC
 bYH
-tdi
-mIk
-rvQ
+xhI
+ggs
+xlF
 lVf
-tpC
+lVf
 kpM
+onS
+grr
+rXZ
+buL
+xom
+gea
+pTb
+wDU
 rvQ
-rvQ
-klm
-klm
-rvQ
-qSc
-rvQ
-rvQ
-lVf
 tpC
 lln
-rvQ
+rlJ
 rvQ
 rvQ
 rvQ
@@ -123917,14 +124993,14 @@ lhO
 sZC
 fhs
 fhs
+sxk
 gdQ
 gdQ
 gdQ
-gdQ
-euU
-gdQ
-gdQ
-euU
+etw
+sxk
+sxk
+etw
 gdQ
 gVJ
 gVJ
@@ -124002,22 +125078,22 @@ biv
 biv
 blc
 rvQ
-rvQ
-rvQ
+bdL
 lCc
-buL
-rvQ
-rvQ
-rvQ
-klm
-rvQ
-rvQ
-rvQ
-rvQ
+lCc
+dwT
+bia
+uTJ
+pTb
+wDU
+imU
+xef
+xCI
+pPN
 rvQ
 mqd
 rvQ
-rvQ
+uJH
 mIk
 rvQ
 pOT
@@ -124149,9 +125225,9 @@ gdQ
 vkL
 vkL
 nri
-pZq
-vkL
-vkL
+sKk
+sxk
+sxk
 mBa
 gdQ
 vHK
@@ -124233,14 +125309,14 @@ ldi
 ldi
 ldi
 ldi
-tdi
-rvQ
-rvQ
-rvQ
+hBZ
+pIS
+xef
+xCI
+pPN
 qrq
 qrq
-qrq
-rvQ
+buL
 rvQ
 buL
 rvQ
@@ -124375,12 +125451,12 @@ sZC
 sZC
 slM
 gdQ
+sbs
 fhs
 fhs
-fhs
-gdQ
-gdQ
-vPs
+sxk
+sxk
+jiY
 gdQ
 gdQ
 fhs
@@ -124466,7 +125542,7 @@ tdi
 rvQ
 rvQ
 tHj
-nDx
+gXI
 idY
 rvQ
 rvQ
@@ -124594,7 +125670,7 @@ otg
 iTO
 njJ
 cAQ
-hdu
+dch
 hdu
 xUX
 tlk
@@ -124830,7 +125906,7 @@ sZC
 fhs
 eQh
 gdQ
-gdQ
+sxk
 gVJ
 gVJ
 gVJ
@@ -125057,9 +126133,9 @@ tMQ
 sZC
 vkL
 gdQ
-vkL
-gdQ
-qQu
+sxk
+sxk
+sxk
 gVJ
 gVJ
 gGW
@@ -125110,24 +126186,24 @@ dOC
 dOC
 dOC
 biv
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
 biv
-biv
-biv
-tGH
-etw
-tGH
-tsC
-tGH
-biv
-biv
-biv
-hsC
-mVJ
-hsC
-biv
-biv
-peM
-peM
+dKJ
+dKJ
+dKJ
 biv
 biv
 hsC
@@ -125279,19 +126355,19 @@ pBV
 iBz
 tYl
 jIw
-liO
+wsa
 asw
 liO
 gVJ
 sZC
-sZC
-hZH
-gdQ
-bmO
-gdQ
-gdQ
-gdQ
-gdQ
+sxk
+sxk
+sxk
+itC
+sxk
+sxk
+sxk
+sxk
 maJ
 bUo
 bUo
@@ -125338,22 +126414,22 @@ dOC
 dOC
 biv
 biv
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
 biv
-tGH
-hsC
-xcv
-gkI
-gkI
-gkI
-hsC
-iRS
-biv
-biv
-biv
-hsC
-rli
-uEW
-xXW
+dKJ
 dKJ
 dKJ
 dKJ
@@ -125506,20 +126582,20 @@ kPf
 ftn
 tan
 xRD
-liO
-liO
+wsa
+wsa
 cmH
 qIB
 ljr
-jpx
-jpx
-bUo
+xcv
+xcv
+pnE
 pnE
 xcz
-jpx
-bUo
+xcv
 pnE
-xcz
+pnE
+xcv
 fyt
 fhs
 woS
@@ -125566,24 +126642,24 @@ dOC
 dOC
 biv
 biv
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
 biv
-gkI
-dtl
-keU
-dls
-keU
-iFI
-dtl
-iFI
-iFI
-hsC
-biv
-biv
-tRU
-kUM
 dKJ
-erY
-xXW
+dKJ
+dKJ
 dKJ
 ybb
 tRU
@@ -125739,16 +126815,16 @@ liO
 asw
 jIw
 sZC
-gdQ
-gdQ
-gdQ
+sxk
+sxk
+sxk
 toW
 fhs
 fhs
 fhs
-gdQ
-gdQ
-euU
+sxk
+sxk
+etw
 fhs
 gVJ
 gVJ
@@ -125794,24 +126870,24 @@ dOC
 dOC
 biv
 tGH
-wDU
-gNg
-dCr
-oAd
-ohG
-oAd
-oAd
-ohG
-ohG
-hXi
-gkI
-tMy
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
 biv
-gpP
-rHw
 dKJ
-xXW
-pPN
+dKJ
+dKJ
 rvQ
 rvQ
 xXW
@@ -125968,16 +127044,16 @@ oOy
 itL
 gVJ
 gVJ
-lVk
-lVk
-lVk
-lVk
+iRS
+iRS
+iRS
+iRS
 jCO
-lVk
-lVk
-lVk
+iRS
+efZ
+efZ
 tUp
-gdQ
+sxk
 gVJ
 gVJ
 gVJ
@@ -126022,23 +127098,23 @@ dOC
 dOC
 nav
 gsf
-gsf
-wOL
-uTJ
-rzu
-jiY
-lxS
-rzu
-rzu
-mAG
-uTJ
-hsC
-xXW
-peM
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+biv
 dKJ
 dKJ
-tpC
-xXW
 dKJ
 dKJ
 xXW
@@ -126196,16 +127272,16 @@ tan
 tan
 gVJ
 sxk
-tDR
-lVk
+ohG
+fxO
 fXU
-naP
+tMy
 qvu
-qvu
+pug
 naP
-lVk
-nbq
-fhs
+ohG
+gAQ
+sbs
 qQu
 gVJ
 qQu
@@ -126250,23 +127326,23 @@ dOC
 dOC
 tGH
 odH
-hRo
-wOL
-mrG
-rzu
-baf
-hXi
-hXi
-rgW
-rCD
-hXi
-gkI
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+biv
 dKJ
-peM
 dKJ
-rvQ
-xXW
-xXW
 dKJ
 dKJ
 xXW
@@ -126424,14 +127500,14 @@ iUc
 tan
 jly
 jly
-lVk
-lVk
+xbr
+fxO
 vIY
-qvu
-qvu
+nPj
 qvu
 naP
-lVk
+naP
+ohG
 gTH
 sVX
 gdQ
@@ -126478,24 +127554,24 @@ dOC
 dOC
 jwd
 hRo
-gsf
-wOL
-xLw
-erB
-rCD
-dBI
-rCD
-rCD
-kdx
-uTJ
-gkI
-xXW
-peM
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+biv
 dKJ
 dKJ
 dKJ
-dKJ
-eeO
 dKJ
 dKJ
 dKJ
@@ -126649,17 +127725,17 @@ tan
 lTI
 tuk
 gmD
-tan
+wsa
 jly
 jly
-lVk
+xbr
 uGg
-qvu
+nPj
 qOt
 rYT
-qvu
-qvu
-lVk
+mLG
+cpV
+xbr
 sVv
 hbZ
 cTX
@@ -126706,24 +127782,24 @@ dOC
 dOC
 biv
 tGH
-aXj
-xbr
-hXi
-vxU
-vxU
-vxU
-vxU
-vxU
-upQ
-mrG
-gkI
-gkI
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
 biv
-gpP
-rHw
-iCo
 dKJ
-xXW
+dKJ
+dKJ
 hWn
 dJV
 bUq
@@ -126743,7 +127819,7 @@ xXW
 iHy
 mVJ
 uEW
-dKJ
+fji
 dKJ
 jmY
 mVJ
@@ -126876,18 +127952,18 @@ wsa
 tan
 hCO
 dZe
-bdI
-xcO
+wsa
+wsa
 jly
 jly
-lVk
+xbr
 hjJ
 ngH
 ldM
 vLo
 qvu
 jWs
-lVk
+xbr
 gVJ
 czW
 iTz
@@ -126934,24 +128010,24 @@ dOC
 dOC
 biv
 biv
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
 biv
-hsC
-keU
-keU
-iFI
-dtl
-iFI
-dtl
-iFI
-gkI
-iFI
-biv
-biv
-hFZ
-wtQ
 dKJ
 dKJ
-tpC
+dKJ
 xXW
 fnn
 irp
@@ -127104,18 +128180,18 @@ wsa
 tan
 tan
 xcO
-xcO
-xcO
-jly
-jly
+vyS
+vyS
+iOa
+iOa
+fxO
 lVk
-lVk
-naP
-qvu
-qvu
+tMy
+nPj
+eTM
 xCS
 qGq
-lVk
+xbr
 sZC
 fmY
 hOw
@@ -127162,21 +128238,21 @@ dOC
 dOC
 biv
 biv
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
 biv
-tGH
-tMy
-hsC
-hsC
-gkI
-gkI
-hsC
-hsC
-biv
-biv
-biv
-hsC
-rli
-juP
 dKJ
 dKJ
 dKJ
@@ -127202,7 +128278,7 @@ dKJ
 dKJ
 dKJ
 dKJ
-dKJ
+fji
 dKJ
 xXW
 xXW
@@ -127331,19 +128407,19 @@ wsa
 wsa
 jly
 jly
-lVk
-lVk
-lVk
-lVk
-lVk
-lVk
-lVk
+iRS
+rgW
+rgW
+gCN
+gCN
+uPH
+uxv
 vEZ
-qvu
+tMy
 qvu
 qvu
 row
-lVk
+xbr
 sZC
 rwH
 nbq
@@ -127390,24 +128466,24 @@ dOC
 dOC
 dOC
 biv
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
+dOC
 biv
-biv
-biv
-tGH
-cto
-tGH
-efZ
-tGH
-biv
-biv
-biv
-hsC
-mVJ
-hsC
-biv
-biv
-peM
-peM
+dKJ
+dKJ
+dKJ
 biv
 biv
 hsC
@@ -127425,13 +128501,13 @@ mVJ
 uEW
 cVX
 bYX
-xXW
+gfN
 dKJ
 dKJ
 tnj
 ykD
 ykD
-ykD
+aXj
 ykD
 ykD
 ykD
@@ -127559,19 +128635,19 @@ wsa
 wsa
 jly
 jly
-lVk
+iRS
 lDY
-qvu
+iHf
 bHX
-naP
+ohG
 pQJ
 lVk
 lVk
-jWP
-jWP
-jWP
-lVk
-lVk
+gdj
+wuG
+wuG
+fxO
+xbr
 gVJ
 gVJ
 cSO
@@ -127660,13 +128736,13 @@ jdt
 rvQ
 rvQ
 rvQ
-rvQ
-rvQ
+uDG
+dYh
 iUQ
 rvQ
 nHz
-rvQ
-rvQ
+mHI
+qIn
 rvQ
 rvQ
 biv
@@ -127787,19 +128863,19 @@ wsa
 wsa
 jly
 jly
-lVk
+rgW
 pYc
-naP
+nPj
 qvu
-qvu
-qvu
+eTM
+fVZ
 lAt
+tMy
+jif
 qvu
-naP
-qvu
-naP
+nPj
 fwD
-lVk
+xbr
 qJb
 mvF
 nQO
@@ -127888,19 +128964,19 @@ xoD
 xoD
 xoD
 jIX
+mVZ
 rvQ
-rvQ
-rvQ
+ydo
 qSc
 nHz
-rvQ
-mIk
+mVZ
+baf
 rvQ
 rvQ
 rvQ
 rvQ
 dOC
-rvQ
+lxS
 rvQ
 eFQ
 qSc
@@ -128015,19 +129091,19 @@ wsa
 wsa
 jly
 jly
-lVk
+rgW
 gaU
-qvu
-naP
+eTM
+nPj
 nEP
-naP
+azz
 jWP
 sAT
-naP
-qvu
-qvu
+tMy
+cto
+ohK
 dWP
-lVk
+rgW
 qJb
 mvF
 fKW
@@ -128116,12 +129192,12 @@ drb
 nDx
 rdq
 rvQ
-rvQ
+lxS
 rvQ
 rvQ
 rvQ
 nHz
-rvQ
+mVZ
 rvQ
 rvQ
 qzo
@@ -128243,19 +129319,19 @@ tan
 tan
 jly
 jly
-lVk
+rgW
 kKn
-qvu
+fDb
 fHA
 tWB
 lxY
 lVk
-lVk
-lVk
+fxO
+fxO
 ecI
-lVk
-lVk
-lVk
+rgW
+rgW
+rgW
 qJb
 mvF
 fKW
@@ -128335,7 +129411,7 @@ biv
 tnj
 ykD
 ykD
-ykD
+aXj
 ykD
 jdt
 rvQ
@@ -128349,16 +129425,16 @@ rvQ
 qrq
 qrq
 jpj
-rvQ
+odV
 rvQ
 rvQ
 dOC
 dOC
-rvQ
+lxS
 buL
 rvQ
 rvQ
-rvQ
+lxS
 vXP
 tLR
 sYg
@@ -128471,21 +129547,21 @@ xkz
 tan
 jly
 jly
-lVk
+rgW
 mjf
+xbr
+xbr
+xbr
+uxv
 lVk
-lVk
-lVk
-lVk
-lVk
-tDR
-lVk
+naP
+fxO
 eeo
 wFn
 lsB
-lVk
-gEc
-mvF
+gCN
+jly
+jly
 fKW
 qJb
 wfU
@@ -128580,7 +129656,7 @@ tOm
 rvQ
 rvQ
 dOC
-dOC
+vxU
 eFQ
 eFQ
 rvQ
@@ -128699,22 +129775,22 @@ xkz
 tan
 jly
 gcH
-gcH
-alU
-gcH
-qJb
-gEc
-gEc
-qJb
-tDR
-lVk
+mwC
+kdx
+vGv
+oqU
+vEv
+rJS
+wOL
+ohG
+xbr
 gCN
-fji
+gCN
 kcN
-lVk
-gEc
-fgz
-fKW
+gCN
+jly
+iOa
+kqA
 qJb
 wfU
 wfU
@@ -128789,10 +129865,10 @@ dOC
 dOC
 ykD
 jdt
+lxS
 rvQ
 rvQ
-rvQ
-mIk
+baf
 rvQ
 rvQ
 pOT
@@ -128935,12 +130011,12 @@ cyJ
 qlf
 qJb
 tDR
-lVk
-lVk
-lVk
-lVk
-lVk
-gEc
+tDR
+tDR
+tDR
+tDR
+tDR
+jly
 iOa
 jKg
 qJb
@@ -129036,7 +130112,7 @@ oQM
 rvQ
 buL
 rvQ
-rvQ
+lxS
 rvQ
 vXP
 dOC
@@ -129161,13 +130237,13 @@ gcH
 qJb
 gBP
 cow
-qJb
+jly
 tDR
 tDR
 tDR
 tDR
 tDR
-aVz
+tDR
 gEc
 bUQ
 jKg
@@ -129261,7 +130337,7 @@ nHz
 bpm
 bpm
 eaZ
-rvQ
+lxS
 rvQ
 rvQ
 qSc
@@ -129388,13 +130464,13 @@ gcH
 gcH
 qJb
 iFk
-vqv
-qJb
+dtl
+jly
 tDR
 tDR
 tDR
 tDR
-aVz
+tDR
 aVz
 gEc
 mvF
@@ -129616,11 +130692,11 @@ qJb
 qJb
 qJb
 qJb
-dHs
-qJb
-qJb
-qJb
-qJb
+jly
+jly
+jly
+jly
+jly
 gEc
 gEc
 gEc
@@ -129710,13 +130786,13 @@ biv
 biv
 biv
 fsz
-tGa
-rvQ
-rvQ
-eFQ
-rvQ
+qIn
+qIn
 rvQ
 eFQ
+rvQ
+rvQ
+uCD
 rvQ
 njR
 dOC
@@ -129939,9 +131015,9 @@ biv
 biv
 aQR
 rvQ
-rvQ
-rvQ
-eFQ
+lxS
+eKD
+jIy
 eFQ
 eFQ
 rvQ
@@ -130159,17 +131235,17 @@ biv
 biv
 biv
 biv
-biv
+kqE
 biv
 biv
 tnj
 ykD
 ykD
 jdt
+gNg
 rvQ
 rvQ
-rvQ
-rvQ
+tCj
 rvQ
 eFQ
 rvQ
@@ -130386,14 +131462,14 @@ dOC
 dOC
 dOC
 dOC
-ykD
+aXj
 ykD
 oSj
 oSj
 hSb
-buL
+vPf
 rvQ
-rvQ
+gNg
 rvQ
 qSc
 rvQ
@@ -130625,7 +131701,7 @@ rvQ
 tML
 raR
 exC
-rvQ
+wPL
 rvQ
 nHz
 njR
@@ -130845,11 +131921,11 @@ dOC
 rvQ
 rvQ
 tuK
-vDg
+gOH
 nDx
 rvQ
 mIk
-rvQ
+oAd
 rvQ
 rvQ
 rvQ
@@ -131075,10 +132151,10 @@ rvQ
 ays
 ljl
 lum
-rvQ
+gNg
 rvQ
 wLi
-wLi
+woq
 rvQ
 rvQ
 eFQ
@@ -131297,7 +132373,7 @@ dOC
 dOC
 dOC
 dOC
-rvQ
+lxS
 rvQ
 rvQ
 nDx
@@ -131307,7 +132383,7 @@ rvQ
 eFQ
 xGg
 lXQ
-eFQ
+uCD
 rvQ
 rvQ
 rvQ
@@ -131535,9 +132611,9 @@ rvQ
 eFQ
 kET
 gpM
-eFQ
+gxk
 rvQ
-rvQ
+oAd
 mIk
 nHz
 njR
@@ -131754,20 +132830,20 @@ dOC
 dOC
 dOC
 rvQ
-rvQ
+lxS
 rvQ
 jcp
 ogX
 lum
 rvQ
-rvQ
+vqD
 wLi
 wLi
 rvQ
 rvQ
 rvQ
-rvQ
-rvQ
+lxS
+gNg
 vfQ
 qSc
 ort
@@ -131987,16 +133063,16 @@ rvQ
 eaZ
 eaZ
 eaZ
-rvQ
+gNg
 rvQ
 rvQ
 buL
 rvQ
 qrq
-qrq
+kyl
 qrq
 rvQ
-rvQ
+gNg
 rvQ
 rvQ
 rvQ
@@ -132225,7 +133301,7 @@ cAw
 svC
 rvQ
 rvQ
-buL
+vPf
 rvQ
 rvQ
 klm
@@ -132439,7 +133515,7 @@ dOC
 dOC
 dOC
 rvQ
-rvQ
+lxS
 rvQ
 rvQ
 bGb
@@ -132448,7 +133524,7 @@ svC
 rvQ
 rvQ
 rvQ
-drB
+tOn
 nDx
 nDx
 rvQ
@@ -132671,16 +133747,16 @@ rvQ
 rvQ
 uDi
 drB
-nDx
+ueK
 nDx
 rvQ
-rvQ
+gNg
 rvQ
 nDx
-nDx
+ueK
 qKf
 rvQ
-rvQ
+lxS
 rvQ
 klm
 klm
@@ -132898,7 +133974,7 @@ dOC
 rvQ
 rvQ
 rvQ
-nDx
+ueK
 fmH
 bnU
 rvQ
@@ -133129,9 +134205,9 @@ rvQ
 lqD
 jcE
 aFq
-rvQ
+gNg
 mIk
-rvQ
+lxS
 eaZ
 eaZ
 dOC
@@ -133354,7 +134430,7 @@ dOC
 dOC
 rvQ
 rvQ
-eaZ
+qvc
 eaZ
 rvQ
 rvQ
@@ -133585,7 +134661,7 @@ rvQ
 rvQ
 rvQ
 rvQ
-rvQ
+lxS
 rvQ
 rvQ
 dOC
