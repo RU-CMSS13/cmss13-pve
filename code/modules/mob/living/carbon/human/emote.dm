@@ -215,6 +215,8 @@
 	if(!.)
 		return FALSE
 
+	var/mob/living/carbon/human/human_user = user
+	human_user.move_eyelids(EYELID_CLOSED, 0.1, 4) // SS220 EDIT: pain blinking
 	user.show_speech_bubble("pain")
 
 /datum/emote/living/carbon/human/pain/run_langchat(mob/user, group)

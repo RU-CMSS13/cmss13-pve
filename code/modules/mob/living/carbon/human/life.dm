@@ -63,6 +63,7 @@
 				handle_grabbed()
 
 			handle_pain()
+			handle_eyelid_blinking() // SS220 EDIT: life-driven eyelids
 
 			//In case we want them to do something unique every life cycle, like twitch or moan, or whatever.
 			species.handle_unique_behavior(src)
@@ -102,3 +103,4 @@
 	// Remove this once effects have been ported to trait signals (blinded, dazed, etc)
 	if(stat != .)
 		handle_regular_hud_updates()
+		eyelids_stat_changed(.) // SS220 EDIT: sleep/unconscious transitions

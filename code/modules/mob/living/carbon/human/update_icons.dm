@@ -144,6 +144,7 @@ There are several things that need to be remembered:
 	apply_overlay(BODYPARTS_LAYER)
 
 	update_undergarments()
+	update_eyes() // SS220 EDIT: independent eye overlay
 
 /// Recalculates and reapplies damage overlays to every limb
 /mob/living/carbon/human/proc/update_damage_overlays()

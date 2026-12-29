@@ -229,6 +229,7 @@
 #define NO_SHRAPNEL (1<<14)
 #define HAS_HARDCRIT (1<<15)
 #define HAS_MOUTH (1<<17)
+#define HAS_EYELIDS (1<<18)
 
 //=================================================
 

@@ -197,6 +197,7 @@
 
 
 /mob/living/carbon/human/proc/handle_revive()
+	reset_blink_after_revive() // SS220 EDIT: revive eyelid timers
 	SEND_SIGNAL(src, COMSIG_HUMAN_REVIVED)
 	track_revive(job)
 	GLOB.alive_mob_list += src

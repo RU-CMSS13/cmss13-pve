@@ -45,6 +45,7 @@
 		species?.handle_dead_death(src, gibbed)
 		return
 
+	stop_eyelid_timers() // SS220 EDIT: preserve eye pose at death
 	GLOB.alive_human_list -= src
 
 	if(!gibbed)

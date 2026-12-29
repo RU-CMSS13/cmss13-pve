@@ -53,6 +53,7 @@
 	stamina = new /datum/stamina(src)
 
 /mob/living/carbon/human/Destroy()
+	stop_eyelid_timers() // SS220 EDIT: timer ownership cleanup
 	SSround_recording.recorder.stop_tracking(src)
 	remove_from_all_mob_huds()
 	assigned_equipment_preset = null
@@ -978,6 +979,10 @@
 	if(glasses)
 		number += glasses.eye_protection
 
+	// SS220 EDIT - START: voluntary safety squint from PR13216.
+	if(number == 0 && eyelids_status == EYELID_CLOSED_VOLUNTARILY)
+		return EYE_PROTECTION_FLAVOR
+	// SS220 EDIT - END
 	return number
 
 

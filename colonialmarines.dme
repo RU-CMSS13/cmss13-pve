@@ -2883,6 +2883,7 @@
 #include "modular\scene_visuals\rain_audio.dm"
 #include "modular\scene_visuals\blood_visuals.dm"
 #include "modular\moving_mouths\_moving_mouths.dme"
+#include "modular\eyelids\_eyelids.dme"
 #include "modular\soft_drinks\bottles.dm"
 #include "modular\combat_belts\_combat_belts.dme"
 #include "modular\pmc_minigun\_pmc_minigun.dme"

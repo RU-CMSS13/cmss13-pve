@@ -95,6 +95,13 @@
 	if(isliving(mob))
 		living_mob = mob
 
+	// SS220 EDIT - START: voluntary movement wakes sleeping humans.
+	if(ishuman(mob))
+		var/mob/living/carbon/human/human = mob
+		if(human.is_napping)
+			human.wake_from_nap(rapid_blink = FALSE)
+			to_chat(human, SPAN_NOTICE("Вы просыпаетесь, начав двигаться."))
+	// SS220 EDIT - END
 	if(world.time < next_movement)
 		return
 	if(living_mob && living_mob.body_position == LYING_DOWN && mob.crawling)

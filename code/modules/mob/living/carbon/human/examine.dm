@@ -319,6 +319,8 @@
 	if(on_fire)
 		msg += SPAN_WARNING("[t_He] [t_is] on fire!\n")
 
+	if(eyelids_status == EYELID_CLOSED_VOLUNTARILY && !((head?.flags_inv_hide | wear_mask?.flags_inv_hide | glasses?.flags_inv_hide) & HIDEEYES)) // SS220 EDIT: visible closed eyes
+		msg += "[t_He] закрывает глаза.\n"
 	var/list/wound_flavor_text = list()
 	var/list/is_destroyed = list()
 	var/list/is_bleeding = list()
