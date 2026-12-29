@@ -28,6 +28,8 @@
 	return ..()
 
 /obj/structure/magazine_box/update_icon()
+	if(smoking_port_carton_icon())
+		return
 	if(overlays)
 		overlays.Cut()
 		if(item_box.overlay_gun_type)
@@ -111,13 +113,13 @@
 	if(holds_ammo)
 		if(get_dist(src,user) > 2 && !isobserver(user))
 			return
-		. += SPAN_INFO("[SPAN_HELPFUL("Click")] on the box with an empty hand to take a magazine out. [SPAN_HELPFUL("Drag")] it onto yourself to pick it up.")
+		. += SPAN_INFO("[SPAN_HELPFUL("Click")] on the box with an empty hand to take a [item_box.contents_name] out. [SPAN_HELPFUL("Drag")] it onto yourself to pick it up.")
 		if(item_box.handfuls)
 			var/obj/item/ammo_magazine/AM = locate(/obj/item/ammo_magazine) in item_box.contents
 			if(AM)
 				. +=  SPAN_INFO("It has roughly [floor(AM.current_rounds/AM.transfer_handful_amount)] handfuls remaining.")
 		else
-			. +=  SPAN_INFO("It has [length(item_box.contents)] magazines out of [item_box.num_of_magazines].")
+			. +=  SPAN_INFO("It has [length(item_box.contents)] [item_box.contents_name]s out of [item_box.num_of_magazines].")
 		if(burning)
 			. +=  SPAN_DANGER("It's on fire and might explode!")
 	if(holds_grenades)

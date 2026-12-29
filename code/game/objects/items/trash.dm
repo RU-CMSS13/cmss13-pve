@@ -167,8 +167,12 @@
 	w_class = SIZE_TINY
 	throwforce = 1
 
+	var/should_rotate = TRUE
+
 /obj/item/trash/cigbutt/Initialize()
 	. = ..()
+	if(!should_rotate)
+		return
 	pixel_x = rand(-10,10)
 	pixel_y = rand(-10,10)
 	apply_transform(turn(transform,rand(0,360)))

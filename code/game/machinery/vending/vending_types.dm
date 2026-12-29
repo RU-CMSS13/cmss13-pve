@@ -506,24 +506,6 @@
 	)
 
 
-/obj/structure/machinery/vending/cigarette/upp
-	desc = "A state-owned cigarette vendor. Its drab colour was chosen to discourage purchases, but its existence is an admittance to the necessity for such machines to exist in the first place."
-	product_slogans = ""
-	product_ads = ""
-	icon_state = "china_cig_vending"
-	products = list(
-		/obj/item/storage/fancy/cigarettes/laika = 10,
-		/obj/item/clothing/mask/cigarette/cigar/cohiba = 3,
-		/obj/item/storage/box/matches = 15,
-		/obj/item/tool/lighter/random = 10,
-	)
-	prices = list(
-		/obj/item/storage/fancy/cigarettes/laika = 10,
-		/obj/item/clothing/mask/cigarette/cigar/cohiba = 20,
-		/obj/item/storage/box/matches = 1,
-		/obj/item/tool/lighter/random = 5,
-	)
-
 /obj/structure/machinery/vending/security
 	name = "\improper ColMarTech Military Police Vendor"
 	desc = "A USCM Military Police vendor."
