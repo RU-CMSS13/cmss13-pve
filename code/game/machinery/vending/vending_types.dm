@@ -64,7 +64,14 @@
 		/obj/item/reagent_container/food/snacks/wrapped/barcardine = 6,
 	)
 
+	contraband = list(
+		/obj/item/reagent_container/food/drinks/bottle/american_cola = 3,
+		/obj/item/reagent_container/food/drinks/bottle/american_cola/pepsi = 3,
+	)
+
 	prices = list(
+		/obj/item/reagent_container/food/drinks/bottle/american_cola = 6,
+		/obj/item/reagent_container/food/drinks/bottle/american_cola/pepsi = 6,
 		/obj/item/reagent_container/food/snacks/microwavable/donkpocket = 5,
 		/obj/item/reagent_container/food/snacks/microwavable/packaged_burger = 5,
 		/obj/item/reagent_container/food/snacks/microwavable/packaged_burrito = 5,
