@@ -461,6 +461,7 @@
 		if(adjacent_table && !adjacent_table.flipped)
 			// Can skip straight check because we already iterated through all the tables that are connected to this table
 			adjacent_table.flip(direction, TRUE)
+	gum_flip(direction)
 
 	update_icon()
 	update_adjacent()
@@ -485,6 +486,7 @@
 		var/obj/structure/surface/table/T = locate() in get_step(src.loc,D)
 		if(T && T.flipped && T.dir == src.dir)
 			T.unflip()
+	gum_unflip()
 	update_icon()
 	update_adjacent()
 

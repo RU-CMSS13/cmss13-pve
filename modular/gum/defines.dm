@@ -1,0 +1,3 @@
+#define CLEANABLE_BY_WATER (1<<0)
+#define CLEANABLE_BY_CLEANER (1<<1)
+#define CLEANABLE_BY_SOAP (1<<2)

@@ -606,6 +606,7 @@
 		msg += "\n[icon2html('icons/accent_tags.dmi', user, accent_prefix, extra_classes = "accent_tag")] [SPAN_BOLD(origin)]\n"
 	// RU PVE ADDITION END
 
+	msg += gum_examine_face()
 	var/flavor = print_flavor_text()
 	if(flavor)
 		msg += "[flavor]\n"

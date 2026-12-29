@@ -52,6 +52,11 @@
 	icon_state = "snack"
 	products = list(
 		/obj/item/reagent_container/food/snacks/microwavable/donkpocket = 12,
+		/obj/item/storage/gum/wridleys/spearmint/wrigleys = 6,
+		/obj/item/reagent_container/food/snacks/wrapped/imported_snack/kinder = 10,
+		/obj/item/reagent_container/food/snacks/wrapped/imported_snack/smarties = 10,
+		/obj/item/reagent_container/food/snacks/wrapped/imported_snack/chocolong = 8,
+		/obj/item/reagent_container/food/snacks/mre_food/uscm/dessert/chocolate_dragees = 10,
 		/obj/item/reagent_container/food/snacks/microwavable/packaged_burger = 12,
 		/obj/item/reagent_container/food/snacks/microwavable/packaged_burrito = 12,
 		/obj/item/reagent_container/food/snacks/microwavable/packaged_hdogs =12,
@@ -73,6 +78,11 @@
 		/obj/item/reagent_container/food/drinks/bottle/american_cola = 6,
 		/obj/item/reagent_container/food/drinks/bottle/american_cola/pepsi = 6,
 		/obj/item/reagent_container/food/snacks/microwavable/donkpocket = 5,
+		/obj/item/storage/gum/wridleys/spearmint/wrigleys = 3,
+		/obj/item/reagent_container/food/snacks/wrapped/imported_snack/kinder = 5,
+		/obj/item/reagent_container/food/snacks/wrapped/imported_snack/smarties = 4,
+		/obj/item/reagent_container/food/snacks/wrapped/imported_snack/chocolong = 5,
+		/obj/item/reagent_container/food/snacks/mre_food/uscm/dessert/chocolate_dragees = 4,
 		/obj/item/reagent_container/food/snacks/microwavable/packaged_burger = 5,
 		/obj/item/reagent_container/food/snacks/microwavable/packaged_burrito = 5,
 		/obj/item/reagent_container/food/snacks/microwavable/packaged_hdogs = 5,
@@ -172,6 +182,10 @@
 	product_slogans = ""
 	product_ads = ""
 	products = list(
+		/obj/item/reagent_container/food/snacks/wrapped/imported_snack/kinder = 10,
+		/obj/item/reagent_container/food/snacks/wrapped/imported_snack/smarties = 10,
+		/obj/item/reagent_container/food/snacks/mre_food/uscm/dessert/chocolate_dragees = 10,
+		/obj/item/storage/gum/wridleys/spearmint/wrigleys = 6,
 		/obj/item/reagent_container/food/snacks/wrapped/barcardine = 10,
 		/obj/item/reagent_container/food/snacks/wrapped/booniebars = 10,
 		/obj/item/reagent_container/food/snacks/wrapped/chunk = 10,
@@ -186,6 +200,10 @@
 	)
 
 	prices = list(
+		/obj/item/reagent_container/food/snacks/wrapped/imported_snack/kinder = 5,
+		/obj/item/reagent_container/food/snacks/wrapped/imported_snack/smarties = 4,
+		/obj/item/reagent_container/food/snacks/mre_food/uscm/dessert/chocolate_dragees = 4,
+		/obj/item/storage/gum/wridleys/spearmint/wrigleys = 3,
 		/obj/item/reagent_container/food/snacks/wrapped/barcardine = 4,
 		/obj/item/reagent_container/food/snacks/wrapped/booniebars = 4,
 		/obj/item/reagent_container/food/snacks/wrapped/chunk = 4,
