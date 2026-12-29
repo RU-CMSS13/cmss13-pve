@@ -10,11 +10,16 @@
 	data["dima_equipment_kind"] = dima_equipment_kind
 	data["dima_equipment_name"] = dima_equipment_name
 	data["dima_bot_count"] = length(GLOB.dima_bots)
+	data["dima_daylight"] = SSdima_daylight.pending_profile || SSdima_daylight.selected_profile
 
 /datum/game_master/proc/dima_bot_ui_action(action, list/params, mob/user)
-	if(!(action in list("select_dima_bot", "place_dima_bot", "dima_choose_preset", "dima_choose_custom", "dima_save_custom", "dima_delete_custom", "dima_default_equipment")))
+	if(!(action in list("select_dima_bot", "place_dima_bot", "dima_choose_preset", "dima_choose_custom", "dima_save_custom", "dima_delete_custom", "dima_default_equipment", "dima_set_daylight")))
 		return FALSE
 	if(user?.client != game_master_client || !check_rights_for(user.client, R_ADMIN))
+		return TRUE
+	if(action == "dima_set_daylight")
+		if(SSdima_daylight.request_profile(params["profile"]))
+			log_admin("[key_name(user)] selected outdoor daylight profile [params["profile"]].")
 		return TRUE
 	if(action == "dima_default_equipment")
 		dima_equipment_kind = null

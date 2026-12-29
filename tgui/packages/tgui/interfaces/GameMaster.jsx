@@ -19,6 +19,7 @@ export const GameMaster = (props, context) => {
         <Stack direction="column" grow>
           <GameMasterSpawningPanel />
           <DimaBotPanel />
+          <DimaDaylightPanel />
 
           <GameMasterObjectivePanel />
 
@@ -224,6 +225,28 @@ const DimaBotPanel = () => {
           <Stack.Item>Комплект: {data.dima_equipment_name || 'По роли'}</Stack.Item>
           <Stack.Item>Активных ботов: {data.dima_bot_count}</Stack.Item>
         </Stack>
+    </Section>
+  );
+};
+
+const DimaDaylightPanel = () => {
+  const { data, act } = useBackend();
+  return (
+    <Section title="Свет на открытой местности">
+      {[
+        ['day', 'День'],
+        ['dawn', 'Рассвет'],
+        ['sunset', 'Закат'],
+        ['night', 'Ночь'],
+      ].map(([profile, label]) => (
+        <Button
+          key={profile}
+          selected={data.dima_daylight === profile}
+          onClick={() => act('dima_set_daylight', { profile })}
+        >
+          {label}
+        </Button>
+      ))}
     </Section>
   );
 };

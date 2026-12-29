@@ -820,6 +820,15 @@ Applied by gun suicide and high impact bullet executions, removed by rejuvenate,
 	apply_overlay(EFFECTS_LAYER)
 
 
+/mob/living/carbon/human/proc/get_daylight_shadow_art()
+	var/static/list/equipment_layers = list(BODYPARTS_LAYER, UNIFORM_LAYER, SHOES_LAYER, GLOVES_LAYER, SUIT_LAYER, SUIT_STORE_LAYER, BELT_LAYER, BACK_LAYER, BACK_FRONT_LAYER, HAIR_LAYER, FACEMASK_LAYER, HEAD_LAYER, L_HAND_LAYER, R_HAND_LAYER)
+	var/list/silhouette = list()
+	for(var/index in equipment_layers)
+		var/part = overlays_standing?[index]
+		if(part)
+			silhouette += part
+	return silhouette
+
 //Human Overlays Indexes/////////
 #undef MUTANTRACE_LAYER
 #undef UNIFORM_LAYER

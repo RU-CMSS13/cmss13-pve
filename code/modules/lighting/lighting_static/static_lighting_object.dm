@@ -23,7 +23,7 @@
 		stack_trace("a lighting object was assigned to a turf that already had a lighting object!")
 
 	affected_turf.static_lighting_object = src
-	affected_turf.luminosity = 0
+	affected_turf.luminosity = !!affected_turf.has_surface_daylight()
 
 	needs_update = TRUE
 	SSlighting.objects_queue += src
@@ -111,5 +111,5 @@
 	if(set_luminosity)
 		affected_turf.luminosity = set_luminosity
 	//We are not lit by static light OR dynamic light.
-	else if(!LAZYLEN(affected_turf.hybrid_lights_affecting) && !A.base_lighting_alpha)
+	else if(!LAZYLEN(affected_turf.hybrid_lights_affecting) && !A.base_lighting_alpha && !affected_turf.has_surface_daylight())
 		affected_turf.luminosity = 0
