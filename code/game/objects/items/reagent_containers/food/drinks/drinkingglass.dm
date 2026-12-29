@@ -10,6 +10,8 @@
 	center_of_mass = "x=16;y=10"
 
 /obj/item/reagent_container/food/drinks/drinkingglass/on_reagent_change()
+	if(show_berry_kissel())
+		return
 	/*if(length(reagents.reagent_list) > 1 )
 		icon_state = "glass_brown"
 		name = "Glass of Hooch"

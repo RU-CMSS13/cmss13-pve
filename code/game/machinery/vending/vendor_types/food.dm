@@ -48,6 +48,10 @@
 /obj/structure/machinery/cm_vending/sorted/marine_food/upp/populate_product_list(scale)
 	listed_products = list(
 		list("PREPARED MEALS", -1, null, null),
+		list("Кисель", 15, /obj/item/reagent_container/food/snacks/mre_food/upp/dessert/kissel, VENDOR_ITEM_REGULAR), // SS220 EDIT: UPP kissel briquette
+		list("Шоколадка Мишутка", 15, /obj/item/reagent_container/food/snacks/mre_food/upp/dessert/milk_chocolate, VENDOR_ITEM_REGULAR),
+		list("Шоколадка Аленка", 15, /obj/item/reagent_container/food/snacks/mre_food/upp/dessert/milk_chocolate/alenka, VENDOR_ITEM_REGULAR),
+		list("Шоколадка Звезда", 15, /obj/item/reagent_container/food/snacks/mre_food/upp/dessert/milk_chocolate/zvezda, VENDOR_ITEM_REGULAR),
 		list("UPP Prepared Meal (Luncheon)", 15, /obj/item/reagent_container/food/snacks/mre_pack/upp/meal6, VENDOR_ITEM_REGULAR),
 		list("UPP Prepared Meal (Shrimp)", 15, /obj/item/reagent_container/food/snacks/mre_pack/upp/meal7, VENDOR_ITEM_REGULAR),
 		list("UPP Prepared Meal (Cuban Rice)", 15, /obj/item/reagent_container/food/snacks/mre_pack/upp/meal8, VENDOR_ITEM_REGULAR),
