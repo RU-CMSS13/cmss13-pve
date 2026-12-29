@@ -437,7 +437,7 @@ GLOBAL_LIST_EMPTY_TYPED(item_storage_box_cache, /datum/item_storage_box)
 //Set the stop_messages to stop it from printing messages
 /obj/item/storage/proc/can_be_inserted(obj/item/W, mob/user, stop_messages = FALSE)
 	if(!istype(W) || (W.flags_item & NODROP)) return //Not an item
-	if(!W.can_be_inserted_into_storage())
+	if(!W.can_be_inserted_into_storage() || !tether_storage_can_insert(W, user, stop_messages))
 		return FALSE
 
 	if(src.loc == W)
@@ -506,6 +506,7 @@ and it therefore isn't safe to override it before calling parent. Updates icon w
 Can be called directly but only if the item was spawned inside src - handle_item_insertion is safer.
 W is always an item. stop_warning prevents messaging. user may be null.**/
 /obj/item/storage/proc/_item_insertion(obj/item/W, prevent_warning = FALSE, mob/user)
+	tether_storage_insert(W, prevent_warning, user)
 	W.on_enter_storage(src)
 	if(user)
 		if (user.client && user.s_active != src)
@@ -857,6 +858,8 @@ W is always an item. stop_warning prevents messaging. user may be null.**/
 	..()
 
 /obj/item/storage/attack_self(mob/user)
+	if(tether_storage_self(user))
+		return TRUE
 	..()
 
 	//Clicking on itself will empty it, if it has contents and the verb to do that. Contents but no verb means nothing happens.

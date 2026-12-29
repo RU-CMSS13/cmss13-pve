@@ -82,6 +82,7 @@
 	update_icon()
 
 /obj/item/weapon/gun/smartgun/Destroy()
+	detach_harness()
 	ammo_primary = null
 	ammo_secondary = null
 	ammo_tertiary = null
@@ -150,6 +151,8 @@
 		return ..()
 
 /obj/item/weapon/gun/smartgun/attackby(obj/item/attacking_object, mob/user)
+	if(istype(attacking_object, /obj/item/device/multitool) && connected_harness)
+		return attempt_disconnect_harness(user)
 	if(istypestrict(attacking_object, battery_type))
 		var/obj/item/smartgun_battery/new_cell = attacking_object
 		visible_message(SPAN_NOTICE("[user] swaps out the power cell in [src]."),
@@ -287,10 +290,9 @@
 		if(!skillcheckexplicit(user, SKILL_SPEC_WEAPONS, SKILL_SPEC_SMARTGUN) && !skillcheckexplicit(user, SKILL_SPEC_WEAPONS, SKILL_SPEC_ALL))
 			balloon_alert(user, "insufficient skills")
 			return FALSE
-		if(requires_harness)
-			if(!H.wear_suit || !(H.wear_suit.flags_inventory & SMARTGUN_HARNESS))
-				balloon_alert(user, "harness required")
-				return FALSE
+		if(requires_harness && (!connected_harness || H.wear_suit != connected_harness))
+			balloon_alert(user, "no armature")
+			return FALSE
 		if(cover_open)
 			to_chat(H, SPAN_WARNING("You can't fire \the [src] with the feed cover open! (alt-click to close)"))
 			balloon_alert(user, "cannot fire; feed cover open")

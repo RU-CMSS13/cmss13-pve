@@ -31,6 +31,8 @@
 /mob/proc/put_in_l_hand(obj/item/W)
 	if(!istype(W))
 		return FALSE
+	if(SEND_SIGNAL(W, COMSIG_MOVABLE_PRE_PICKUP, src))
+		return FALSE
 	if(!l_hand)
 		if(W.loc == src && !(W.flags_item & DELONDROP))
 			W.dropped(src)
@@ -47,6 +49,8 @@
 //Puts the item into your r_hand if possible and calls all necessary triggers/updates. returns 1 on success.
 /mob/proc/put_in_r_hand(obj/item/W)
 	if(!istype(W))
+		return FALSE
+	if(SEND_SIGNAL(W, COMSIG_MOVABLE_PRE_PICKUP, src))
 		return FALSE
 	if(!r_hand)
 		if(W.loc == src && !(W.flags_item & DELONDROP))
@@ -75,6 +79,8 @@
 //If both fail it drops it on the floor and returns 0.
 //This is probably the main one you need to know :)
 /mob/proc/put_in_hands(obj/item/W, drop_on_fail = TRUE)
+	if(W && SEND_SIGNAL(W, COMSIG_MOVABLE_PRE_PICKUP, src))
+		return FALSE
 	if(!W)
 		return FALSE
 	if(put_in_active_hand(W))

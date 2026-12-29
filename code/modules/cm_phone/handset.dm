@@ -1,6 +1,3 @@
-
-#define HANDSET_RANGE 7
-
 /obj/item/handset
 	name = "telephone"
 	icon = 'icons/obj/items/misc.dmi'
@@ -16,6 +13,7 @@
 
 	var/datum/effects/tethering/tether_effect
 
+	var/cord_range = PHONE_RANGE_SHORT
 	var/raised = FALSE
 	var/zlevel_transfer = FALSE
 	var/zlevel_transfer_timer = TIMER_ID_NULL
@@ -28,6 +26,9 @@
 	if(src.phone_component?.phone_icon)
 		icon_state = src.phone_component.phone_icon
 	src.holder = holder
+	if(istype(holder, /obj/structure/phone_base))
+		var/obj/structure/phone_base/base = holder
+		cord_range = base.cord_range
 	attach_to(src.holder)
 
 /obj/item/handset/Destroy()
@@ -78,7 +79,7 @@
 		on_beam_removed()
 
 /obj/item/handset/attack_hand(mob/user)
-	if(holder && get_dist(user, holder) > HANDSET_RANGE)
+	if(holder && get_dist(user, holder) > cord_range)
 		return FALSE
 	return ..()
 
@@ -89,7 +90,7 @@
 	if(!loc)
 		return
 
-	if(get_dist(holder, src) > HANDSET_RANGE)
+	if(get_dist(holder, src) > cord_range)
 		phone_component.recall_handset()
 
 	var/atom/tether_to = get_atom_on_turf(src)
@@ -99,7 +100,7 @@
 	if(tether_from == tether_to)
 		return
 
-	var/list/tether_effects = apply_tether(tether_from, tether_to, range = HANDSET_RANGE, icon = "wire", always_face = FALSE)
+	var/list/tether_effects = apply_tether(tether_from, tether_to, range = cord_range, icon = "wire", always_face = FALSE)
 	tether_effect = tether_effects["tetherer_tether"]
 	RegisterSignal(tether_effect, COMSIG_PARENT_QDELETING, PROC_REF(reset_tether))
 
@@ -180,5 +181,3 @@
 	zlevel_transfer = FALSE
 	UnregisterSignal(holder, COMSIG_MOVABLE_MOVED)
 	reset_tether()
-
-#undef HANDSET_RANGE

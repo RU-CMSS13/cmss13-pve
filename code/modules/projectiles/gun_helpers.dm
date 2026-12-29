@@ -190,10 +190,10 @@ DEFINES in setup.dm, referenced here.
 			return FALSE
 	return TRUE
 
-/obj/item/weapon/gun/proc/retrieve_to_slot(mob/living/carbon/human/user, retrieval_slot)
+/obj/item/weapon/gun/proc/retrieve_to_slot(mob/living/carbon/human/user, retrieval_slot, silent = FALSE, from_hand = FALSE)
 	if (!loc || !user)
 		return FALSE
-	if (!isturf(loc))
+	if(!isturf(loc) && !(from_hand && loc == user))
 		return FALSE
 	if(!retrieval_check(user, retrieval_slot))
 		return FALSE
@@ -211,7 +211,8 @@ DEFINES in setup.dm, referenced here.
 			message = "[src] snaps into place on your waist."
 		if(WEAR_J_STORE)
 			message = "[src] snaps into place on [user.wear_suit]."
-	to_chat(user, SPAN_NOTICE(message))
+	if(!silent)
+		to_chat(user, SPAN_NOTICE(message))
 	return TRUE
 
 /obj/item/weapon/gun/proc/handle_retrieval(mob/living/carbon/human/user, retrieval_slot)
@@ -538,6 +539,8 @@ DEFINES in setup.dm, referenced here.
 
 	var/obj/item/active_hand = get_active_hand()
 	if(active_hand)
+		if(SEND_SIGNAL(active_hand, COMSIG_ITEM_HOLSTER, src) & COMPONENT_ITEM_HOLSTER_CANCELLED)
+			return
 		if(active_hand.preferred_storage)
 			for(var/storage in active_hand.preferred_storage)
 				var/list/items_in_slot
