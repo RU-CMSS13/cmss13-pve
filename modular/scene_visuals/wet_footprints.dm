@@ -6,6 +6,8 @@
 	var/turf/previous = loc
 	. = ..()
 	var/turf/open/ground = loc
+	if(. && istype(ground))
+		leave_visual_blood_step(previous, ground)
 	if(!. || !istype(previous) || !istype(ground) || ground == previous || ground.z != previous.z || !shoes || stat != CONSCIOUS || body_position != STANDING_UP || !is_ground_level(ground.z))
 		return
 	if(ground.outdoor_rain_rate() > 0 || (SSwet_ground.wetness > 0.2 && ground.is_outdoor_rain_surface()))

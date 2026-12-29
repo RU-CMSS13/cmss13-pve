@@ -435,6 +435,8 @@ f
 		hud_used.locate_leader.mouse_opacity = MOUSE_OPACITY_TRANSPARENT
 
 /mob/living/carbon/human/handle_blood_splatter(splatter_dir)
+	if(show_visual_blood_hit(splatter_dir)) // SS220 EDIT: leave a floor or wall stain in the hit direction.
+		return
 	species.handle_blood_splatter(src, splatter_dir)
 
 /mob/living/carbon/human/alter_ghost(mob/dead/observer/ghost)

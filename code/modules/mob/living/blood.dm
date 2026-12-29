@@ -9,6 +9,11 @@
 
 	blood_volume = max(blood_volume - amt, 0)
 	if(isturf(src.loc)) //Blood loss still happens in locker, floor stays clean
+		if(ishuman(src) && amt > 0) // SS220 EDIT: feed the visual pool without altering blood loss.
+			var/mob/living/carbon/human/person = src
+			var/turf/ground = loc
+			if(person.uses_visual_blood(person.get_blood_color()) && ground.add_visual_blood(clamp(amt, 0.5, 6)))
+				return
 		if(amt >= 10)
 			add_splatter_floor(loc)
 		else
@@ -308,6 +313,10 @@
 	if(isnull(b_color))
 		b_color = species.blood_color
 
+	if(uses_visual_blood(b_color)) // SS220 EDIT: route ordinary human blood to one evolving stain.
+		var/turf/ground = T || get_turf(src)
+		if(ground?.add_visual_blood(small_drip ? 0.7 : 3))
+			return
 	..()
 
 /mob/living/carbon/xenomorph/add_splatter_floor(turf/T, small_drip, b_color)

@@ -67,26 +67,27 @@
 
 	var/turf/T_in = target.loc
 	var/turf/T_out = oldLoc
+	var/print_alpha = clamp(56 + round(199 * target.bloody_footsteps / max(1, steps_to_take)), 56, 255) // SS220 EDIT
 
 	if(istype(T_in))
 		var/obj/effect/decal/cleanable/blood/tracks/footprints/FP = LAZYACCESS(T_in.cleanables, CLEANABLE_TRACKS)
 		if(FP)
 			var/image/I = LAZYACCESS(FP.steps_in, "[direction]")
 			if(!I)
-				FP.add_tracks(direction, color, FALSE)
+				FP.add_tracks(direction, color, FALSE, print_alpha) // SS220 EDIT
 		else
 			FP = new(T_in)
-			FP.add_tracks(direction, color, FALSE)
+			FP.add_tracks(direction, color, FALSE, print_alpha) // SS220 EDIT
 
 	if(istype(T_out))
 		var/obj/effect/decal/cleanable/blood/tracks/footprints/FP = LAZYACCESS(T_out.cleanables, CLEANABLE_TRACKS)
 		if(FP)
 			var/image/I = LAZYACCESS(FP.steps_out, "[direction]")
 			if(!I)
-				FP.add_tracks(direction, color, TRUE)
+				FP.add_tracks(direction, color, TRUE, print_alpha) // SS220 EDIT
 		else
 			FP = new(T_out)
-			FP.add_tracks(direction, color, TRUE)
+			FP.add_tracks(direction, color, TRUE, print_alpha) // SS220 EDIT
 
 	if(--target.bloody_footsteps <= 0)
 		Detach(target)
