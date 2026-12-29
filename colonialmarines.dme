@@ -2877,6 +2877,7 @@
 #include "modular\gas_mask_visor\gas_mask_visor.dm"
 #include "modular\synth_bracer\_synth_bracer.dme"
 #include "modular\weapon_lighting\muzzle_effects.dm"
+#include "modular\scene_visuals\particles.dm"
 #include "modular\soft_drinks\bottles.dm"
 #include "modular\combat_belts\_combat_belts.dme"
 #include "modular\pmc_minigun\_pmc_minigun.dme"
