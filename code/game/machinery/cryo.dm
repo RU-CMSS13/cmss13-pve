@@ -207,7 +207,7 @@
 	if(occupant.stat == DEAD && ishuman(occupant))
 		var/mob/living/carbon/human/human_occupant = occupant
 		var/old_state = occupant_death_stage
-		if(world.time > occupant.timeofdeath + human_occupant.revive_grace_period - 1 MINUTES)
+		if(human_occupant.uses_hardcore_rescue() || world.time > occupant.timeofdeath + human_occupant.revive_grace_period - 1 MINUTES)
 			occupant_death_stage = DEATH_STAGE_CRITICAL
 		else if(world.time > occupant.timeofdeath + human_occupant.revive_grace_period - 2.5 MINUTES)
 			occupant_death_stage = DEATH_STAGE_WARNING

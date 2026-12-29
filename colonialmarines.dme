@@ -2869,4 +2869,5 @@
 #include "maps\_basemap.dm"
 #include "modular\kissel\kissel.dm"
 #include "modular\mre_desserts\desserts.dm"
+#include "modular\hardcore_rescue\rescue.dm"
 // END_INCLUDE

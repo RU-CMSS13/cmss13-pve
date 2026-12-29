@@ -41,6 +41,10 @@
 			if(attacking_mob.action_busy)
 				return 1
 
+			if(stat == DEAD && uses_hardcore_rescue())
+				perform_hardcore_cpr(attacking_mob)
+				return TRUE
+
 			attacking_mob.visible_message(SPAN_NOTICE("<b>[attacking_mob]</b> starts performing <b>CPR</b> on <b>[src]</b>."),
 				SPAN_HELPFUL("You start <b>performing CPR</b> on <b>[src]</b>."))
 

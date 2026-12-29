@@ -25,7 +25,7 @@
 	var/shock_cooldown = 0 //cooldown for shocking someone - separate to toggling
 
 /mob/living/carbon/human/proc/check_tod()
-	if(!undefibbable && world.time <= timeofdeath + revive_grace_period)
+	if(!undefibbable && (uses_hardcore_rescue() ? !hardcore_rescue_expired() : world.time <= timeofdeath + revive_grace_period))
 		return TRUE
 	return FALSE
 
@@ -114,7 +114,7 @@
 	var/datum/internal_organ/heart/heart = internal_organs_by_name["heart"]
 	var/obj/limb/head = get_limb("head")
 
-	if(chestburst || !head || head.status & LIMB_DESTROYED || !ignore_heart && (!heart || heart.organ_status >= ORGAN_BROKEN) || !has_brain() || status_flags & PERMANENTLY_DEAD)
+	if(chestburst || !head || head.status & LIMB_DESTROYED || !ignore_heart && (!heart || heart.organ_status >= ORGAN_BROKEN) || !has_brain() || status_flags & PERMANENTLY_DEAD || hardcore_rescue_expired())
 		return FALSE
 	return TRUE
 

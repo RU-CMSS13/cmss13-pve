@@ -6,6 +6,10 @@
 	if(!loc) //Fixing a null error that occurs when the mob isn't found in the world -- TLE
 		return
 
+	if(!undefibbable && hardcore_rescue_expired())
+		undefibbable = TRUE
+		SEND_SIGNAL(src, COMSIG_HUMAN_SET_UNDEFIBBABLE)
+		med_hud_set_status()
 	if(undefibbable && stat == DEAD || spawned_corpse)
 		GLOB.data_core.manifest_modify(real_name, WEAKREF(src), null, null, "*Deceased*")
 		if(on_fire && iszombie(src))
@@ -64,9 +68,9 @@
 			species.handle_unique_behavior(src)
 
 		else //Dead
-			if(!undefibbable)
+			if(!undefibbable && !try_hardcore_adrenaline_rescue())
 				handle_necro_chemicals_in_body(delta_time) //Specifically for chemicals that still work while dead.
-				if(life_tick > 5 && timeofdeath && (timeofdeath < 5 || world.time - timeofdeath > revive_grace_period) && !issynth(src)) //We are dead beyond revival, or we're junk mobs spawned like the clowns on the clown shuttle
+				if(life_tick > 5 && timeofdeath && (timeofdeath < 5 || world.time - timeofdeath > revive_grace_period) && !issynth(src) && !uses_hardcore_rescue()) //We are dead beyond revival, or we're junk mobs spawned like the clowns on the clown shuttle
 					undefibbable = TRUE
 					SEND_SIGNAL(src, COMSIG_HUMAN_SET_UNDEFIBBABLE)
 					med_hud_set_status()
