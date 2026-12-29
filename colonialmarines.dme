@@ -2890,6 +2890,7 @@
 #include "modular\dima_bots\daylight.dm"
 #include "modular\combat_skills\_combat_skills.dme"
 #include "modular\mining\_mining.dme"
+#include "modular\cooking_port\_cooking_port.dme"
 #include "modular\gum\defines.dm"
 #include "modular\gum\_gum.dme"
 #include "modular\smoking_port\foods.dm"

@@ -3373,6 +3373,9 @@
 /obj/item/tool/kitchen/utensil/spoon{
 	pixel_x = -8
 	},
+/obj/item/reagent_container/cooking/sushimat,
+/obj/item/reagent_container/cooking/board,
+/obj/item/reagent_container/cooking/bowl,
 /turf/open/floor/almayer/plate,
 /area/almayer/living/grunt_rnr)
 "bhO" = (
@@ -8552,7 +8555,7 @@
 /obj/structure/surface/table/reinforced/almayer_B,
 /obj/item/storage/box/mre,
 /obj/item/storage/box/mre,
-/obj/item/book/manual/chef_recipes,
+/obj/item/chef_recipes,
 /obj/structure/sign/safety/coffee{
 	pixel_x = 15;
 	pixel_y = -32
@@ -25775,7 +25778,9 @@
 /turf/open/floor/almayer,
 /area/almayer/engineering/lower/engine_core)
 "jpj" = (
-/obj/structure/surface/table/almayer,
+/obj/structure/machinery/cooking/grill,
+/obj/item/reagent_container/cooking/grill_grate,
+/obj/item/reagent_container/cooking/grill_grate,
 /turf/open/floor/almayer/plate,
 /area/almayer/living/grunt_rnr)
 "jpt" = (
@@ -26476,13 +26481,8 @@
 /turf/open/floor/wood/ship,
 /area/almayer/living/chapel)
 "jCY" = (
-/obj/structure/surface/table/almayer,
-/obj/item/tool/kitchen/tray{
-	pixel_y = 9
-	},
-/obj/item/tool/kitchen/tray{
-	pixel_y = 12
-	},
+/obj/structure/machinery/cooking/oven,
+/obj/item/reagent_container/cooking/oven,
 /turf/open/floor/prison/kitchen,
 /area/almayer/living/grunt_rnr)
 "jDa" = (
@@ -29078,7 +29078,9 @@
 /turf/open/floor/plating/plating_catwalk,
 /area/almayer/maint/hull/upper/s_bow)
 "kvU" = (
-/obj/structure/surface/table/almayer,
+/obj/structure/machinery/cooking/grill,
+/obj/item/reagent_container/cooking/grill_grate,
+/obj/item/reagent_container/cooking/grill_grate,
 /turf/open/floor/plating/plating_catwalk,
 /area/almayer/living/grunt_rnr)
 "kvV" = (
@@ -31273,15 +31275,12 @@
 /obj/structure/pipes/standard/simple/hidden/supply{
 	dir = 4
 	},
-/obj/structure/surface/table/almayer,
-/obj/item/book/manual/chef_recipes,
-/obj/item/reagent_container/food/condiment/sugar{
-	pixel_x = 10
-	},
-/obj/item/clothing/head/chefhat,
 /obj/structure/disposalpipe/segment{
 	dir = 4
 	},
+/obj/structure/machinery/cooking/grill,
+/obj/item/reagent_container/cooking/grill_grate,
+/obj/item/reagent_container/cooking/grill_grate,
 /turf/open/floor/prison/kitchen,
 /area/almayer/living/grunt_rnr)
 "lie" = (
@@ -35151,14 +35150,8 @@
 /turf/open/floor/almayer/research/containment/floor2/north,
 /area/almayer/medical/containment/cell/cl)
 "mzN" = (
-/obj/structure/surface/rack,
-/obj/item/reagent_container/spray/cleaner{
-	pixel_x = 6
-	},
-/obj/item/reagent_container/spray/cleaner,
-/obj/item/reagent_container/spray/cleaner{
-	pixel_x = -6
-	},
+/obj/structure/machinery/cooking/ice_cream_mixer,
+/obj/item/reagent_container/cooking/icecream_bowl,
 /turf/open/floor/almayer/plate,
 /area/almayer/living/grunt_rnr)
 "mzP" = (
@@ -36230,11 +36223,24 @@
 /obj/structure/pipes/standard/manifold/hidden/supply{
 	dir = 1
 	},
-/obj/structure/surface/table/almayer,
-/obj/item/tool/kitchen/rollingpin,
-/obj/item/tool/kitchen/knife,
 /obj/structure/disposalpipe/segment{
 	dir = 4
+	},
+/obj/structure/machinery/cooking/stovetop,
+/obj/item/reagent_container/cooking/pan{
+	pixel_x = -6;
+	pixel_y = -2
+	},
+/obj/item/reagent_container/cooking/pan{
+	pixel_x = -6
+	},
+/obj/item/reagent_container/cooking/pot{
+	pixel_x = 7;
+	pixel_y = 7
+	},
+/obj/item/reagent_container/cooking/pot{
+	pixel_x = 7;
+	pixel_y = 10
 	},
 /turf/open/floor/prison/kitchen,
 /area/almayer/living/grunt_rnr)
@@ -47949,21 +47955,9 @@
 /area/almayer/living/commandbunks)
 "qSv" = (
 /obj/structure/pipes/standard/simple/hidden/supply,
-/obj/structure/surface/table/almayer,
-/obj/item/trash/plate{
-	pixel_x = 1;
-	pixel_y = 3
-	},
-/obj/item/trash/plate{
-	pixel_x = 1;
-	pixel_y = 6
-	},
-/obj/item/reagent_container/food/condiment/peppermill{
-	pixel_x = 4
-	},
-/obj/item/reagent_container/food/condiment/saltshaker{
-	pixel_x = -4
-	},
+/obj/structure/machinery/cooking/deepfryer,
+/obj/item/reagent_container/cooking/deep_basket,
+/obj/item/reagent_container/cooking/deep_basket,
 /turf/open/floor/prison/kitchen,
 /area/almayer/living/grunt_rnr)
 "qSw" = (
@@ -48420,14 +48414,21 @@
 /turf/open/floor/almayer/plate,
 /area/almayer/maint/hull/lower/s_bow)
 "rdq" = (
-/obj/structure/surface/rack,
-/obj/item/stack/sheet/cardboard{
-	amount = 50;
-	pixel_x = -3
+/obj/structure/machinery/cooking/stovetop,
+/obj/item/reagent_container/cooking/pan{
+	pixel_x = -6;
+	pixel_y = -2
 	},
-/obj/item/stack/sheet/cardboard{
-	amount = 50;
-	pixel_x = 4
+/obj/item/reagent_container/cooking/pan{
+	pixel_x = -6
+	},
+/obj/item/reagent_container/cooking/pot{
+	pixel_x = 7;
+	pixel_y = 7
+	},
+/obj/item/reagent_container/cooking/pot{
+	pixel_x = 7;
+	pixel_y = 10
 	},
 /turf/open/floor/almayer/plate,
 /area/almayer/living/grunt_rnr)
@@ -48744,6 +48745,7 @@
 	req_one_access_txt = "2;3;12;19";
 	throw_range = 15
 	},
+/obj/structure/machinery/cooking/grill,
 /turf/open/floor/almayer/greencorner,
 /area/almayer/hallways/lower/port_fore_hallway)
 "rlt" = (
@@ -54744,10 +54746,9 @@
 /turf/open/floor/almayer/plate,
 /area/almayer/living/grunt_rnr)
 "tsa" = (
-/obj/structure/surface/table/almayer,
-/obj/item/clothing/suit/chef/classic,
-/obj/item/tool/kitchen/knife/butcher,
-/obj/item/clothing/suit/chef/classic,
+/obj/structure/machinery/cooking/deepfryer,
+/obj/item/reagent_container/cooking/deep_basket,
+/obj/item/reagent_container/cooking/deep_basket,
 /turf/open/floor/plating/plating_catwalk,
 /area/almayer/living/grunt_rnr)
 "tsb" = (
