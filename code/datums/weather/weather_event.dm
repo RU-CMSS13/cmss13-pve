@@ -40,6 +40,9 @@
 // remember, this happens every five seconds or so
 /datum/weather_event/proc/handle_weather_process()
 	if(lightning_chance && prob(lightning_chance))
+		if(visor_rain_rate)
+			show_colony_lightning()
+			return
 		playsound_z(SSmapping.levels_by_trait(ZTRAIT_GROUND), pick('sound/soundscape/thunderclap1.ogg', 'sound/soundscape/thunderclap2.ogg'))
 		for(var/mob/mob as anything in GLOB.mob_list)
 			if(mob.hud_used)

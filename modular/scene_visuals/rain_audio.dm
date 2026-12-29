@@ -4,6 +4,8 @@ SUBSYSTEM_DEF(scene_atmosphere)
 	priority = SS_PRIORITY_SOUNDSCAPE
 	wait = 0.6 SECONDS
 	var/list/viewers_pending
+	var/list/beams_pending
+	var/list/datum/component/overlay_lighting/active_beams = list()
 	var/rain_was_playing = FALSE
 
 /datum/controller/subsystem/scene_atmosphere/fire(resumed)
@@ -11,10 +13,18 @@ SUBSYSTEM_DEF(scene_atmosphere)
 		var/raining = is_scene_raining()
 		viewers_pending = (raining || rain_was_playing) ? GLOB.clients.Copy() : null
 		rain_was_playing = raining
+		beams_pending = active_beams.Copy()
 	while(length(viewers_pending))
 		var/client/viewer = viewers_pending[length(viewers_pending)]
 		viewers_pending.len--
 		viewer?.refresh_scene_rain()
+		if(MC_TICK_CHECK)
+			return
+	while(length(beams_pending))
+		var/datum/component/overlay_lighting/beam = beams_pending[length(beams_pending)]
+		beams_pending.len--
+		if(!beam?.show_flashlight_air())
+			active_beams -= beam
 		if(MC_TICK_CHECK)
 			return
 
@@ -45,7 +55,7 @@ SUBSYSTEM_DEF(scene_atmosphere)
 	var/turf/listener = get_turf(mob)
 	if(!is_scene_raining() || !listener || !is_ground_level(listener.z) || !(prefs.toggles_sound & SOUND_AMBIENCE))
 		if(scene_rain_file)
-			src << sound(null, wait = FALSE, channel = SOUND_CHANNEL_SCENE_RAIN)
+			sound_to(src, sound(null, wait = FALSE, channel = SOUND_CHANNEL_SCENE_RAIN))
 			scene_rain_file = null
 		return
 
@@ -78,4 +88,29 @@ SUBSYSTEM_DEF(scene_atmosphere)
 	scene_rain_file = rain_file
 	scene_rain_volume = volume
 	scene_rain_muffle = muffle
-	src << rain
+	sound_to(src, rain)
+
+/datum/weather_event/proc/show_colony_lightning()
+	var/thunder = pick(SCAPE_PL_THUNDER)
+	var/delay = rand(11, 28)
+	for(var/client/viewer as anything in GLOB.clients)
+		var/turf/listener = get_turf(viewer.mob)
+		if(!listener || !is_ground_level(listener.z))
+			continue
+		var/atom/movable/screen/plane_master/lighting/exterior/lighting = viewer.mob.hud_used?.plane_masters?["[EXTERIOR_LIGHTING_PLANE]"]
+		if(lighting)
+			lighting.alpha = 0
+			animate(lighting, alpha = min(GLOB.minimum_exterior_lighting_alpha, viewer.mob.lighting_alpha), time = 0.9 SECONDS)
+		addtimer(CALLBACK(viewer, TYPE_PROC_REF(/client, play_colony_thunder), thunder, listener.z), delay)
+
+/client/proc/play_colony_thunder(thunder_file, strike_z)
+	var/turf/listener = get_turf(mob)
+	if(!listener || listener.z != strike_z)
+		return
+	var/exposure = listener.is_outdoor_rain_surface() ? 2 : (listener.hears_open_rain() ? 1 : 0)
+	var/sound/thunder = sound(thunder_file, wait = FALSE, channel = get_free_channel())
+	thunder.volume = (exposure == 2 ? 68 : (exposure == 1 ? 46 : 24)) * volume_preferences[VOLUME_SFX]
+	thunder.echo = list(exposure == 2 ? 0 : (exposure == 1 ? MUFFLE_LOW : MUFFLE_HIGH))
+	if(mob.ear_deaf || (mob.sdisabilities & DISABILITY_DEAF))
+		thunder.status |= SOUND_MUTE
+	sound_to(src, thunder)

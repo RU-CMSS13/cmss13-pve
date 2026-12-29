@@ -17,6 +17,7 @@
 	var/datum/entity/clan_player/clan_info
 
 /client/MouseDown(atom/A, turf/T, skin_ctl, params)
+	queue_rail_light_aim(skin_ctl, params, T) // SS220 EDIT: sample the cursor even when it moved between atoms.
 	ignore_next_click = FALSE
 	if(!A)
 		return
@@ -74,6 +75,7 @@
 		SEND_SIGNAL(src, COMSIG_CLIENT_LMB_UP, A, params)
 
 /client/MouseDrag(atom/src_obj, atom/over_obj, turf/src_loc, turf/over_loc, src_ctl, over_ctl, params)
+	queue_rail_light_aim(over_ctl, params, over_loc) // SS220 EDIT: keep aiming the flashlight during mouse drag.
 	if(!over_obj)
 		return
 

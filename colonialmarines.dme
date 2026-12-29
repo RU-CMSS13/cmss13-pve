@@ -2877,6 +2877,8 @@
 #include "modular\gas_mask_visor\gas_mask_visor.dm"
 #include "modular\synth_bracer\_synth_bracer.dme"
 #include "modular\weapon_lighting\muzzle_effects.dm"
+#include "modular\weapon_lighting\rail_flashlight.dm"
+#include "modular\scene_visuals\flashlight_air.dm"
 #include "modular\scene_visuals\particles.dm"
 #include "modular\scene_visuals\wet_ground.dm"
 #include "modular\scene_visuals\wet_footprints.dm"

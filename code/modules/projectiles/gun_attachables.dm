@@ -888,9 +888,9 @@ Defined in conflicts.dm of the #defines folder.
 		attached_gun.set_light_range(attached_gun.light_range + light_mod)
 		attached_gun.set_light_power(attached_gun.light_power + (light_mod * 0.5))
 		if(!(attached_gun.flags_gun_features & GUN_FLASHLIGHT_ON))
-			attached_gun.set_light_on(TRUE)
+			attached_gun.flags_gun_features |= GUN_FLASHLIGHT_ON // SS220 EDIT: select the cone before the lighting signal.
 			light_on = TRUE
-			attached_gun.flags_gun_features |= GUN_FLASHLIGHT_ON
+			attached_gun.set_light_on(TRUE)
 
 	if(!toggle_on && light_on)
 		attached_gun.set_light_range(attached_gun.light_range - light_mod)
@@ -901,13 +901,13 @@ Defined in conflicts.dm of the #defines folder.
 			attached_gun.flags_gun_features &= ~GUN_FLASHLIGHT_ON
 
 	if(attached_gun.flags_gun_features & GUN_FLASHLIGHT_ON)
-		icon_state += "-on"
-		attach_icon += "-on"
-		playsound(user, deactivation_sound, 15, 1)
+		icon_state = "[original_state]-on" // SS220 EDIT: maintain a valid icon after repeated activation.
+		attach_icon = "[original_attach]-on" // SS220 EDIT
+		playsound(user, activation_sound, 15, 1) // SS220 EDIT
 	else
 		icon_state = original_state
 		attach_icon = original_attach
-		playsound(user, activation_sound, 15, 1)
+		playsound(user, deactivation_sound, 15, 1) // SS220 EDIT
 	attached_gun.update_attachable(slot)
 
 	for(var/X in attached_gun.actions)
