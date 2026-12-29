@@ -24,7 +24,10 @@
 			if(mods[RIGHT_CLICK])
 				use_ability = TRUE
 
-	if(selected_ability && use_ability)
+	if(istype(selected_ability, /datum/action/human_action/activable/cqc))
+		if(try_cqc_click(A, mods, use_ability))
+			return TRUE
+	else if(selected_ability && use_ability)
 		selected_ability.use_ability(A)
 		return TRUE
 
@@ -164,7 +167,7 @@
 	target.Move(user.loc, get_dir(target.loc, user.loc))
 	target.update_transform(TRUE)
 
-/mob/living/carbon/human/RangedAttack(atom/A)
+/mob/living/carbon/human/RangedAttack(atom/A, list/mods)
 	. = ..()
 
 	if(.)
@@ -174,3 +177,4 @@
 
 	if(istype(target_turf, /turf/open_space))
 		return target_turf.attack_hand(src)
+	return try_directional_cqc(A, mods)

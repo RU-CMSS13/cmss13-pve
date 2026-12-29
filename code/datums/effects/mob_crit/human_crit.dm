@@ -3,8 +3,8 @@
 	if(!.)
 		return FALSE
 
-	var/mob/living/carbon/affected_mob = affected_atom
-	if(affected_mob.health > HEALTH_THRESHOLD_CRIT)
+	var/mob/living/carbon/human/affected_mob = affected_atom
+	if(affected_mob.health > affected_mob.endurance_crit_threshold())
 		qdel(src)
 		return FALSE
 	if((affected_mob.status_flags & CANKNOCKOUT))

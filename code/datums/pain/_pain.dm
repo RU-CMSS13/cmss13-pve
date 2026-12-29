@@ -79,6 +79,10 @@
 	//Pain reduction effectiveness linear decreases as the pain goes up
 	var/new_pain_reduction = max(0, (-PAIN_REDUCTION_DECREASE_RATE * current_pain) + reduction_pain)
 
+	var/mob/living/carbon/human/human = source_mob
+	if(istype(human) && human.species?.type == /datum/species/human)
+		new_pain_reduction += 35 * human.endurance_level()
+
 	if(current_pain - new_pain_reduction > max_pain)
 		return 100
 

@@ -208,7 +208,8 @@
 
 	var/damage = armor_damage_reduction(GLOB.marine_bone_break, brute*3, armor, 0, 0, 0, max_damage ? (100*(max_damage-brute_dam) / max_damage) : 100)
 
-	if(brute_dam > min_broken_damage * CONFIG_GET(number/organ_health_multiplier) && prob(damage*2))
+	var/bone_threshold = min_broken_damage + 5 * owner.endurance_level()
+	if(brute_dam > bone_threshold * CONFIG_GET(number/organ_health_multiplier) && prob(damage*2))
 		fracture()
 /**
  * Describes how limbs (body parts) of human mobs get damage applied.

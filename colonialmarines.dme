@@ -2886,6 +2886,7 @@
 #include "modular\eyelids\_eyelids.dme"
 #include "modular\dima_bots\_dima_bots.dme"
 #include "modular\dima_bots\daylight.dm"
+#include "modular\combat_skills\_combat_skills.dme"
 #include "modular\scene_visuals\door_light.dm"
 #include "modular\colony_fire\_colony_fire.dme"
 #include "modular\soft_drinks\bottles.dm"

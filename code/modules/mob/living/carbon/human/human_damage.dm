@@ -1,8 +1,9 @@
 //Updates the mob's health from limbs and mob damage variables
 /mob/living/carbon/human/updatehealth()
+	maxHealth = endurance_health()
 
 	if(status_flags & GODMODE)
-		health = species.total_health
+		health = maxHealth
 		set_stat(CONSCIOUS)
 		return
 	var/total_burn = 0
@@ -15,7 +16,7 @@
 	var/tox_l = ((species && species.flags & NO_POISON) ? 0 : getToxLoss())
 	var/clone_l = getCloneLoss()
 
-	health = ((species != null)? species.total_health : 200) - oxy_l - tox_l - clone_l - total_burn - total_brute
+	health = maxHealth - oxy_l - tox_l - clone_l - total_burn - total_brute
 
 	recalculate_move_delay = TRUE
 

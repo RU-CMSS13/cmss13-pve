@@ -15,6 +15,9 @@
 		change_real_name(src, "unknown")
 	AddElement(/datum/element/strippable, GLOB.strippable_human_items, TYPE_PROC_REF(/mob/living/carbon/human, should_strip))
 	. = ..()
+	maxHealth = endurance_health()
+	health = maxHealth
+	update_cqc_actions()
 	apply_mouth_visibility_to_viewers() // SS220 EDIT: PR13148 viewer preference.
 
 	prev_gender = gender // Debug for plural genders
@@ -1236,6 +1239,8 @@
 	species.handle_post_spawn(src)
 
 	INVOKE_ASYNC(src, PROC_REF(regenerate_icons))
+	update_endurance_blood()
+	update_cqc_actions()
 	INVOKE_ASYNC(src, PROC_REF(restore_blood))
 	INVOKE_ASYNC(src, PROC_REF(update_body), 1, 0)
 	if(!(species.flags & HAS_UNDERWEAR))
