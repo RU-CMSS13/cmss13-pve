@@ -120,6 +120,7 @@ GLOBAL_LIST_INIT(platoon_to_jobs, list(/datum/squad/marine/alpha = list(/datum/j
 		/datum/job/marine/medic/ai/forecon = JOB_SQUAD_MEDIC,\
 		/datum/job/marine/tl/ai/forecon = JOB_SQUAD_TEAM_LEADER,\
 		/datum/job/marine/smartgunner/ai/forecon = JOB_SQUAD_SMARTGUN),\
+		/datum/squad/marine/marsoc = list(/datum/job/marine/leader/ai/marsoc = JOB_SQUAD_LEADER, /datum/job/marine/tl/ai/marsoc = JOB_SQUAD_TEAM_LEADER, /datum/job/marine/medic/ai/marsoc = JOB_SQUAD_MEDIC, /datum/job/marine/engineer/ai/marsoc = JOB_SQUAD_ENGI, /datum/job/marine/smartgunner/ai/marsoc = JOB_SQUAD_SMARTGUN, /datum/job/marine/specialist/ai/marsoc = JOB_SQUAD_SPECIALIST, /datum/job/marine/standard/ai/marsoc = JOB_SQUAD_MARINE),\
 		/datum/squad/marine/clf = list(/datum/job/marine/leader/ai/clf = JOB_SQUAD_LEADER, /datum/job/marine/engineer/ai/clf = JOB_SQUAD_ENGI, /datum/job/marine/medic/ai/clf = JOB_SQUAD_MEDIC, /datum/job/marine/standard/ai/clf = JOB_SQUAD_MARINE),\
 		/datum/squad/marine/pmc/small = list(/datum/job/marine/tl/ai/pmc/small = JOB_SQUAD_TEAM_LEADER,\
 		/datum/job/marine/standard/ai/pmc/small =  JOB_SQUAD_MARINE,\
@@ -149,7 +150,8 @@ GLOBAL_LIST_INIT(platoon_to_role_list, list(/datum/squad/marine/alpha = ROLES_AI
 												/datum/squad/marine/upp = ROLES_AI_UPP,\
 												/datum/squad/marine/pmc = ROLES_PMCPLT,\
 												/datum/squad/marine/forecon = ROLES_AI_FORECON,\
-												/datum/squad/marine/clf = ROLES_AI_CLF,\
+												/datum/squad/marine/marsoc = ROLES_AI_MARSOC,\
+		/datum/squad/marine/clf = ROLES_AI_CLF,\
 		/datum/squad/marine/pmc/small = ROLES_PMCPLT_SMALL,\
 												/datum/squad/marine/upp/forecon = ROLES_AI_UPP_FORECON,\
 												/datum/squad/marine/rmc = ROLES_RMCTROOP))
