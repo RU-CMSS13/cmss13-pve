@@ -1529,15 +1529,16 @@
 		sure that we don't have to do any extra calculations.
 		*/
 		playsound(src, drawSound, 7, TRUE)
-		var/image/gun_underlay = image(holster_underlay_icon ? holster_underlay_icon : icon, current_gun.base_gun_icon)
+		var/underlay_icon_state = current_gun.lineart_gun_icon || current_gun.base_gun_icon
+		var/image/gun_underlay = image(holster_underlay_icon ? holster_underlay_icon : icon, underlay_icon_state)
 		if(gun_has_gamemode_skin)
 			switch(SSmapping.configs[GROUND_MAP].camouflage_type)
 				if("snow")
-					gun_underlay = image(holster_underlay_icon ? holster_underlay_icon : icon, "s_" + current_gun.base_gun_icon)
+					gun_underlay = image(holster_underlay_icon ? holster_underlay_icon : icon, "s_" + underlay_icon_state)
 				if("desert")
-					gun_underlay = image(holster_underlay_icon ? holster_underlay_icon : icon, "d_" + current_gun.base_gun_icon)
+					gun_underlay = image(holster_underlay_icon ? holster_underlay_icon : icon, "d_" + underlay_icon_state)
 				if("classic")
-					gun_underlay = image(holster_underlay_icon ? holster_underlay_icon : icon, "c_" + current_gun.base_gun_icon)
+					gun_underlay = image(holster_underlay_icon ? holster_underlay_icon : icon, "c_" + underlay_icon_state)
 		gun_underlay.pixel_x = holster_slots[slot]["icon_x"]
 		gun_underlay.pixel_y = holster_slots[slot]["icon_y"]
 		gun_underlay.color = current_gun.color
