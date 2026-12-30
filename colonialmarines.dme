@@ -2899,6 +2899,7 @@
 #include "core_ru\code\stuff\rasputin.dm"
 #include "modular\clf\_clf.dme"
 #include "modular/pve_maps/locations.dm"
+#include "modular/pve_maps/suburb.dm"
 #include "modular\bastion\_bastion.dme"
 #include "modular\tank_roof\_tank_roof.dme"
 #include "modular\cooking_port\_cooking_port.dme"

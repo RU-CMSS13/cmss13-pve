@@ -147,3 +147,21 @@
 	name = "Out of Bounds"
 	icon_state = "mech"
 	requires_power = FALSE
+
+/turf/open/shuttle/dropship/rasputin11
+	icon_state = "rasputin11"
+
+/turf/open/shuttle/dropship/rasputin14
+	icon_state = "rasputin14"
+
+/turf/open/shuttle/dropship/rasputin2
+	icon_state = "rasputin2"
+
+/obj/item/map/oil_depot
+	name = "\improper Oil Depot Map"
+	desc = "A satellite printout of the oil depots on planet."
+	html_link = ""
+	color = "#e88a10"
+
+/turf/open/desert/desert_shore/shore_corner1/east
+	dir = EAST

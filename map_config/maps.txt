@@ -151,3 +151,6 @@ endmap
 
 map derelict_almayer_infested
 endmap
+
+map suburb_lv759
+endmap
