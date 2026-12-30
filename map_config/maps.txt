@@ -157,3 +157,6 @@ endmap
 
 map new_varadero_remap
 endmap
+
+map fire_colony
+endmap

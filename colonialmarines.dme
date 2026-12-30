@@ -2907,6 +2907,7 @@
 #include "modular/rust_rat/_rust_rat.dme"
 #include "modular/pve_maps/locations.dm"
 #include "modular/new_varadero/_new_varadero.dme"
+#include "modular/fire_colony/_fire_colony.dme"
 #include "modular/pve_maps/suburb.dm"
 #include "modular\bastion\_bastion.dme"
 #include "modular\tank_roof\_tank_roof.dme"

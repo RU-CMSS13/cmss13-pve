@@ -90,3 +90,4 @@
 
 //These are used to manage the same HUD having multiple sources
 #define HUD_SOURCE_ADMIN "admin"
+#define MOB_HUD_FACTION_LB 28

@@ -32,6 +32,9 @@
 
 
 /obj/structure/inflatable
+	var/icon_suffix = ""
+	var/origin = /obj/item/inflatable
+	var/poped_type = /obj/structure/inflatable/popped
 	name = "inflatable wall"
 	desc = "An inflated membrane. Do not puncture."
 	density = TRUE
@@ -122,9 +125,9 @@
 
 /obj/structure/inflatable/deconstruct(disassembled = TRUE)
 	if(!disassembled)
-		new /obj/structure/inflatable/popped(loc)
+		new poped_type(loc)
 	else
-		var/obj/item/inflatable/R = new /obj/item/inflatable(loc)
+		var/obj/item/inflatable/R = new origin(loc)
 		src.transfer_fingerprints_to(R)
 	return ..()
 
@@ -165,6 +168,8 @@
 
 
 /obj/structure/inflatable/door //Based on mineral door code
+	origin = /obj/item/inflatable/door
+	poped_type = /obj/structure/inflatable/popped/door
 	name = "inflatable door"
 	density = TRUE
 	anchored = TRUE
@@ -234,9 +239,9 @@
 
 /obj/structure/inflatable/door/update_icon()
 	if(open)
-		icon_state = "door_open"
+		icon_state = "door_open[icon_suffix]"
 	else
-		icon_state = "door_closed"
+		icon_state = "door_closed[icon_suffix]"
 
 /obj/structure/inflatable/door/deflate(violent=0)
 	set waitfor = 0
@@ -245,7 +250,7 @@
 		visible_message("[src] rapidly deflates!")
 		flick("door_popping",src)
 		sleep(10)
-		new /obj/structure/inflatable/popped/door(loc)
+		new poped_type(loc)
 		//var/obj/item/inflatable/door/torn/R = new /obj/item/inflatable/door/torn(loc)
 		//src.transfer_fingerprints_to(R)
 		qdel(src)
@@ -254,7 +259,7 @@
 		visible_message("[src] slowly deflates.")
 		flick("door_deflating", src)
 		spawn(50)
-			var/obj/item/inflatable/door/R = new /obj/item/inflatable/door(loc)
+			var/obj/item/inflatable/door/R = new origin(loc)
 			src.transfer_fingerprints_to(R)
 			qdel(src)
 
