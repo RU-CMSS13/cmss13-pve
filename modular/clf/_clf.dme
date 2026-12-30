@@ -1,2 +1,3 @@
 #include "code/shuttle.dm"
+#include "code/liberty.dm"
 #include "code/map_compat.dm"
