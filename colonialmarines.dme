@@ -2890,6 +2890,8 @@
 #include "modular\dima_bots\daylight.dm"
 #include "modular\combat_skills\_combat_skills.dme"
 #include "modular\mining\_mining.dme"
+#include "modular\upp_camouflage\_upp_camouflage.dme"
+#include "modular\uscm_camouflage\_uscm_camouflage.dme"
 #include "modular\bastion\_bastion.dme"
 #include "modular\tank_roof\_tank_roof.dme"
 #include "modular\cooking_port\_cooking_port.dme"

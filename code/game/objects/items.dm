@@ -179,6 +179,8 @@
 
 /obj/item/Initialize(mapload, ...)
 	. = ..()
+	if(upp_map_camouflage)
+		apply_upp_map_camouflage()
 
 	if(inherent_traits)
 		for(var/trait in inherent_traits)
