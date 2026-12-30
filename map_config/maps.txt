@@ -154,3 +154,6 @@ endmap
 
 map suburb_lv759
 endmap
+
+map new_varadero_remap
+endmap

@@ -77,6 +77,7 @@ Radiochat range: 1441 to 1489 (most devices refuse to be tune to other frequency
 #define VAI_FREQ 1215
 #define RMC_FREQ 1216
 #define FREELANCER_FREQ 1221
+#define LACN_FREQ 1477
 #define IASF_FREQ 1218
 #define CMB_FREQ 1220
 #define ASF_FREQ 1224
@@ -170,6 +171,7 @@ GLOBAL_LIST_INIT(radiochannels, list(
 	RADIO_CHANNEL_DUTCH_DOZEN = DUT_FREQ,
 	RADIO_CHANNEL_ROYAL_MARINE = RMC_FREQ,
 	RADIO_CHANNEL_FREELANCER = FREELANCER_FREQ,
+	SQUAD_LACN = LACN_FREQ,
 	RADIO_CHANNEL_IASF = IASF_FREQ,
 	RADIO_CHANNEL_CIA = CIA_FREQ,
 	RADIO_CHANNEL_MERC = MERC_FREQ,
@@ -306,6 +308,7 @@ SUBSYSTEM_DEF(radio)
 		"[VAI_FREQ]" = "vairadio",
 		"[RMC_FREQ]" = "rmcradio",
 		"[FREELANCER_FREQ]" = "freelancerradio",
+		"[LACN_FREQ]" = "lacnradio",
 		"[IASF_FREQ]" = "iasfradio",
 		"[CIA_FREQ]" = "ciaradio",
 		"[CMB_FREQ]" = "cmbradio",
