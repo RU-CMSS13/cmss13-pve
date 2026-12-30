@@ -72,6 +72,8 @@ Radiochat range: 1441 to 1489 (most devices refuse to be tune to other frequency
 
 //Misc channels
 #define YAUT_FREQ 1205
+#define YAUT_SPEC_FREQ 1207
+#define RADIO_CHANNEL_YAUTJA_SPECOPS "Military"
 #define DUT_FREQ 1210
 #define MERC_FREQ 1212
 #define VAI_FREQ 1215
@@ -165,6 +167,7 @@ Radiochat range: 1441 to 1489 (most devices refuse to be tune to other frequency
 
 GLOBAL_LIST_INIT(radiochannels, list(
 	RADIO_CHANNEL_YAUTJA = YAUT_FREQ,
+	RADIO_CHANNEL_YAUTJA_SPECOPS = YAUT_SPEC_FREQ,
 	RADIO_CHANNEL_VAI = VAI_FREQ,
 	RADIO_CHANNEL_CMB = CMB_FREQ,
 	RADIO_CHANNEL_USASF = ASF_FREQ,
@@ -242,7 +245,7 @@ GLOBAL_LIST_INIT(radiochannels, list(
 ))
 
 // Response Teams
-#define ERT_FREQS list(VAI_FREQ, DUT_FREQ, YAUT_FREQ, CMB_FREQ, RMC_FREQ, FREELANCER_FREQ, MERC_FREQ, IASF_FREQ)
+#define ERT_FREQS list(VAI_FREQ, DUT_FREQ, YAUT_FREQ, YAUT_SPEC_FREQ, CMB_FREQ, RMC_FREQ, FREELANCER_FREQ, MERC_FREQ, IASF_FREQ)
 
 // UPP Frequencies
 #define UPP_FREQS list(UPP_FREQ, UPP_CMD_FREQ, UPP_ENGI_FREQ, UPP_MED_FREQ, UPP_CCT_FREQ, UPP_KDO_FREQ, UPP_GRD_FREQ, UPP_FORECON_FREQ)

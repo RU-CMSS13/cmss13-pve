@@ -733,6 +733,13 @@ GLOBAL_LIST_INIT_TYPED(huds, /datum/mob_hud, flatten_numeric_alist(alist(
 
 	var/image/holder = hud_list[HUNTER_CLAN]
 
+	if(faction == FACTION_MILITARY_CASTE)
+		var/is_enforcer = job == JOB_MCASTE_ENFORCER
+		var/whitelisted = client?.check_whitelist_status(WHITELIST_YAUTJA)
+		holder.icon_state = is_enforcer ? (whitelisted ? "enforcerhud_wl" : "enforcerhud") : (whitelisted ? "soldierhud_wl" : "soldierhud")
+		holder.color = null
+		return
+
 	holder.icon_state = "predhud"
 
 	if(client && client.clan_info && client.clan_info.clan_id)
