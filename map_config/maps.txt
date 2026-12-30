@@ -142,3 +142,12 @@ endmap
 
 map binhai_supply_station
 endmap
+
+map lv522_chances_claim_lukes_landing
+endmap
+
+map navalis_platform_13_singlez
+endmap
+
+map derelict_almayer_infested
+endmap
