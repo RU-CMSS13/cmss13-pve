@@ -44,3 +44,6 @@ endmap
 
 map hms_brynhild
 endmap
+
+map ss_liberty
+endmap

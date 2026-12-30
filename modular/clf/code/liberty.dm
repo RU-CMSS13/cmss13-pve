@@ -91,118 +91,6 @@
 	new /obj/item/device/motiondetector/hacked/clf(src)
 	new /obj/item/device/motiondetector/upp/hacked/clf(src)
 
-/obj/item/clothing/head/uppcap/Initialize(mapload, new_protection[] = list(MAP_ICE_COLONY = ICE_PLANET_MIN_COLD_PROT))
-	. = ..()
-	// SS220 EDIT: CM-PVE #1255 UPP camouflage — conditional gamemode skin
-	if(!(flags_atom & NO_SNOW_TYPE))
-		select_gamemode_skin(type)
-	update_icon()
-
-/obj/item/clothing/head/uppcap/civi
-	name = "\improper UL2c cap"
-	icon_state = "upp_cap_civi"
-	flags_atom = NO_SNOW_TYPE
-
-/obj/item/clothing/head/uppcap/boonie
-	name = "\improper UL5 hat"
-	desc = "Standard issue soft brimmed hat for Territorial Guard units stationed in areas with extreme heat."
-	icon = 'icons/obj/items/clothing/cm_hats.dmi'
-	icon_state = "upp_boonie"
-	flags_atom = NO_SNOW_TYPE
-
-/obj/item/clothing/head/uppcap/boonie/canc
-	name = "\improper boonie hat"
-	desc = "A boonie hat in CANC uniform colors."
-	icon_state = "canc_boonie"
-	flags_atom = NO_SNOW_TYPE
-
-/obj/item/clothing/head/uppcap/beret/naval
-	name = "\improper UL4 Naval Infantry beret"
-	desc = "A black beret worn by the UPP's Naval Infantry. Wear it with pride."
-	icon = 'icons/obj/items/clothing/cm_hats.dmi'
-	icon_state = "upp_beret_naval"
-	flags_atom = NO_SNOW_TYPE
-
-/obj/item/clothing/head/uppcap/beret/guerilla
-	name = "\improper red beret"
-	desc = "A red beret popular with communist revolutionaries."
-	icon = 'icons/obj/items/clothing/cm_hats.dmi'
-	icon_state = "upp_beret_revolution"
-	flags_atom = NO_SNOW_TYPE
-
-/obj/item/clothing/head/uppcap/beret
-	name = "\improper UL3 beret"
-	desc = "Standard issue beret of the UPP's military."
-	icon_state = "upp_beret"
-	flags_atom = NO_SNOW_TYPE
-
-/obj/item/clothing/head/uppcap/beret/para
-	name = "\improper UL6 Recon Infantry beret"
-	desc = "A red beret worn by the UPP-SOF \"Rozbòjnik\" Group. Wear it with pride."
-	icon = 'icons/obj/items/clothing/cm_hats.dmi'
-	icon_state = "upp_beret_revolution"
-	flags_atom = NO_SNOW_TYPE
-
-/obj/item/clothing/head/uppcap/peaked
-	name = "\improper UL3 peaked cap"
-	desc = "Standard issue peaked service cap of the UPP's military."
-	icon_state = "upp_peaked"
-	flags_atom = NO_SNOW_TYPE
-
-/obj/item/clothing/head/uppcap/peaked/police
-	name = "\improper UL3 PaP peaked cap"
-	desc = "Standard issue peaked cap of the People's Armed Police."
-	icon_state = "upp_peaked_police"
-	flags_atom = NO_SNOW_TYPE
-
-/obj/item/clothing/head/uppcap/peaked/mss
-	name = "\improper UL3 MSS peaked cap"
-	desc = "Standard issue peaked cap of the Ministry of Space Security."
-	icon_state = "upp_peaked_mss"
-	flags_atom = NO_SNOW_TYPE
-
-/obj/item/clothing/head/uppcap/peaked/canc
-	name = "\improper CANC peaked cap"
-	desc = "Standard issue peaked cap of the Chinese-Asian Nation Cooperative."
-	icon_state = "canc_peaked"
-	flags_atom = NO_SNOW_TYPE
-
-/obj/item/clothing/head/uppcap/ushanka
-	name = "\improper UL2 ushanka"
-	desc = "Standard issue cold weather hat of the UPP's military."
-	icon_state = "upp_ushanka"
-	flags_atom = NO_SNOW_TYPE
-	item_state = "upp_ushanka"
-	var/tied = FALSE
-	var/original_state = "upp_ushanka"
-	flags_inv_hide = HIDEEARS
-
-/obj/item/clothing/head/uppcap/ushanka/verb/flaps_up()
-	set name = "Tie Up/Down"
-	set category = "Object"
-	set src in usr
-	if(usr.is_mob_incapacitated())
-		return
-
-	tied = !tied
-	if(tied)
-		to_chat(usr, SPAN_NOTICE("You tie \the [src] up."))
-		icon_state += "_up"
-	else
-		to_chat(usr, SPAN_NOTICE("You untie \the [src]."))
-		icon_state = original_state
-
-
-
-	update_clothing_icon(src) //Update the on-mob icon.
-
-/obj/item/clothing/head/uppcap/ushanka/civi
-	name = "\improper UL2c ushanka"
-	icon_state = "upp_ushanka_civi"
-	item_state = "upp_ushanka_civi"
-	original_state = "upp_ushanka_civi"
-	flags_inv_hide = HIDEEARS
-
 /turf/open/floor/almayer/tcomms/glowing
 	icon_state = "tcomms"
 	light_color = "#2a9abf"
@@ -293,7 +181,7 @@
 		list("Beret", round(scale * 10), /obj/item/clothing/head/beret/cm/clf, VENDOR_ITEM_REGULAR),
 		list("CLF Headband", round(scale * 10), /obj/item/clothing/head/headband/rebel, VENDOR_ITEM_REGULAR),
 		list("USCM Utility Cap", round(scale * 10), /obj/item/clothing/head/cmcap, VENDOR_ITEM_REGULAR),
-		list("UPP UL2 Cap", round(scale * 10), /obj/item/clothing/head/uppcap, VENDOR_ITEM_REGULAR),
+		list("UPP UL2 Cap", round(scale * 10), /obj/item/clothing/head/cmcap/upp, VENDOR_ITEM_REGULAR),
 		list("Radio Headset", round(scale * 10), /obj/item/device/radio/headset/almayer/marine/solardevils/clf, VENDOR_ITEM_REGULAR),
 		list("Colonial Liberation Front Uniform", round(scale * 10), /obj/item/clothing/under/colonist/clf, VENDOR_ITEM_REGULAR),
 		list("Fingerless Combat Gloves", round(scale * 10), /obj/item/clothing/gloves/marine/fingerless, VENDOR_ITEM_REGULAR),
