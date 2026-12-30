@@ -264,7 +264,10 @@
 
 	for(var/obj/effect/landmark/interior/spawn/entrance/E in entrance_markers)
 		if(E.tag == entrance_used)
-			A.forceMove(get_turf(E))
+			var/turf/entry = locate(E.x + E.offset_x, E.y + E.offset_y, E.z)
+			if(!entry)
+				return FALSE
+			A.forceMove(entry)
 			return TRUE
 
 	return FALSE

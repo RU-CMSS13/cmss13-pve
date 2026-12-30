@@ -72,6 +72,7 @@
 	if(!can_move(direction))
 		return FALSE
 
+	before_move(direction)
 	if(!force)
 		var/should_move = update_momentum(direction)
 		update_next_move()
