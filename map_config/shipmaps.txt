@@ -59,3 +59,6 @@ endmap
 
 map ss_petr
 endmap
+
+map uscm_blue_ridge
+endmap
