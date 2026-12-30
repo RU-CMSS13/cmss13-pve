@@ -142,7 +142,7 @@
 /obj/vehicle/multitile/blackfoot/load_role_reserved_slots()
 	var/datum/role_reserved_slots/RRS = new
 	RRS.category_name = "Crewmen"
-	RRS.roles = list(JOB_DROPSHIP_PILOT, JOB_CAS_PILOT)
+	RRS.roles = list(JOB_DROPSHIP_PILOT, JOB_CAS_PILOT, JOB_OPERATIONS_PILOT)
 	RRS.total = 1
 	role_reserved_slots += RRS
 
