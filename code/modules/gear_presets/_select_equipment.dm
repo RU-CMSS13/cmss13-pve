@@ -501,8 +501,6 @@ GLOBAL_LIST_EMPTY(personal_closets)
 				continue
 		else if(new_human.job != closet.job)
 			continue
-		else if(closet.locker_squad && new_human.assigned_squad && initial(new_human.assigned_squad.name) != closet.locker_squad)
-			continue
 
 		closet.owner = new_human.real_name
 		closet_to_spawn_in = closet

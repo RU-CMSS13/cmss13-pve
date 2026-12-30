@@ -2905,7 +2905,6 @@
 #include "modular/iasf/_iasf.dme"
 #include "modular/rust_rat/_rust_rat.dme"
 #include "modular/pve_maps/locations.dm"
-#include "modular/pve_maps/blue_ridge.dm"
 #include "modular/pve_maps/suburb.dm"
 #include "modular\bastion\_bastion.dme"
 #include "modular\tank_roof\_tank_roof.dme"

@@ -1,8 +1,0 @@
-{
-    "map_name": "USS Blue Ridge",
-    "map_path": "map_files/USCM_Blue_Ridge",
-    "map_file": "USCM_Blue_Ridge.dmm",
-    "webmap_url": "GoldenArrow",
-    "traits": [{"Marine Main Ship": true}],
-    "platoon": "/datum/squad/marine/alpha"
-}
