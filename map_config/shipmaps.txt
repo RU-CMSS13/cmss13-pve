@@ -56,3 +56,6 @@ endmap
 
 map turing_base
 endmap
+
+map ss_petr
+endmap
