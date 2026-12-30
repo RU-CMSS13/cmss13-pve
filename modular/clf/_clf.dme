@@ -1,3 +1,5 @@
+#include "code/armor.dm"
+#include "code/preview.dm"
 #include "code/shuttle.dm"
 #include "code/liberty.dm"
 #include "code/map_compat.dm"
