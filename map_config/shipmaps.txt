@@ -53,3 +53,6 @@ endmap
 
 map styx
 endmap
+
+map turing_base
+endmap

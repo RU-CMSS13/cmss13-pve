@@ -640,6 +640,11 @@ I hope it's easier to tell what the heck this proc is even doing, unlike previou
 		if (S.roundstart && S.usable && S.faction == H.faction && S.name != "Root")
 			mixed_squads += S
 
+	if(MAIN_SHIP_PLATOON == /datum/squad/marine/iasf || MAIN_SHIP_PLATOON == /datum/squad/marine/clf)
+		var/datum/squad/ship_squad = squads_by_type[MAIN_SHIP_PLATOON]
+		if(ship_squad && H.faction == ship_squad.faction && (H.job in GLOB.platoon_to_role_list[MAIN_SHIP_PLATOON]) && ship_squad.put_marine_in_squad(H))
+			return
+
 	if(try_assign_marsoc_element(H))
 		return
 
