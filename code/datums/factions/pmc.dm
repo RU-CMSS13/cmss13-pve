@@ -51,7 +51,10 @@
 			hud_icon_state = "commando_sg"
 		if(JOB_WY_COMMANDO_DOGCATHER)
 			hud_icon_state = "commando_dogcatcher"
-	if(hud_icon_state)
+	var/image/onyx_commando_icon = get_onyx_commando_hud_image(H, _role)
+	if(onyx_commando_icon)
+		holder.overlays += onyx_commando_icon
+	else if(hud_icon_state)
 		holder.overlays += image(override_icon_file ? override_icon_file : base_icon_file, H, "pmc_[hud_icon_state]")
 
 

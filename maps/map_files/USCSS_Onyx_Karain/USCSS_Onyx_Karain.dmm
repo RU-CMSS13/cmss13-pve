@@ -804,6 +804,7 @@
 "abY" = (
 /obj/effect/landmark/late_join,
 /obj/effect/landmark/late_join/small_pmc,
+/obj/effect/landmark/start/marine/engineer/pmc/small,
 /turf/open/floor/plating/plating_catwalk,
 /area/firefly/cryo_cell)
 "abZ" = (
@@ -5178,11 +5179,11 @@
 /turf/open/floor/corsat/green/east,
 /area/firefly/cryo_cell)
 "aoj" = (
-/obj/structure/closet/secure_closet/marine_personal/pmc/smartgunner,
+/obj/structure/closet/secure_closet/marine_personal/pmc/onyx_commando/gunner,
 /turf/open/floor/corsat/plate,
 /area/firefly/cryo_cell)
 "aok" = (
-/obj/structure/closet/secure_closet/marine_personal/pmc/rifleman,
+/obj/structure/closet/secure_closet/marine_personal/pmc/onyx_commando/rifleman,
 /turf/open/floor/corsat/plate,
 /area/firefly/cryo_cell)
 "aol" = (
@@ -5799,7 +5800,7 @@
 /turf/open/floor/corsat/brown/east,
 /area/firefly/briefing)
 "apL" = (
-/obj/structure/machinery/cm_vending/sorted/uniform_supply/squad_prep/pmc,
+/obj/structure/machinery/cm_vending/gear/onyx_commando/leader,
 /obj/item/device/binoculars/range/designator,
 /obj/item/clothing/head/cmcap/pmc,
 /turf/open/floor/corsat/squares,
@@ -8131,7 +8132,7 @@
 /turf/open/floor/corsat/arrow_east,
 /area/firefly/supply)
 "avE" = (
-/obj/structure/closet/secure_closet/marine_personal/pmc/rifleman,
+/obj/structure/closet/secure_closet/marine_personal/pmc/onyx_commando/rifleman,
 /obj/effect/decal/cleanable/dirt,
 /turf/open/floor/corsat/plate,
 /area/firefly/cryo_cell)
@@ -8688,7 +8689,7 @@
 /turf/open/floor/corsat/squares,
 /area/firefly/hangar)
 "awX" = (
-/obj/structure/closet/secure_closet/marine_personal/pmc/squad_leader,
+/obj/structure/closet/secure_closet/marine_personal/pmc/onyx_commando/team_leader,
 /obj/effect/decal/cleanable/dirt,
 /turf/open/floor/corsat/plate,
 /area/firefly/cryo_cell)
@@ -8904,7 +8905,7 @@
 /turf/open/floor/corsat/plate,
 /area/firefly/cryo_cell)
 "axD" = (
-/obj/structure/closet/secure_closet/marine_personal/pmc/platoon_leader,
+/obj/structure/closet/secure_closet/marine_personal/pmc/onyx_commando/operations_leader,
 /turf/open/floor/corsat/plate,
 /area/firefly/cryo_cell)
 "axE" = (
@@ -9018,31 +9019,14 @@
 /turf/open/floor/corsat/green/east,
 /area/firefly/cafeteria)
 "ayf" = (
-/obj/structure/closet/secure_closet{
-	name = "heavy weapons specialist locker";
-	req_access_txt = "208;217"
-	},
-/obj/item/weapon/gun/smartgun/dirty,
-/obj/item/smartgun_battery,
-/obj/item/clothing/suit/marine/veteran/pmc/smartgun,
-/obj/item/clothing/head/helmet/marine/veteran/pmc/gunner,
-/obj/item/clothing/glasses/night/m56_goggles/no_nightvision,
+/obj/structure/closet/secure_closet/onyx_commando_gunner,
 /obj/effect/decal/cleanable/dirt,
-/obj/item/ammo_magazine/smartgun,
-/obj/item/ammo_magazine/smartgun,
-/obj/item/ammo_magazine/smartgun,
-/obj/item/ammo_magazine/smartgun,
-/obj/item/ammo_magazine/smartgun,
-/obj/item/ammo_magazine/smartgun,
-/obj/item/storage/belt/gun/smartgunner/pmc,
-/obj/item/storage/pouch/magazine/large/pmc_sg,
-/obj/item/smartgun_battery,
 /turf/open/floor/corsat/cargo,
 /area/firefly/squad_omega)
 "ayg" = (
-/obj/structure/gun_rack/m41/elite/unloaded/platoon,
+/obj/structure/gun_rack/m41a2_elite/commando,
 /obj/effect/decal/cleanable/dirt,
-/obj/structure/gun_rack/m41/elite/unloaded/platoon{
+/obj/structure/gun_rack/m41a2_elite/commando{
 	pixel_y = 27
 	},
 /turf/open/floor/corsat/cargo,
@@ -9344,7 +9328,7 @@
 /area/firefly/supply)
 "aUO" = (
 /obj/effect/decal/cleanable/dirt,
-/obj/structure/closet/secure_closet/marine_personal/pmc/corpsman,
+/obj/structure/closet/secure_closet/marine_personal/pmc/onyx_commando/medic,
 /turf/open/floor/corsat/plate,
 /area/firefly/cryo_cell)
 "aUZ" = (
@@ -15537,7 +15521,7 @@
 /area/firefly/cafeteria)
 "hAk" = (
 /obj/effect/decal/cleanable/dirt,
-/obj/structure/closet/secure_closet/marine_personal/pmc/rifleman,
+/obj/structure/closet/secure_closet/marine_personal/pmc/onyx_commando/rifleman,
 /turf/open/floor/corsat/plate,
 /area/firefly/cryo_cell)
 "hAn" = (
@@ -20082,7 +20066,7 @@
 /turf/open/floor/corsat/squares,
 /area/firefly/briefing)
 "mHM" = (
-/obj/structure/closet/secure_closet/marine_personal/pmc/squad_leader,
+/obj/structure/closet/secure_closet/marine_personal/pmc/onyx_commando/dogcatcher,
 /turf/open/floor/corsat/plate,
 /area/firefly/cryo_cell)
 "mIE" = (
@@ -25506,7 +25490,7 @@
 /turf/open/floor/corsat/greenwhite/north,
 /area/firefly/supply)
 "sQd" = (
-/obj/structure/machinery/cm_vending/sorted/uniform_supply/squad_prep/pmc{
+/obj/structure/machinery/cm_vending/sorted/uniform_supply/squad_prep/pmc/onyx_commando{
 	req_access = null
 	},
 /turf/open/floor/corsat/squares,
@@ -30034,7 +30018,7 @@
 /turf/open/floor/corsat/plate,
 /area/firefly/supply)
 "yaY" = (
-/obj/structure/machinery/cm_vending/clothing/medic/pmc{
+/obj/structure/machinery/cm_vending/clothing/medic/pmc/onyx_commando{
 	req_access = list(202);
 	pixel_y = 20;
 	density = 0
@@ -30215,6 +30199,29 @@
 /turf/open/floor/corsat/white,
 /area/firefly/supply)
 
+"ayZ" = (
+/obj/structure/closet/secure_closet/onyx_dogcatcher,
+/turf/open/floor/corsat/cargo,
+/area/firefly/squad_omega)
+"aza" = (
+/obj/structure/closet/secure_closet/marine_personal/pmc/onyx_commando/engineer,
+/turf/open/floor/corsat/plate,
+/area/firefly/cryo_cell)
+"azb" = (
+/obj/effect/landmark/start/marine/pmc/small/dogcatcher,
+/obj/effect/decal/warning_stripes{
+	icon_state = "S"
+	},
+/obj/structure/pipes/standard/simple/hidden/supply{
+	dir = 4
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/corsat/plate,
+/area/firefly/cryo_cell)
+"azc" = (
+/obj/structure/machinery/cm_vending/gear/onyx_commando/engineer,
+/turf/open/floor/corsat/squares,
+/area/firefly/briefing)
 (1,1,1) = {"
 fDZ
 fDZ
@@ -35117,7 +35124,7 @@ fDZ
 fDZ
 adw
 opK
-apo
+azb
 abY
 aew
 vSk
@@ -35931,7 +35938,7 @@ aoE
 anL
 avE
 adA
-aoj
+aza
 aKv
 adW
 anL
@@ -42083,7 +42090,7 @@ aeg
 axl
 axe
 ayf
-alC
+ayZ
 axb
 awt
 awt
@@ -43539,7 +43546,7 @@ snQ
 aev
 rNE
 sQd
-rNE
+azc
 aev
 rNE
 sQd

@@ -334,6 +334,10 @@
 			return /datum/equipment_preset/pmc/gunner
 		if(JOB_PMCPLAT_SMALL_STANDARD)
 			return /datum/equipment_preset/pmc/standard
+		if(JOB_PMCPLAT_SMALL_ENGINEER)
+			return /datum/equipment_preset/pmc/technician
+		if(JOB_PMCPLAT_SMALL_DOGCATCHER)
+			return /datum/equipment_preset/pmc/commando/dogcatcher
 		if(JOB_PMCPLAT_SMALL_MEDIC)
 			return /datum/equipment_preset/pmc/medic
 //RMC Troop

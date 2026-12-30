@@ -2893,6 +2893,8 @@
 #include "modular\upp_camouflage\_upp_camouflage.dme"
 #include "modular\uscm_camouflage\_uscm_camouflage.dme"
 #include "modular\weapons\_weapons.dme"
+#include "modular\breacher\_breacher.dme"
+#include "modular\pmc_commandos\_pmc_commandos.dme"
 #include "modular\bastion\_bastion.dme"
 #include "modular\tank_roof\_tank_roof.dme"
 #include "modular\cooking_port\_cooking_port.dme"
