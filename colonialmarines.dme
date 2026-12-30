@@ -2899,6 +2899,7 @@
 #include "code\game\area\ss_liberty.dm"
 #include "core_ru\code\stuff\rasputin.dm"
 #include "modular\clf\_clf.dme"
+#include "modular/shuttle_flight/_shuttle_flight.dme"
 #include "modular/marsoc/_marsoc.dme"
 #include "modular/iasf/_iasf.dme"
 #include "modular/pve_maps/locations.dm"
