@@ -33,3 +33,4 @@
 #define CAMERA_NET_FIRE_ALARMS "Fire Alarms"
 
 #define CAMERA_NET_YAUTJA "Yautja"
+#define CAMERA_NET_RASPUTIN "Rasputin"

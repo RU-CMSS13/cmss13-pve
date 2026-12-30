@@ -1,0 +1,2 @@
+#include "code/shuttle.dm"
+#include "code/map_compat.dm"
