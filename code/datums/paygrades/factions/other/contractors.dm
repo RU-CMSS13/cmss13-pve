@@ -36,4 +36,10 @@
 	name = "VAI Team Leader"
 	prefix = "TL."
 	pay_multiplier = 2.25
+
+/datum/paygrade/contractors/overwatch
+	paygrade = PAY_SHORT_VAI_C
+	name = "VAI Coordinator"
+	prefix = "CRD"
+	pay_multiplier = 2.5
 	officer_grade = GRADE_OFFICER

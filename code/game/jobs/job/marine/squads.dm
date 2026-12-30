@@ -52,6 +52,13 @@
 	sub_squad = "Section"
 	sub_leader = "Section Leader"
 
+/datum/squad_type/canc_squad
+	name = "Squad"
+	lead_name = "Operative Commander"
+	lead_icon = "leader"
+	sub_squad = "Team"
+	sub_leader = "Operative Leader"
+
 /datum/squad
 	/// Name of the squad
 	var/name
@@ -462,6 +469,34 @@
 	. = ..()
 
 	UnregisterSignal(SSdcs, COMSIG_GLOB_PLATOON_NAME_CHANGE, PROC_REF(rename_platoon))
+
+//###############################
+
+/datum/squad/marine/vai
+	name = SQUAD_VAI
+	equipment_color = "#dadd27"
+	chat_color = "#dadd27"
+	minimap_color = "#dadd27"
+	use_stripe_overlay = FALSE
+	radio_freq = VAI_FREQ
+	usable = TRUE
+	squad_one_access = ACCESS_VAI_SQUAD_ONE
+	squad_two_access = ACCESS_VAI_SQUAD_TWO
+	faction = FACTION_CONTRACTOR
+
+//###############################
+
+/datum/squad/marine/canc
+	name = SQUAD_CANC
+	equipment_color = "#fa5227"
+	chat_color = "#fa5227"
+	minimap_color = "#fa5227"
+	use_stripe_overlay = FALSE
+	radio_freq = PLA_FREQ
+	usable = TRUE
+	squad_one_access = ACCESS_CANC_SQUAD_ONE
+	squad_two_access = ACCESS_CANC_SQUAD_TWO
+	faction = FACTION_CANC
 
 //###############################
 

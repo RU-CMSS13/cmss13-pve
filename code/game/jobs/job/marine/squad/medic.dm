@@ -165,6 +165,26 @@
 	squad = SQUAD_LRRP
 	job = /datum/job/marine/medic/ai/forecon
 
+/datum/job/marine/medic/ai/vai
+	title = JOB_VAIPLAT_MEDIC
+	gear_preset = /datum/equipment_preset/uscm/pmc/med
+	job_options = null
+
+/obj/effect/landmark/start/marine/medic/vai
+	name = JOB_VAIPLAT_MEDIC
+	squad = SQUAD_VAI
+	job = /datum/equipment_preset/uscm/vai/med
+
+/datum/job/marine/medic/ai/canc
+	title = JOB_SQUAD_MEDIC_CANC
+	gear_preset = /datum/equipment_preset/uscm/medic/canc_player
+	job_options = null
+
+/obj/effect/landmark/start/marine/medic/canc
+	name = JOB_SQUAD_MEDIC_CANC
+	squad = SQUAD_CANC
+	job = /datum/job/marine/medic/ai/canc
+
 //-- RMC Platoon --//
 //Medical Assistant//
 

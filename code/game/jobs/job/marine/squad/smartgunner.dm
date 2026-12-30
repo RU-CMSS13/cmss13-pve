@@ -166,6 +166,28 @@
 	job = JOB_SQUAD_SMARTGUN_FORECON
 	squad = SQUAD_LRRP
 
+/datum/job/marine/smartgunner/ai/vai
+	title = JOB_VAIPLAT_SG
+	gear_preset = /datum/equipment_preset/uscm/vai/sg
+	job_options = null
+
+/obj/effect/landmark/start/marine/smartgunner/vai
+	name = JOB_VAIPLAT_SG
+	squad = SQUAD_VAI
+	job = /datum/job/marine/smartgunner/ai/vai
+
+/datum/job/marine/smartgunner/ai/canc
+	title = JOB_SQUAD_SMARTGUN_CANC
+	gear_preset = /datum/equipment_preset/uscm/sg/canc_player
+	job_options = 0
+	total_positions = 1
+	spawn_positions = 1
+
+/obj/effect/landmark/start/marine/smartgunner/canc
+	name = JOB_SQUAD_SMARTGUN_CANC
+	squad = SQUAD_CANC
+	job = /datum/job/marine/smartgunner/ai/canc
+
 //-- RMC Platoon --//
 //Smartgunner//
 

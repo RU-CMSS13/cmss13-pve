@@ -88,6 +88,14 @@
 /obj/structure/gun_rack/type71/carbine_commando/unloaded
 	populate_type = /obj/item/weapon/gun/rifle/type71/carbine/commando/unloaded
 
+/obj/structure/gun_rack/lw318
+	icon_state = "lw318"
+	desc = "Some off-branded gun rack. Per PLA regulations, weapons should be stored in secure safes and only given out when necessary. Of course, most (but not all!) units overlook this regulation, only storing their firearms in safes when inspection arrives."
+	max_stored = 5
+	initial_stored = 5
+	allowed_type = /obj/item/weapon/gun/rifle/lw318
+	populate_type = /obj/item/weapon/gun/rifle/lw318/stored
+
 /obj/structure/gun_rack/apc
 	name = "APC ammo compartment"
 	icon_state = "frontal"

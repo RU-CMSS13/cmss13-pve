@@ -447,6 +447,14 @@
 	name = "rmc late join"
 	squad = SQUAD_RMC
 
+/obj/effect/landmark/late_join/vai
+	name = "vai late join"
+	squad = SQUAD_VAI
+
+/obj/effect/landmark/late_join/canc
+	name = "canc late join"
+	squad = SQUAD_CANC
+
 /obj/effect/landmark/late_join/upp/Initialize(mapload, ...)
 	. = ..()
 

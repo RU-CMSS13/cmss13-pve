@@ -1,0 +1,8 @@
+{
+    "map_name": "CNS Jade Dragon",
+    "map_path": "map_files/jade_dragon",
+    "map_file": "jade_dragon.dmm",
+    "webmap_url": "GoldenArrow",
+    "traits": [{"Marine Main Ship": true}],
+    "platoon": "/datum/squad/marine/canc"
+}

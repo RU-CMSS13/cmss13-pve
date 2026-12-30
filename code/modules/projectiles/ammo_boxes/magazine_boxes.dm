@@ -705,6 +705,45 @@
 /obj/item/ammo_box/magazine/type71/large/ag80/heap/empty
 	empty = TRUE
 
+//-----------------------LARGE LW-318 Carbine Mag Boxes-----------------------
+/obj/item/ammo_box/magazine/type71/large/lw318
+	name = "magazine box (LW318 x 32)"
+	magazine_type = /obj/item/ammo_magazine/rifle/lw318
+
+/obj/item/ammo_box/magazine/type71/large/lw318/empty
+	empty = TRUE
+
+/obj/item/ammo_box/magazine/type71/large/lw318/ap
+	name = "magazine box (LW318 AP x 32)"
+	overlay_ammo_type = "_aplarge"
+	overlay_content = "_aplarge"
+	magazine_type = /obj/item/ammo_magazine/rifle/lw318/ap
+
+/obj/item/ammo_box/magazine/type71/large/lw318/ap/empty
+	empty = TRUE
+
+/obj/item/ammo_box/magazine/lw318
+	name = "magazine box (LW318 x 16)"
+	icon_state = "base_type64"
+	flags_equip_slot = SLOT_BACK
+	overlay_ammo_type = "_type71_reg"
+	overlay_gun_type = "_lw318"
+	overlay_content = "_type71_reg"
+	num_of_magazines = 16
+	magazine_type = /obj/item/ammo_magazine/rifle/lw318
+
+/obj/item/ammo_box/magazine/lw318/empty
+	empty = TRUE
+
+/obj/item/ammo_box/magazine/lw318/ap
+	name = "magazine box (LW318 AP x 16)"
+	overlay_ammo_type = "_type71_ap"
+	overlay_content = "_type71_ap"
+	magazine_type = /obj/item/ammo_magazine/rifle/lw318/ap
+
+/obj/item/ammo_box/magazine/lw318/ap/empty
+	empty = TRUE
+
 //-----------------------AK-4047 Rifle Mag Box-----------------------
 
 /obj/item/ammo_box/magazine/ak4047

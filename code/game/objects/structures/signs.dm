@@ -197,6 +197,10 @@
 	name = "\improper Worn Colonial Liberation Front flag"
 	desc = "A very worn flag of the Colonial Liberation Front. Inspires patriotism, fear, or revulsion depending on the viewer's political leanings."
 	icon_state = "clfflag_worn"
+/obj/structure/sign/banners/canc
+	name = "\improper Chinese/Asian-Nation Cooperative flag"
+	desc = "A flag of the Chinese/Asian-Nation Cooperative. Inspires patriotism, fear, or revulsion depending on the viewer's political leanings."
+	icon_state = "cancflag"
 //=====================//
 // SEMIOTIC STANDARD  //
 //===================//

@@ -793,6 +793,20 @@
 	damage = 30
 	penetration = ARMOR_PENETRATION_TIER_5
 
+/datum/ammo/bullet/rifle/lw318
+	name = "9.8x42 bullet"
+	damage = 50
+	penetration = ARMOR_PENETRATION_TIER_2
+	shell_speed = AMMO_SPEED_TIER_6
+	effective_range_min = EFFECTIVE_RANGE_MIN_TIER_4
+
+/datum/ammo/bullet/rifle/lw318/ap
+	name = "armor-piercing 9.8x42 bullet"
+	damage = 45
+	penetration = ARMOR_PENETRATION_TIER_8
+	effective_range_min = EFFECTIVE_RANGE_MIN_TIER_1
+	shell_speed = AMMO_SPEED_TIER_7
+
 /datum/ammo/bullet/rifle/isr
 	name = "heavy 9.2x34mm bullet"
 

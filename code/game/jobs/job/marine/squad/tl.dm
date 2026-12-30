@@ -122,6 +122,28 @@
 	squad = SQUAD_LRRP
 	job = /datum/job/marine/tl/ai/forecon
 
+/datum/job/marine/tl/ai/vai
+	title = JOB_VAIPLAT_FTL
+	gear_preset = /datum/equipment_preset/uscm/vai/tl
+	job_options = null
+
+/obj/effect/landmark/start/marine/tl/vai
+	name = JOB_VAIPLAT_FTL
+	squad = SQUAD_VAI
+	job = /datum/job/marine/tl/ai/vai
+
+/datum/job/marine/tl/ai/canc
+	title = JOB_SQUAD_TEAM_LEADER_CANC
+	gear_preset = /datum/equipment_preset/uscm/tl/canc_player
+	job_options = null
+	total_positions = 1
+	spawn_positions = 1
+
+/obj/effect/landmark/start/marine/tl/canc
+	name = JOB_SQUAD_TEAM_LEADER_CANC
+	squad = SQUAD_CANC
+	job = /datum/job/marine/tl/ai/canc
+
 //-- RMC Platoon --//
 //Section/squad leader & team leader//
 

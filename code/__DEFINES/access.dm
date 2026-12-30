@@ -74,6 +74,38 @@ most of them are tied into map-placed objects. This should be reworked in the fu
 //CIA-locked covert items
 #define ACCESS_CIA 125
 
+//VAI access levels 130-140
+#define ACCESS_VAI_GENERAL 130
+#define ACCESS_VAI_MEDICAL 131
+#define ACCESS_VAI_LEADER 132
+#define ACCESS_VAI_SENIOR_LEAD 133
+#define ACCESS_VAI_GUNNER 134
+#define ACCESS_VAI_ARMORY 135
+#define ACCESS_VAI_FLIGHT 136
+#define ACCESS_VAI_ENGINEERING 137
+#define ACCESS_VAI_TL 138
+
+#define ACCESS_VAI_SQUAD_ONE 139
+#define ACCESS_VAI_SQUAD_TWO 140
+
+//CANC access levels 141-152
+#define ACCESS_CANC_GENERAL 141
+#define ACCESS_CANC_MEDICAL 142
+#define ACCESS_CANC_ENGINEERING 143
+#define ACCESS_CANC_FLIGHT 144
+
+#define ACCESS_CANC_LEADER 145
+#define ACCESS_CANC_TL 146
+#define ACCESS_CANC_GUNNER 147
+#define ACCESS_CANC_RTO 148
+
+#define ACCESS_CANC_ARMORY 149
+
+#define ACCESS_CANC_SENIOR_LEAD 150
+
+#define ACCESS_CANC_SQUAD_ONE 151
+#define ACCESS_CANC_SQUAD_TWO 152
+
 //=================================================
 
 //Weyland Yutani access levels (200-229)

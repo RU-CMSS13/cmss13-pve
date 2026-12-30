@@ -2010,6 +2010,104 @@
 	update_attachable(scope.slot)
 
 //-------------------------------------------------------
+//CANC LW-318 CARBINE (COMMANDO USE ONLY)
+
+/obj/item/weapon/gun/rifle/lw318
+	name = "\improper LW-318 pulse carbine"
+	desc = "Light Weapon, Type 318. Developed by the CANC PLA engineering division in collaboration with engineers from Hyperdyne, specifically for commando units. It features increased lethality and accuracy, as well as reduced weight compared to its predecessor, the Type 317."
+	desc_lore = "The development of the Type 318 was truly a colossal undertaking. While maintaining the weapon's weight, simplicity, and reliability, engineers had to nearly double almost all of its performance characteristics, all while maintaining the highest level of secrecy. Surprisingly, they succeeded. Despite the poor reputation of its predecessor and widespread distrust among military personnel, the Type 318 quickly earned a reputation as the best carbine in the army. The weapon was particularly well received by army commandos, who praised its exceptional reliability in almost any conditions."
+	icon = 'icons/obj/items/weapons/guns/guns_by_faction/upp.dmi'
+	icon_state = "lw317"
+	item_state = "lw317"
+	fire_sound = 'sound/weapons/gun_lw317.ogg'
+	current_mag = /obj/item/ammo_magazine/rifle/lw318
+	attachable_allowed = list(
+		/obj/item/attachable/scope, // Rail
+		/obj/item/attachable/scope/upp,
+		/obj/item/attachable/scope/mini,
+		/obj/item/attachable/scope/mini/upp,
+		/obj/item/attachable/reddot,
+		/obj/item/attachable/reddot/upp,
+		/obj/item/attachable/reflex,
+		/obj/item/attachable/reflex/upp,
+		/obj/item/attachable/reflex/canc,
+		/obj/item/attachable/suppressor, // Muzzle
+		/obj/item/attachable/extended_barrel,
+		/obj/item/attachable/heavy_barrel,
+		/obj/item/attachable/bayonet/canc,
+		/obj/item/attachable/verticalgrip, // Underbarrel
+		/obj/item/attachable/verticalgrip/upp,
+		/obj/item/attachable/verticalgrip/canc,
+		/obj/item/attachable/flashlight/grip/upp,
+		/obj/item/attachable/lasersight/canc,
+		)
+	starting_attachment_types = list(/obj/item/attachable/extended_barrel, /obj/item/attachable/lasersight/canc, /obj/item/attachable/reflex/canc)
+
+	flags_gun_features = GUN_AUTO_EJECTOR|GUN_CAN_POINTBLANK|GUN_AMMO_COUNTER
+	flags_equip_slot = SLOT_BACK
+	start_automatic = TRUE
+
+/obj/item/weapon/gun/rifle/lw318/set_gun_config_values()
+	..()
+	set_fire_delay(FIRE_DELAY_TIER_10)
+	accuracy_mult_unwielded = BASE_ACCURACY_MULT - HIT_ACCURACY_MULT_TIER_4
+	damage_mult = BASE_BULLET_DAMAGE_MULT
+	scatter = SCATTER_AMOUNT_TIER_8
+	scatter_unwielded = SCATTER_AMOUNT_TIER_4
+	recoil_unwielded = RECOIL_AMOUNT_TIER_4
+	burst_scatter_mult = SCATTER_AMOUNT_TIER_10
+
+/obj/item/weapon/gun/rifle/lw318/set_gun_attachment_offsets()
+	attachable_offset = list("muzzle_x" = 33, "muzzle_y" = 17,"rail_x" = 16, "rail_y" = 23, "under_x" = 25, "under_y" = 12, "stock_x" = 21, "stock_y" = 18, "side_rail_x" = 24, "side_rail_y" = 17)
+
+/obj/item/weapon/gun/rifle/lw318/stored
+	current_mag = null
+	flags_gun_features = GUN_AUTO_EJECTOR|GUN_CAN_POINTBLANK|GUN_AMMO_COUNTER|GUN_TRIGGER_SAFETY
+
+/obj/item/weapon/gun/rifle/lw318/dmr
+	name = "\improper LW/RS-318 pulse carbine"
+	desc = "Light Weapon, Rifle, Sniper, Type 318. A modified version of the Type 318 carbine, designed for squad designated marksmen. Unlike the Type 88, it is significantly smaller and has a higher rate of fire, although it is considerably less powerful. It has become especially popular among PLA assault units due to its light weight, compact size, and reliability."
+	current_mag = /obj/item/ammo_magazine/rifle/lw318/ap
+	start_automatic = FALSE
+	attachable_allowed = list(
+		/obj/item/attachable/scope/variable_zoom/canc,
+		/obj/item/attachable/lw317barrel,
+		/obj/item/attachable/verticalgrip, // Underbarrel
+		/obj/item/attachable/verticalgrip/upp,
+		/obj/item/attachable/flashlight/grip/upp,
+		/obj/item/attachable/lasersight/canc,
+		)
+	starting_attachment_types = list(/obj/item/attachable/lasersight/canc)
+
+/obj/item/weapon/gun/rifle/lw318/dmr/set_gun_config_values()
+	..()
+	set_fire_delay(FIRE_DELAY_TIER_6)
+	set_burst_amount(BURST_AMOUNT_TIER_1)
+	accuracy_mult = BASE_ACCURACY_MULT * 3
+	scatter = SCATTER_AMOUNT_TIER_8
+	damage_mult = BASE_BULLET_DAMAGE_MULT + BULLET_DAMAGE_MULT_TIER_7
+	recoil = RECOIL_AMOUNT_TIER_5
+	damage_falloff_mult = 0
+
+/obj/item/weapon/gun/rifle/lw318/dmr/handle_starting_attachment()
+	..()
+	var/obj/item/attachable/barrel = new /obj/item/attachable/lw317barrel(src)
+	barrel.flags_attach_features &= ~ATTACH_REMOVABLE
+	barrel.Attach(src)
+	update_attachable(barrel.slot)
+
+	var/obj/item/attachable/scope/variable_zoom/canc/scope = new(src)
+	scope.flags_attach_features &= ~ATTACH_REMOVABLE
+	scope.Attach(src)
+	update_attachable(scope.slot)
+
+
+
+/obj/item/weapon/gun/rifle/lw318/dmr/stored
+	current_mag = null
+	flags_gun_features = GUN_AUTO_EJECTOR|GUN_CAN_POINTBLANK|GUN_AMMO_COUNTER|GUN_TRIGGER_SAFETY
+
+//-------------------------------------------------------
 // UPP LMG
 
 /obj/item/weapon/gun/rifle/mg82

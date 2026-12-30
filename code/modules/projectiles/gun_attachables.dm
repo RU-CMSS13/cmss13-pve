@@ -775,6 +775,10 @@ Defined in conflicts.dm of the #defines folder.
 	name = "PK-12 Reflex Sight"
 	desc = "Reflector type gunsight compatible with most standard issue UPP firearms. Durable but the power supply is notoriously unreliable. Reduces scatter significantly and boosts accuracy slightly."
 
+/obj/item/attachable/reflex/canc
+	name = "QMK-152 Reflex Sight"
+	desc = "Chinese-made reflector sight designed for modern PLA infantry rifles. Features a compact optical housing with an illuminated red reticle and adjustable brightness settings. Rugged construction ensures reliable operation in harsh conditions. Decreases scatter during burst fire and slightly improves accuracy."
+
 /obj/item/attachable/reddot/small
 	name = "S5-Micro dot sight"
 	desc = "A lightweight, low-profile dot optic designed for rapid target acquisition with minimal weight penalty. Optimized for submachine guns and sidearms, it's ideal for close-quarters combat where speed and agility matter most."
@@ -4308,6 +4312,10 @@ Defined in conflicts.dm of the #defines folder.
 	accuracy_unwielded_mod = -HIT_ACCURACY_MULT_TIER_3
 	scatter_unwielded_mod = SCATTER_AMOUNT_TIER_10
 
+/obj/item/attachable/verticalgrip/canc
+	name = "QBS-09 Vertical Grip"
+	desc = "Standard issue PLA vertical foregrip designed to provide improved weapon stability during sustained and rapid fire. Increases weapon size, penalizes one-handed fire, improves scatter and accuracy while wielded."
+
 /obj/item/attachable/verticalgrip/upp
 	name = "RK-5 Vertical Grip"
 	desc = "Sturdy grip positioned at optimal place offers enhanced stability in rapid fire. Increases weapon size, penalizes one handed fire, improves scatter and accuracy while wielded."
@@ -4368,6 +4376,10 @@ Defined in conflicts.dm of the #defines folder.
 	scatter_mod = -SCATTER_AMOUNT_TIER_10
 	scatter_unwielded_mod = -SCATTER_AMOUNT_TIER_9
 	accuracy_unwielded_mod = HIT_ACCURACY_MULT_TIER_1
+
+/obj/item/attachable/lasersight/canc
+	name = "QWJ-03 Laser Module"
+	desc = "Standard issue visible-band laser aiming module developed for PLA weapons. Features a compact housing and integrated IR illuminator, compatible with night vision equipment. Decreases scatter and slightly improves accuracy, especially while one-handed."
 
 /obj/item/attachable/lasersight/upp
 	name = "Zvezda Laser Module"

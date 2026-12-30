@@ -184,6 +184,16 @@
 	total_positions = 3
 	spawn_positions = 3
 
+/datum/job/marine/standard/ai/vai
+	title = JOB_VAIPLAT_STANDARD
+	gear_preset = /datum/equipment_preset/uscm/vai
+	job_options = null
+
+/obj/effect/landmark/start/marine/vai
+	name = JOB_VAIPLAT_STANDARD
+	squad = SQUAD_VAI
+	job = /datum/job/marine/standard/ai/vai
+
 /obj/effect/landmark/start/marine/pmc/small
 	name = JOB_PMCPLAT_SMALL_STANDARD
 	squad = SQUAD_PMCPLT_SMALL
@@ -212,6 +222,30 @@
 	name = JOB_TWE_RMC_RIFLEMAN
 	squad = SQUAD_RMC
 	job = /datum/job/marine/standard/ai/rmc
+
+/datum/job/marine/standard/ai/canc
+	title = JOB_SQUAD_MARINE_CANC
+	gear_preset = /datum/equipment_preset/uscm/pfc/canc_player
+	job_options = null
+	total_positions = 3
+	spawn_positions = 3
+
+/datum/job/marine/standard/ai/rto/canc
+	title = JOB_SQUAD_RTO_CANC
+	gear_preset = /datum/equipment_preset/uscm/rto/canc_player
+	job_options = null
+	total_positions = 1
+	spawn_positions = 1
+
+/obj/effect/landmark/start/marine/canc
+	name = JOB_SQUAD_MARINE_CANC
+	squad = SQUAD_CANC
+	job = /datum/job/marine/standard/ai/canc
+
+/obj/effect/landmark/start/marine/rto/canc
+	name = JOB_SQUAD_RTO_CANC
+	squad = SQUAD_CANC
+	job = /datum/job/marine/standard/ai/rto/canc
 
 #undef SGT_VARIANT
 #undef JSGT_VARIANT

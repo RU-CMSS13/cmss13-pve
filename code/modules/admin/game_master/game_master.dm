@@ -82,7 +82,7 @@ GLOBAL_VAR_INIT(radio_communication_clarity, 100)
 	tgui_interact(game_master_client.mob)
 
 	game_master_phone = new(null)
-	game_master_phone.AddComponent(/datum/component/phone/virtual, "Game Master", "white", "Company Command", null, PHONE_DND_ON, list(FACTION_MARINE, FACTION_COLONIST, FACTION_PMC, FACTION_TWE, FACTION_UPP), list(FACTION_MARINE, FACTION_COLONIST, FACTION_PMC, FACTION_TWE, FACTION_UPP), null, using_client)
+	game_master_phone.AddComponent(/datum/component/phone/virtual, "Game Master", "white", "Company Command", null, PHONE_DND_ON, list(FACTION_MARINE, FACTION_COLONIST, FACTION_PMC, FACTION_TWE, FACTION_UPP, FACTION_CANC), list(FACTION_MARINE, FACTION_COLONIST, FACTION_PMC, FACTION_TWE, FACTION_UPP, FACTION_CANC), null, using_client)
 
 	game_master_client.click_intercept = src
 

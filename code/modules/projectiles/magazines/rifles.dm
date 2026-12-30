@@ -469,6 +469,28 @@
 	bonus_overlay = "lw317apoverlay"
 
 //-------------------------------------------------------
+//CANC LW-318 CARBINE
+
+/obj/item/ammo_magazine/rifle/lw318
+	name = "\improper LW-318 magazine (9.8x42mm)"
+	desc = "A 9.8x42mm high-capacity top-loading magazine for the LW-318 carbine."
+	caliber = "9.8x42mm"
+	icon = 'icons/obj/items/weapons/guns/ammo_by_faction/upp.dmi'
+	icon_state = "lw317"
+	ammo_band_icon = "+lw317_band"
+	ammo_band_icon_empty = "+lw317_band_e"
+	default_ammo = /datum/ammo/bullet/rifle/lw318
+	max_rounds = 70
+	gun_type = /obj/item/weapon/gun/rifle/lw318
+
+/obj/item/ammo_magazine/rifle/lw318/ap
+	name = "\improper LW-318 AP magazine (9.8x42mm)"
+	desc = "A 9.8x42mm high-capacity top-loading armor-piercing magazine for the LW-318 carbine."
+	default_ammo = /datum/ammo/bullet/rifle/lw318/ap
+	ammo_band_color = AMMO_BAND_COLOR_AP
+	bonus_overlay = "lw317apoverlay"
+
+//-------------------------------------------------------
 //UPP MG82 LMG
 
 /obj/item/ammo_magazine/rifle/mg82

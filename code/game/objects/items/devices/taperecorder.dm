@@ -270,7 +270,7 @@
 			sleep(1 SECONDS)
 		else
 			playsleepseconds = mytape.timestamp[i + 1] - mytape.timestamp[i]
-		if(playsleepseconds > 14 SECONDS)
+		if(playsleepseconds > 14 SECONDS && mytape.skip_silence)
 			sleep(1 SECONDS)
 			langchat_speech("Skipping [playsleepseconds/10] seconds of silence", heard, GLOB.all_languages, skip_language_check = TRUE, additional_styles = list("langchat_small"))
 			audible_message(SPAN_MAROON("[icon2html(src, usr)] Skipping [playsleepseconds/10] seconds of silence."))
@@ -341,6 +341,11 @@
 /obj/item/device/taperecorder/empty
 	starting_tape_type = null
 
+/obj/item/device/taperecorder/basho_exchange
+	name = "Basho exchange tape recorder"
+	desc = "A tape recorder with a recording of a tense exchange on Basho already loaded."
+	starting_tape_type = /obj/item/tape/basho_exchange
+
 /obj/item/tape
 	name = "tape"
 	desc = "A magnetic tape that can hold up to twenty minutes of content on either side. Has a little paper strip on the top to let you label it with a pen."
@@ -362,6 +367,8 @@
 	var/list/storedinfo = list()
 	///Numbered list of seconds the messages in the previous list appear at on the tape. Used by playback to get the timing right.
 	var/list/timestamp = list()
+	///Whether playback shortens long gaps between recorded messages.
+	var/skip_silence = TRUE
 	var/used_capacity_otherside = 0 SECONDS //Separate my side
 	var/list/storedinfo_otherside = list()
 	var/list/timestamp_otherside = list()
@@ -507,3 +514,41 @@
 /obj/item/tape/regulation
 	name = "regulation tape"
 	icon_state = "cassette_regulation"
+
+/obj/item/tape/basho_exchange
+	name = "Basho exchange tape"
+	desc = "A magnetic tape containing a recorded exchange during the fighting on Basho."
+	icon_state = "cassette_red_black"
+	skip_silence = FALSE
+
+/obj/item/tape/basho_exchange/Initialize(mapload)
+	. = ..()
+	storedinfo = list(
+		"\[00:00\] \[слышны фоновые взрывы и выстрелы\]",
+		"\[00:02\] UNKNOWN MAN says, \"\[неразборчиво\]\"",
+		"\[00:05\] Mike 'Warlord' Rodriguez says, \"На месте, не ссысь. Я не из кидал. А вот вы то деньги принесли?\"",
+		"\[00:10\] UNKNOWN MAN says, \"Разумеется, мистер Родригез. Полная сумма. Передайте нам груз и деньги будут сразу же у вас.\"",
+		"\[00:15\] Mike 'Warlord' Rodriguez says, \"Так не пойдёт. Деньги вперёд или вместо сделки будете иметь дело с надвигающимися бронетанковыми частями армейцев.\"",
+		"\[00:21\] UNKNOWN MAN says, \"\[слышен вздох\]\"",
+		"\[00:24\] UNKNOWN MAN says, \"Хорошо.\"",
+		"\[00:39\] UNKNOWN MAN says, \"Здесь оговоренная сумма. 100 миллионов. Остальная часть будет передана в более безопасной обстановке.\"",
+		"\[00:45\] Mike 'Warlord' Rodriguez says, \"Добро.. Но если наебёте - я потом вас так наебу, что вы пожалеете, что вообще на свет родились.\"",
+		"\[00:52\] \[слышна усиленная пальба и взрывы неподалёку\]",
+		"\[00:55\] UNKNOWN SOLDIER says, \"Полководец, у Башо пальба. Сообщают о ЧВК Вейландов.\"",
+		"\[01:00\] Mike 'Warlord' Rodriguez says, \"Дерьмово... Сворачиваемся. Вскоре тут ещё будут и бронетанковые части, значит мы сможем стравить белобрысых с армейцами. К ружью все!\"",
+	)
+	timestamp = list(
+		0 SECONDS,
+		2 SECONDS,
+		5 SECONDS,
+		10 SECONDS,
+		15 SECONDS,
+		21 SECONDS,
+		24 SECONDS,
+		39 SECONDS,
+		45 SECONDS,
+		52 SECONDS,
+		55 SECONDS,
+		60 SECONDS,
+	)
+	used_capacity = 60 SECONDS
