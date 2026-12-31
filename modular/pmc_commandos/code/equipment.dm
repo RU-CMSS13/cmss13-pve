@@ -74,6 +74,7 @@ GLOBAL_DATUM_INIT(pmc_tacmap_status, /datum/tacmap/drawing/status_tab_view/pmc, 
 
 /obj/structure/closet/secure_closet/onyx_dogcatcher/Initialize()
 	. = ..()
+	new /obj/item/clothing/under/marine/veteran/pmc/apesuit(src)
 	new /obj/item/clothing/suit/marine/veteran/pmc/apesuit(src)
 	new /obj/item/clothing/head/helmet/marine/veteran/pmc/apesuit(src)
 	new /obj/item/clothing/gloves/marine/veteran/pmc/apesuit(src)
@@ -110,6 +111,11 @@ GLOBAL_DATUM_INIT(pmc_tacmap_status, /datum/tacmap/drawing/status_tab_view/pmc, 
 
 /obj/structure/closet/secure_closet/marine_personal/pmc/onyx_commando/dogcatcher
 	job = JOB_PMCPLAT_SMALL_DOGCATCHER
+
+/obj/structure/closet/secure_closet/marine_personal/pmc/onyx_commando/dogcatcher/spawn_gear()
+	new /obj/item/clothing/under/marine/veteran/pmc/apesuit(src)
+	new /obj/item/clothing/shoes/veteran/pmc/commando/knife(src)
+	new /obj/item/device/radio/headset/distress/pmc/commando(src)
 
 // Medical levels are specific to the Onyx squad and do not change other PMC medics.
 /datum/skills/pmc/engineer/onyx_commando

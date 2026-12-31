@@ -53,13 +53,13 @@
 	readied_block = 100
 
 /obj/item/weapon/shield/riot/ballistic/iasf
-	icon = 'icons/obj/items/weapons/weapons.dmi'
-	icon_state = "ballisticshield"
-	item_state = "ballisticshield"
-	base_icon_state = "ballisticshield"
+	icon = 'modular/breacher/assets/icons/obj/items/breacher_spec.dmi'
+	icon_state = "marine_shield"
+	item_state = "marine_shield"
+	base_icon_state = "marine_shield"
 	item_icons = list(
-		WEAR_L_HAND = 'icons/mob/humans/onmob/items_lefthand_1.dmi',
-		WEAR_R_HAND = 'icons/mob/humans/onmob/items_righthand_1.dmi',
+		WEAR_L_HAND = 'modular/breacher/assets/icons/mob/humans/onmob/items_lefthand_1.dmi',
+		WEAR_R_HAND = 'modular/breacher/assets/icons/mob/humans/onmob/items_righthand_1.dmi',
 		WEAR_BACK = 'modular/breacher/assets/icons/mob/humans/onmob/back.dmi',
 	)
 	item_state_slots = list(WEAR_BACK = "marine_shield")

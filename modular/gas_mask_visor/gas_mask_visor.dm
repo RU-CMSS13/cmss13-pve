@@ -42,7 +42,7 @@
 		/obj/item/clothing/mask/gas/plaguedoctor,
 		/obj/item/clothing/mask/gas/voice/space_ninja,
 	)
-	return (flags_inventory & COVEREYES) && !is_type_in_list(src, non_glass_masks)
+	return ((flags_inventory & COVEREYES) || (istype(src, /obj/item/clothing/mask/gas/pmc) && !istype(src, /obj/item/clothing/mask/gas/pmc/balaclava))) && !is_type_in_list(src, non_glass_masks)
 
 /mob/living/carbon/human
 	var/obj/item/clothing/mask/gas/condensation_mask
