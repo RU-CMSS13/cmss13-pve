@@ -1,0 +1,2 @@
+#include "gas_mask_visor.dm"
+#include "gas_mask_visor_tests.dm"
