@@ -212,3 +212,21 @@
 
 /obj/structure/machinery/treadmill/console/attack_hand(mob/user)
 	toggle_running()
+
+/obj/item/tool/dumbbell
+	name = "dumbbell"
+	desc = "Lift it for strength, or drop it on your toe for instant enlightenment, either way this dumbbell delivers results."
+	icon_state = "dumbbell"
+	item_state = "dumbbell"
+	icon = 'icons/obj/items/items.dmi'
+
+/obj/item/tool/dumbbell/alt
+	icon_state = "dumbbell_2"
+	item_state = "dumbbell"
+
+/obj/structure/barricade/handrail/boxing_ring
+	name = "\improper ring ropes"
+	icon_state = "handrail_boxing"
+	destroyed_stack_amount = 0
+	health = 200
+	maxhealth = 200

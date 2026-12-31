@@ -1431,9 +1431,6 @@
 /obj/structure/machinery/gear,
 /turf/open/floor/corsat/squares,
 /area/firefly/hangar)
-"aea" = (
-/turf/open/floor/plating,
-/area/firefly/hangar)
 "aeb" = (
 /obj/structure/barricade/handrail,
 /turf/open/floor/corsat/yellow/southwest,
@@ -5236,24 +5233,6 @@
 	},
 /turf/open/floor/corsat/white/north,
 /area/firefly/hangar)
-"aos" = (
-/obj/structure/machinery/landinglight/ds1/delaythree{
-	dir = 1
-	},
-/obj/effect/decal/warning_stripes{
-	icon_state = "SW-out"
-	},
-/turf/open/floor/corsat/white/north,
-/area/firefly/hangar)
-"aot" = (
-/obj/structure/machinery/landinglight/ds1/delaythree{
-	dir = 1
-	},
-/obj/effect/decal/warning_stripes{
-	icon_state = "SE-out"
-	},
-/turf/open/floor/corsat/white/north,
-/area/firefly/hangar)
 "aou" = (
 /obj/structure/machinery/door/poddoor/railing{
 	dir = 4;
@@ -5346,25 +5325,6 @@
 /obj/effect/decal/cleanable/dirt,
 /turf/open/floor/corsat/squares,
 /area/firefly/cryo_cell)
-"aoF" = (
-/obj/structure/machinery/landinglight/ds1/delaythree{
-	dir = 4
-	},
-/obj/effect/decal/warning_stripes{
-	icon_state = "SW-out"
-	},
-/turf/open/floor/corsat/white/east,
-/area/firefly/hangar)
-"aoG" = (
-/obj/structure/machinery/landinglight/ds1/delaythree{
-	dir = 8
-	},
-/obj/effect/decal/warning_stripes{
-	icon_state = "SE-out";
-	pixel_x = 1
-	},
-/turf/open/floor/corsat/white/west,
-/area/firefly/hangar)
 "aoH" = (
 /obj/effect/decal/warning_stripes{
 	icon_state = "SW-out"
@@ -5655,27 +5615,6 @@
 	},
 /turf/open/floor/corsat/lightplate,
 /area/firefly/cafeteria)
-"apt" = (
-/obj/structure/machinery/landinglight/ds1/delaythree{
-	dir = 4
-	},
-/obj/effect/decal/warning_stripes{
-	icon_state = "NW-out";
-	pixel_y = 1
-	},
-/turf/open/floor/corsat/white/east,
-/area/firefly/hangar)
-"apu" = (
-/obj/structure/machinery/landinglight/ds1/delaythree{
-	dir = 8
-	},
-/obj/effect/decal/warning_stripes{
-	icon_state = "NE-out";
-	pixel_y = 1;
-	pixel_x = 1
-	},
-/turf/open/floor/corsat/white/west,
-/area/firefly/hangar)
 "apv" = (
 /obj/structure/bed/chair/office/dark{
 	dir = 8
@@ -6375,16 +6314,6 @@
 	},
 /turf/open/floor/corsat/purple/northeast,
 /area/firefly/cafeteria)
-"arf" = (
-/obj/structure/machinery/landinglight/ds1/delaythree{
-	dir = 8
-	},
-/obj/effect/decal/warning_stripes{
-	icon_state = "NE-out";
-	pixel_y = 1
-	},
-/turf/open/floor/corsat/white/west,
-/area/firefly/hangar)
 "arg" = (
 /obj/effect/decal/warning_stripes{
 	icon_state = "W";
@@ -6454,28 +6383,6 @@
 /obj/effect/decal/warning_stripes{
 	icon_state = "N";
 	pixel_y = 1
-	},
-/turf/open/floor/corsat/white,
-/area/firefly/hangar)
-"arq" = (
-/obj/structure/machinery/landinglight/ds1/delaythree,
-/obj/effect/decal/warning_stripes{
-	icon_state = "NW-out";
-	pixel_y = 1
-	},
-/turf/open/floor/corsat/white,
-/area/firefly/hangar)
-"arr" = (
-/obj/structure/machinery/landinglight/ds1/delaythree,
-/obj/effect/decal/cleanable/dirt,
-/turf/open/floor/corsat/white,
-/area/firefly/hangar)
-"ars" = (
-/obj/structure/machinery/landinglight/ds1/delaythree,
-/obj/effect/decal/warning_stripes{
-	icon_state = "NE-out";
-	pixel_y = 1;
-	pixel_x = 1
 	},
 /turf/open/floor/corsat/white,
 /area/firefly/hangar)
@@ -8222,110 +8129,18 @@
 "avP" = (
 /turf/open/floor/corsat/plate,
 /area/firefly/hangar)
-"avQ" = (
-/obj/structure/surface/table/almayer,
-/obj/item/prop/almayer/flight_recorder{
-	pixel_y = 3
-	},
-/turf/open/floor/corsat/plate,
-/area/firefly/hangar)
 "avR" = (
 /turf/open/floor/corsat/yellow/east,
 /area/firefly/supply)
-"avS" = (
-/obj/structure/surface/table/almayer,
-/obj/item/prop/almayer/comp_open{
-	pixel_y = 9;
-	pixel_x = -12
-	},
-/obj/item/reagent_container/food/drinks/cans/souto/diet{
-	pixel_x = 8;
-	pixel_y = 11
-	},
-/obj/item/trash/chips{
-	layer = 2.7;
-	pixel_y = -9
-	},
-/turf/open/floor/corsat/plate,
-/area/firefly/hangar)
-"avT" = (
-/obj/effect/decal/cleanable/dirt{
-	layer = 2.52
-	},
-/turf/open/floor/corsat/plate,
-/area/firefly/hangar)
 "avU" = (
 /obj/effect/decal/warning_stripes{
 	icon_state = "W"
 	},
 /turf/open/floor/corsat/white/west,
 /area/firefly/hangar)
-"avV" = (
-/obj/effect/decal/siding{
-	icon_state = "siding10"
-	},
-/turf/open/floor/plating,
-/area/firefly/hangar)
 "avW" = (
 /obj/item/tank/phoron,
 /turf/open/floor/corsat/cargo,
-/area/firefly/hangar)
-"avX" = (
-/obj/effect/decal/cleanable/dirt{
-	layer = 2.52
-	},
-/obj/effect/decal/siding{
-	icon_state = "siding2"
-	},
-/turf/open/floor/plating,
-/area/firefly/hangar)
-"avY" = (
-/obj/effect/decal/cleanable/dirt{
-	layer = 2.52
-	},
-/obj/structure/machinery/prop{
-	density = 1;
-	icon_state = "pipe_d";
-	name = "refueling pump";
-	desc = "A pump used for refueling the dropship.";
-	pixel_x = -4;
-	pixel_y = -5;
-	layer = 2.7
-	},
-/obj/effect/decal/siding{
-	icon_state = "siding2"
-	},
-/turf/open/floor/plating,
-/area/firefly/hangar)
-"avZ" = (
-/obj/effect/decal/siding{
-	icon_state = "siding2"
-	},
-/turf/open/floor/plating,
-/area/firefly/hangar)
-"awa" = (
-/obj/effect/decal/cleanable/dirt{
-	layer = 2.52
-	},
-/obj/effect/decal/siding{
-	icon_state = "siding6"
-	},
-/turf/open/floor/plating,
-/area/firefly/hangar)
-"awb" = (
-/obj/effect/decal/cleanable/dirt{
-	layer = 2.52
-	},
-/obj/effect/decal/siding{
-	icon_state = "siding8"
-	},
-/turf/open/floor/plating,
-/area/firefly/hangar)
-"awc" = (
-/obj/effect/decal/siding{
-	icon_state = "siding4"
-	},
-/turf/open/floor/plating,
 /area/firefly/hangar)
 "awd" = (
 /obj/effect/decal/warning_stripes{
@@ -8336,12 +8151,6 @@
 	},
 /turf/open/floor/corsat/white/west,
 /area/firefly/hangar)
-"awe" = (
-/obj/effect/decal/siding{
-	icon_state = "siding8"
-	},
-/turf/open/floor/plating,
-/area/firefly/hangar)
 "awf" = (
 /obj/effect/decal/warning_stripes{
 	icon_state = "E";
@@ -8351,10 +8160,6 @@
 	layer = 2.52
 	},
 /turf/open/floor/corsat/white/east,
-/area/firefly/hangar)
-"awg" = (
-/obj/item/device/flashlight/lamp/tripod/grey,
-/turf/open/floor/corsat/plate,
 /area/firefly/hangar)
 "awh" = (
 /obj/effect/decal/warning_stripes{
@@ -8524,14 +8329,6 @@
 "aww" = (
 /turf/open/floor/corsat/arrow_east,
 /area/firefly/squad_omega)
-"awx" = (
-/obj/docking_port/stationary/marine_dropship/golden_arrow_hangar{
-	name = "Hangar Bay Aft";
-	id = "golden arrow lz2";
-	roundstart_template = null
-	},
-/turf/open/floor/plating,
-/area/firefly/hangar)
 "awy" = (
 /obj/effect/decal/warning_stripes{
 	icon_state = "NW-out";
@@ -8601,12 +8398,6 @@
 	},
 /turf/open/floor/corsat/green/east,
 /area/firefly/cryo_cell)
-"awH" = (
-/obj/effect/decal/siding{
-	icon_state = "siding9"
-	},
-/turf/open/floor/plating,
-/area/firefly/hangar)
 "awI" = (
 /obj/structure/prop/structure_lattice{
 	dir = 4;
@@ -8621,16 +8412,6 @@
 	},
 /turf/open/floor/almayer/aicore/no_build/ai_plates,
 /area/firefly/ares)
-"awJ" = (
-/obj/effect/decal/siding,
-/turf/open/floor/plating,
-/area/firefly/hangar)
-"awK" = (
-/obj/effect/decal/siding{
-	icon_state = "siding5"
-	},
-/turf/open/floor/plating,
-/area/firefly/hangar)
 "awL" = (
 /obj/effect/decal/warning_stripes{
 	icon_state = "SE-out";
@@ -9476,9 +9257,6 @@
 	},
 /turf/open/floor/wood/ship,
 /area/firefly/co)
-"bbB" = (
-/turf/open/floor/plating/warnplate/east,
-/area/firefly/hangar)
 "bcz" = (
 /obj/structure/pipes/standard/simple/hidden/supply{
 	dir = 4
@@ -10063,9 +9841,6 @@
 	},
 /turf/open/floor/corsat/marked,
 /area/firefly/cafeteria)
-"bGd" = (
-/turf/open/floor/plating/warnplate,
-/area/firefly/hangar)
 "bGX" = (
 /obj/structure/platform_decoration/strata/metal,
 /turf/open/floor/almayer_hull,
@@ -10892,10 +10667,6 @@
 	},
 /obj/effect/decal/cleanable/dirt,
 /turf/open/floor/corsat/squares,
-/area/firefly/hangar)
-"cyo" = (
-/obj/structure/machinery/floodlight/landing,
-/turf/open/floor/plating/warnplate/southwest,
 /area/firefly/hangar)
 "czz" = (
 /turf/open/floor/corsat/yellowcorner/west,
@@ -12773,10 +12544,6 @@
 /obj/effect/decal/cleanable/dirt,
 /turf/open/floor/corsat/squares,
 /area/firefly/supply)
-"eQH" = (
-/obj/structure/machinery/landinglight/ds1/delaythree,
-/turf/open/floor/corsat/white,
-/area/firefly/hangar)
 "eQN" = (
 /obj/effect/decal/warning_stripes{
 	icon_state = "cargo_arrow";
@@ -13815,10 +13582,6 @@
 	light_power = 0.7
 	},
 /turf/open/floor/corsat/yellow/northwest,
-/area/firefly/hangar)
-"fWi" = (
-/obj/structure/machinery/floodlight/landing,
-/turf/open/floor/plating/warnplate/northeast,
 /area/firefly/hangar)
 "fXX" = (
 /obj/structure/surface/table/reinforced/black,
@@ -16375,12 +16138,6 @@
 	pixel_y = 1
 	},
 /turf/open/floor/corsat/whitecorner/west,
-/area/firefly/hangar)
-"iyC" = (
-/obj/structure/machinery/landinglight/ds1/delaythree{
-	dir = 1
-	},
-/turf/open/floor/corsat/white/north,
 /area/firefly/hangar)
 "izr" = (
 /obj/structure/surface/table/reinforced/almayer_B,
@@ -19612,10 +19369,6 @@
 	},
 /turf/open/floor/corsat/squares,
 /area/firefly/hangar)
-"mbc" = (
-/obj/structure/machinery/floodlight/landing,
-/turf/open/floor/plating/warnplate/southeast,
-/area/firefly/hangar)
 "mbv" = (
 /obj/structure/disposalpipe/segment{
 	dir = 8
@@ -20570,9 +20323,6 @@
 /obj/structure/pipes/standard/simple/hidden/supply,
 /turf/open/floor/corsat/whitecorner/west,
 /area/firefly/supply)
-"ntu" = (
-/turf/open/floor/plating/warnplate/north,
-/area/firefly/hangar)
 "ntM" = (
 /obj/structure/platform{
 	dir = 8
@@ -22244,10 +21994,6 @@
 	icon_state = "door_warning"
 	},
 /turf/open/floor/corsat/squares,
-/area/firefly/hangar)
-"pns" = (
-/obj/structure/machinery/floodlight/landing,
-/turf/open/floor/plating/warnplate/northwest,
 /area/firefly/hangar)
 "pom" = (
 /obj/structure/pipes/standard/manifold/hidden/supply,
@@ -26684,12 +26430,6 @@
 	},
 /turf/open/floor/corsat/yellowcorner/east,
 /area/firefly/supply)
-"ugP" = (
-/obj/structure/machinery/landinglight/ds1/delaythree{
-	dir = 4
-	},
-/turf/open/floor/corsat/white/east,
-/area/firefly/hangar)
 "uhA" = (
 /obj/effect/decal/warning_stripes{
 	icon_state = "N";
@@ -27676,9 +27416,6 @@
 	},
 /turf/open/floor/corsat/plate,
 /area/firefly/supply)
-"vpv" = (
-/turf/open/floor/plating/warnplate/west,
-/area/firefly/hangar)
 "vpR" = (
 /obj/structure/platform{
 	dir = 1
@@ -27980,12 +27717,6 @@
 	},
 /turf/open/floor/corsat/yellow,
 /area/firefly/supply)
-"vEr" = (
-/obj/structure/machinery/landinglight/ds1/delaythree{
-	dir = 8
-	},
-/turf/open/floor/corsat/white/west,
-/area/firefly/hangar)
 "vGA" = (
 /obj/structure/pipes/vents/pump,
 /obj/structure/machinery/light/double/blue/golden_arrow,
@@ -28129,12 +27860,6 @@
 	},
 /obj/effect/decal/cleanable/dirt,
 /turf/open/floor/corsat/squares,
-/area/firefly/hangar)
-"vRN" = (
-/obj/docking_port/stationary/marine_dropship/golden_arrow_hangar{
-	roundstart_template = /datum/map_template/shuttle/pmc
-	},
-/turf/open/floor/plating,
 /area/firefly/hangar)
 "vSk" = (
 /obj/effect/decal/warning_stripes{
@@ -30198,7 +29923,6 @@
 /obj/structure/barricade/handrail,
 /turf/open/floor/corsat/white,
 /area/firefly/supply)
-
 "ayZ" = (
 /obj/structure/closet/secure_closet/onyx_dogcatcher,
 /turf/open/floor/corsat/cargo,
@@ -30222,6 +29946,555 @@
 /obj/structure/machinery/cm_vending/gear/onyx_commando/engineer,
 /turf/open/floor/corsat/squares,
 /area/firefly/briefing)
+"aem" = (
+/obj/effect/hangar_airlock/half_tile{
+	layer = 2
+	},
+/turf/open/floor/hangar_airlock/outer/frame49,
+/area/space)
+"aeu" = (
+/turf/open/floor/hangar_airlock/outer/frame49,
+/area/space)
+"aeC" = (
+/obj/effect/hangar_airlock/half_tile{
+	dir = 1;
+	layer = 2
+	},
+/turf/open/floor/hangar_airlock/outer/frame49,
+/area/space)
+"aeD" = (
+/obj/effect/hangar_airlock/half_tile{
+	layer = 2
+	},
+/turf/open/floor/hangar_airlock/outer/frame43,
+/area/space)
+"aeR" = (
+/turf/open/floor/hangar_airlock/outer/frame43,
+/area/space)
+"aoo" = (
+/obj/effect/hangar_airlock/half_tile{
+	dir = 1;
+	layer = 2
+	},
+/turf/open/floor/hangar_airlock/outer/frame43,
+/area/space)
+"aoO" = (
+/obj/effect/hangar_airlock/half_tile{
+	layer = 2
+	},
+/turf/open/floor/hangar_airlock/outer/frame35,
+/area/space)
+"aoY" = (
+/turf/open/floor/hangar_airlock/outer/frame35,
+/area/space)
+"apa" = (
+/obj/effect/hangar_airlock/half_tile{
+	dir = 1;
+	layer = 2
+	},
+/obj/effect/hangar_airlock/half_tile{
+	dir = 1;
+	layer = 2
+	},
+/turf/open/floor/hangar_airlock/outer/frame35,
+/area/space)
+"atg" = (
+/turf/open/floor/hangar_airlock/outer/frame27,
+/area/space)
+"avt" = (
+/turf/open/floor/hangar_airlock/outer/frame19,
+/area/space)
+"avu" = (
+/turf/open/floor/hangar_airlock/outer/frame11,
+/area/space)
+"avv" = (
+/turf/open/floor/hangar_airlock/outer/frame4,
+/area/space)
+"avy" = (
+/obj/docking_port/stationary/marine_dropship/airlock/outer{
+	name = "Hangar Bay approach";
+	id = "golden arrow lz-outer";
+	dropship_airlock_id = "ship-uscss_onyx_karain-104-122"
+	},
+/turf/open/floor/hangar_airlock/outer/frame4,
+/area/space)
+"avz" = (
+/obj/effect/hangar_airlock/half_tile{
+	dir = 8;
+	layer = 2
+	},
+/turf/open/floor/hangar_airlock/outer/frame35,
+/area/space)
+"avA" = (
+/obj/effect/hangar_airlock/half_tile{
+	dir = 4;
+	layer = 2
+	},
+/obj/effect/hangar_airlock/half_tile{
+	dir = 4;
+	layer = 2
+	},
+/turf/open/floor/hangar_airlock/outer/frame35,
+/area/space)
+"awz" = (
+/obj/effect/hangar_airlock/half_tile{
+	dir = 8;
+	layer = 2
+	},
+/turf/open/floor/hangar_airlock/outer/frame43,
+/area/space)
+"awO" = (
+/obj/effect/hangar_airlock/half_tile{
+	dir = 4;
+	layer = 2
+	},
+/turf/open/floor/hangar_airlock/outer/frame43,
+/area/space)
+"awP" = (
+/obj/effect/hangar_airlock/half_tile{
+	dir = 8;
+	layer = 2
+	},
+/turf/open/floor/hangar_airlock/outer/frame49,
+/area/space)
+"awQ" = (
+/obj/effect/hangar_airlock/half_tile{
+	dir = 4;
+	layer = 2
+	},
+/turf/open/floor/hangar_airlock/outer/frame49,
+/area/space)
+"awR" = (
+/obj/docking_port/stationary/marine_dropship/airlock/outer{
+	name = "Hangar Bay Aft approach";
+	id = "golden arrow lz2-outer";
+	dropship_airlock_id = "ship-uscss_onyx_karain-26-78"
+	},
+/turf/open/floor/hangar_airlock/outer/frame4,
+/area/space)
+"awU" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/turf/open/floor/hangar_airlock/inner/frame25,
+/area/firefly/hangar)
+"awV" = (
+/turf/open/floor/hangar_airlock/inner/frame17,
+/area/firefly/hangar)
+"awZ" = (
+/turf/open/floor/hangar_airlock/inner/frame9,
+/area/firefly/hangar)
+"axc" = (
+/turf/open/floor/hangar_airlock/inner/frame49,
+/area/firefly/hangar)
+"axd" = (
+/obj/structure/machinery/floodlight/landing/floor{
+	color = "#dae2ff";
+	light_color = "#dae2ff"
+	},
+/turf/open/floor/hangar_airlock/inner/frame49,
+/area/firefly/hangar)
+"axi" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/turf/open/floor/hangar_airlock/inner/frame49,
+/area/firefly/hangar)
+"axj" = (
+/obj/effect/decal/siding{
+	icon_state = "siding9"
+	},
+/turf/open/floor/hangar_airlock/inner/frame35,
+/area/firefly/hangar)
+"axp" = (
+/obj/effect/decal/siding{
+	icon_state = "siding8"
+	},
+/turf/open/floor/hangar_airlock/inner/frame25,
+/area/firefly/hangar)
+"axQ" = (
+/obj/effect/decal/siding{
+	icon_state = "siding8"
+	},
+/turf/open/floor/hangar_airlock/inner/frame17,
+/area/firefly/hangar)
+"axS" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/effect/decal/siding{
+	icon_state = "siding8"
+	},
+/turf/open/floor/hangar_airlock/inner/frame9,
+/area/firefly/hangar)
+"axT" = (
+/obj/effect/decal/siding{
+	icon_state = "siding8"
+	},
+/turf/open/floor/hangar_airlock/inner/frame40,
+/area/firefly/hangar)
+"axU" = (
+/obj/effect/decal/siding{
+	icon_state = "siding8"
+	},
+/turf/open/floor/hangar_airlock/inner/frame9,
+/area/firefly/hangar)
+"axV" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/effect/decal/siding{
+	icon_state = "siding8"
+	},
+/turf/open/floor/hangar_airlock/inner/frame25,
+/area/firefly/hangar)
+"axX" = (
+/obj/effect/decal/siding{
+	icon_state = "siding10"
+	},
+/turf/open/floor/hangar_airlock/inner/frame35,
+/area/firefly/hangar)
+"axY" = (
+/obj/effect/decal/siding,
+/turf/open/floor/hangar_airlock/inner/frame40,
+/area/firefly/hangar)
+"axZ" = (
+/turf/open/floor/hangar_airlock/inner/frame30,
+/area/firefly/hangar)
+"aya" = (
+/turf/open/floor/hangar_airlock/inner/frame21,
+/area/firefly/hangar)
+"ayb" = (
+/turf/open/floor/hangar_airlock/inner/frame13,
+/area/firefly/hangar)
+"ayd" = (
+/turf/open/floor/hangar_airlock/inner/frame33,
+/area/firefly/hangar)
+"aye" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/effect/decal/siding{
+	icon_state = "siding2"
+	},
+/turf/open/floor/hangar_airlock/inner/frame40,
+/area/firefly/hangar)
+"ayh" = (
+/obj/structure/surface/table/almayer,
+/obj/item/prop/almayer/flight_recorder{
+	pixel_y = 3
+	},
+/turf/open/floor/hangar_airlock/inner/frame49,
+/area/firefly/hangar)
+"ayi" = (
+/turf/open/floor/hangar_airlock/inner/frame25,
+/area/firefly/hangar)
+"ayj" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/machinery/prop{
+	density = 1;
+	icon_state = "pipe_d";
+	name = "refueling pump";
+	desc = "A pump used for refueling the dropship.";
+	pixel_x = -4;
+	pixel_y = -5;
+	layer = 2.7
+	},
+/obj/effect/decal/siding{
+	icon_state = "siding2"
+	},
+/turf/open/floor/hangar_airlock/inner/frame40,
+/area/firefly/hangar)
+"ayk" = (
+/obj/structure/surface/table/almayer,
+/obj/item/prop/almayer/comp_open{
+	pixel_y = 9;
+	pixel_x = -12
+	},
+/obj/item/reagent_container/food/drinks/cans/souto/diet{
+	pixel_x = 8;
+	pixel_y = 11
+	},
+/obj/item/trash/chips{
+	layer = 2.7;
+	pixel_y = -9
+	},
+/turf/open/floor/hangar_airlock/inner/frame49,
+/area/firefly/hangar)
+"ayl" = (
+/obj/effect/decal/siding{
+	icon_state = "siding2"
+	},
+/turf/open/floor/hangar_airlock/inner/frame40,
+/area/firefly/hangar)
+"aym" = (
+/turf/open/floor/hangar_airlock/inner/frame11,
+/area/firefly/hangar)
+"ayn" = (
+/turf/open/floor/hangar_airlock/inner/frame5,
+/area/firefly/hangar)
+"ayo" = (
+/obj/docking_port/stationary/marine_dropship/airlock/inner{
+	name = "Hangar Bay Aft";
+	id = "golden arrow lz2";
+	roundstart_template = null;
+	dropship_airlock_id = "ship-uscss_onyx_karain-26-78"
+	},
+/turf/open/floor/hangar_airlock/inner/frame5,
+/area/firefly/hangar)
+"ayp" = (
+/obj/effect/decal/siding{
+	icon_state = "siding5"
+	},
+/turf/open/floor/hangar_airlock/inner/frame35,
+/area/firefly/hangar)
+"ayq" = (
+/obj/effect/decal/siding{
+	icon_state = "siding4"
+	},
+/turf/open/floor/hangar_airlock/inner/frame25,
+/area/firefly/hangar)
+"ayr" = (
+/obj/effect/decal/siding{
+	icon_state = "siding4"
+	},
+/turf/open/floor/hangar_airlock/inner/frame17,
+/area/firefly/hangar)
+"ays" = (
+/obj/effect/decal/siding{
+	icon_state = "siding4"
+	},
+/turf/open/floor/hangar_airlock/inner/frame9,
+/area/firefly/hangar)
+"ayt" = (
+/obj/effect/decal/siding{
+	icon_state = "siding4"
+	},
+/turf/open/floor/hangar_airlock/inner/frame40,
+/area/firefly/hangar)
+"ayu" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/effect/decal/siding{
+	icon_state = "siding6"
+	},
+/turf/open/floor/hangar_airlock/inner/frame35,
+/area/firefly/hangar)
+"ayv" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/turf/open/floor/hangar_airlock/inner/frame17,
+/area/firefly/hangar)
+"ayw" = (
+/obj/item/device/flashlight/lamp/tripod/grey,
+/turf/open/floor/hangar_airlock/inner/frame9,
+/area/firefly/hangar)
+"ayx" = (
+/obj/structure/machinery/landinglight/ds1/delaythree{
+	dir = 4
+	},
+/obj/effect/decal/warning_stripes{
+	icon_state = "NW-out";
+	pixel_y = 1
+	},
+/turf/open/floor/hangar_airlock/inner/frame25,
+/area/firefly/hangar)
+"ayy" = (
+/obj/structure/machinery/landinglight/ds1/delaythree{
+	dir = 4
+	},
+/turf/open/floor/hangar_airlock/inner/frame17,
+/area/firefly/hangar)
+"ayz" = (
+/obj/structure/machinery/landinglight/ds1/delaythree{
+	dir = 4
+	},
+/turf/open/floor/hangar_airlock/inner/frame9,
+/area/firefly/hangar)
+"ayA" = (
+/obj/structure/machinery/landinglight/ds1/delaythree{
+	dir = 4
+	},
+/turf/open/floor/hangar_airlock/inner/frame49,
+/area/firefly/hangar)
+"ayB" = (
+/obj/structure/machinery/landinglight/ds1/delaythree{
+	dir = 4
+	},
+/obj/effect/decal/warning_stripes{
+	icon_state = "SW-out"
+	},
+/turf/open/floor/hangar_airlock/inner/frame49,
+/area/firefly/hangar)
+"ayC" = (
+/obj/structure/machinery/landinglight/ds1/delaythree{
+	dir = 4
+	},
+/obj/effect/decal/warning_stripes{
+	icon_state = "W";
+	layer = 3.3
+	},
+/turf/open/floor/hangar_airlock/inner/frame49,
+/area/firefly/hangar)
+"ayD" = (
+/obj/structure/machinery/landinglight/ds1/delaythree{
+	dir = 4
+	},
+/obj/effect/decal/warning_stripes{
+	icon_state = "NW-out";
+	pixel_y = 1
+	},
+/turf/open/floor/hangar_airlock/inner/frame49,
+/area/firefly/hangar)
+"ayE" = (
+/obj/structure/machinery/landinglight/ds1/delaythree{
+	dir = 4
+	},
+/obj/effect/decal/warning_stripes{
+	icon_state = "SW-out"
+	},
+/turf/open/floor/hangar_airlock/inner/frame25,
+/area/firefly/hangar)
+"ayF" = (
+/obj/structure/machinery/floodlight/landing,
+/turf/open/floor/hangar_airlock/inner/frame35,
+/area/firefly/hangar)
+"ayG" = (
+/turf/open/floor/hangar_airlock/inner/frame40,
+/area/firefly/hangar)
+"ayH" = (
+/obj/structure/machinery/landinglight/ds1/delaythree,
+/obj/effect/decal/warning_stripes{
+	icon_state = "NW-out";
+	pixel_y = 1
+	},
+/turf/open/floor/hangar_airlock/inner/frame49,
+/area/firefly/hangar)
+"ayI" = (
+/obj/structure/machinery/landinglight/ds1/delaythree{
+	dir = 1
+	},
+/obj/effect/decal/warning_stripes{
+	icon_state = "SW-out"
+	},
+/turf/open/floor/hangar_airlock/inner/frame49,
+/area/firefly/hangar)
+"ayJ" = (
+/obj/structure/machinery/landinglight/ds1/delaythree,
+/turf/open/floor/hangar_airlock/inner/frame49,
+/area/firefly/hangar)
+"ayK" = (
+/obj/structure/machinery/landinglight/ds1/delaythree{
+	dir = 1
+	},
+/turf/open/floor/hangar_airlock/inner/frame49,
+/area/firefly/hangar)
+"ayL" = (
+/obj/structure/machinery/landinglight/ds1/delaythree,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/hangar_airlock/inner/frame49,
+/area/firefly/hangar)
+"ayM" = (
+/obj/docking_port/stationary/marine_dropship/airlock/inner{
+	name = "Hangar Bay";
+	id = "golden arrow lz";
+	roundstart_template = /datum/map_template/shuttle/pmc;
+	dropship_airlock_id = "ship-uscss_onyx_karain-104-122"
+	},
+/turf/open/floor/hangar_airlock/inner/frame5,
+/area/firefly/hangar)
+"ayN" = (
+/obj/structure/machinery/landinglight/ds1/delaythree,
+/obj/effect/decal/warning_stripes{
+	icon_state = "NE-out";
+	pixel_y = 1;
+	pixel_x = 1
+	},
+/turf/open/floor/hangar_airlock/inner/frame49,
+/area/firefly/hangar)
+"ayO" = (
+/obj/structure/machinery/landinglight/ds1/delaythree{
+	dir = 1
+	},
+/obj/effect/decal/warning_stripes{
+	icon_state = "SE-out"
+	},
+/turf/open/floor/hangar_airlock/inner/frame49,
+/area/firefly/hangar)
+"ayP" = (
+/obj/structure/machinery/landinglight/ds1/delaythree{
+	dir = 8
+	},
+/obj/effect/decal/warning_stripes{
+	icon_state = "NE-out";
+	pixel_y = 1
+	},
+/turf/open/floor/hangar_airlock/inner/frame25,
+/area/firefly/hangar)
+"ayQ" = (
+/obj/structure/machinery/landinglight/ds1/delaythree{
+	dir = 8
+	},
+/turf/open/floor/hangar_airlock/inner/frame17,
+/area/firefly/hangar)
+"ayR" = (
+/obj/structure/machinery/landinglight/ds1/delaythree{
+	dir = 8
+	},
+/turf/open/floor/hangar_airlock/inner/frame9,
+/area/firefly/hangar)
+"ayS" = (
+/obj/structure/machinery/landinglight/ds1/delaythree{
+	dir = 8
+	},
+/turf/open/floor/hangar_airlock/inner/frame49,
+/area/firefly/hangar)
+"ayT" = (
+/obj/structure/machinery/landinglight/ds1/delaythree{
+	dir = 8
+	},
+/obj/effect/decal/warning_stripes{
+	icon_state = "SE-out";
+	pixel_x = 1
+	},
+/turf/open/floor/hangar_airlock/inner/frame49,
+/area/firefly/hangar)
+"ayU" = (
+/obj/structure/machinery/landinglight/ds1/delaythree{
+	dir = 8
+	},
+/obj/effect/decal/warning_stripes{
+	icon_state = "E";
+	pixel_x = 1
+	},
+/turf/open/floor/hangar_airlock/inner/frame49,
+/area/firefly/hangar)
+"ayV" = (
+/obj/structure/machinery/landinglight/ds1/delaythree{
+	dir = 8
+	},
+/obj/effect/decal/warning_stripes{
+	icon_state = "NE-out";
+	pixel_y = 1;
+	pixel_x = 1
+	},
+/turf/open/floor/hangar_airlock/inner/frame49,
+/area/firefly/hangar)
+"ayW" = (
+/obj/structure/machinery/landinglight/ds1/delaythree{
+	dir = 8
+	},
+/obj/effect/decal/warning_stripes{
+	icon_state = "SE-out";
+	pixel_x = 1
+	},
+/turf/open/floor/hangar_airlock/inner/frame25,
+/area/firefly/hangar)
+
 (1,1,1) = {"
 fDZ
 fDZ
@@ -30475,25 +30748,25 @@ fDZ
 fDZ
 fDZ
 fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
+aem
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeC
 fDZ
 fDZ
 fDZ
@@ -30636,27 +30909,27 @@ fDZ
 fDZ
 fDZ
 fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
+aeD
+aeR
+aeR
+aeR
+aeR
+aeR
+aeR
+aeR
+aeR
+aeR
+aeR
+aeR
+aeR
+aeR
+aeR
+aeR
+aeR
+aeR
+aeR
+aeR
+aoo
 fDZ
 fDZ
 fDZ
@@ -30797,29 +31070,29 @@ fDZ
 fDZ
 fDZ
 fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
+aoO
+aoY
+aoY
+aoY
+aoY
+aoY
+aoY
+aoY
+aoY
+aoY
+aoY
+aoY
+aoY
+aoY
+aoY
+aoY
+aoY
+aoY
+aoY
+aoY
+aoY
+aoY
+apa
 fDZ
 fDZ
 fDZ
@@ -30959,29 +31232,29 @@ fDZ
 fDZ
 fDZ
 fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
+atg
+atg
+atg
+atg
+atg
+atg
+atg
+atg
+atg
+atg
+atg
+atg
+atg
+atg
+atg
+atg
+atg
+atg
+atg
+atg
+atg
+atg
+atg
 fDZ
 fDZ
 fDZ
@@ -31121,29 +31394,29 @@ fDZ
 fDZ
 fDZ
 fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
+avt
+avt
+avt
+avt
+avt
+avt
+avt
+avt
+avt
+avt
+avt
+avt
+avt
+avt
+avt
+avt
+avt
+avt
+avt
+avt
+avt
+avt
+avt
 fDZ
 fDZ
 fDZ
@@ -31283,29 +31556,29 @@ fDZ
 fDZ
 fDZ
 fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
+avu
+avu
+avu
+avu
+avu
+avu
+avu
+avu
+avu
+avu
+avu
+avu
+avu
+avu
+avu
+avu
+avu
+avu
+avu
+avu
+avu
+avu
+avu
 fDZ
 fDZ
 fDZ
@@ -31445,29 +31718,29 @@ fDZ
 fDZ
 fDZ
 fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
+avv
+avv
+avv
+avv
+avv
+avv
+avv
+avv
+avv
+avv
+avv
+avy
+avv
+avv
+avv
+avv
+avv
+avv
+avv
+avv
+avv
+avv
+avv
 fDZ
 fDZ
 fDZ
@@ -31607,29 +31880,29 @@ fDZ
 fDZ
 fDZ
 fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
+avu
+avu
+avu
+avu
+avu
+avu
+avu
+avu
+avu
+avu
+avu
+avu
+avu
+avu
+avu
+avu
+avu
+avu
+avu
+avu
+avu
+avu
+avu
 fDZ
 fDZ
 fDZ
@@ -31657,25 +31930,25 @@ fDZ
 fDZ
 fDZ
 fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
+aem
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeC
 fDZ
 fDZ
 fDZ
@@ -31769,29 +32042,29 @@ fDZ
 fDZ
 fDZ
 fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
+avt
+avt
+avt
+avt
+avt
+avt
+avt
+avt
+avt
+avt
+avt
+avt
+avt
+avt
+avt
+avt
+avt
+avt
+avt
+avt
+avt
+avt
+avt
 fDZ
 fDZ
 fDZ
@@ -31818,27 +32091,27 @@ fDZ
 fDZ
 fDZ
 fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
+aeD
+aeR
+aeR
+aeR
+aeR
+aeR
+aeR
+aeR
+aeR
+aeR
+aeR
+aeR
+aeR
+aeR
+aeR
+aeR
+aeR
+aeR
+aeR
+aeR
+aoo
 fDZ
 fDZ
 "}
@@ -31931,29 +32204,29 @@ fDZ
 fDZ
 fDZ
 fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
+atg
+atg
+atg
+atg
+atg
+atg
+atg
+atg
+atg
+atg
+atg
+atg
+atg
+atg
+atg
+atg
+atg
+atg
+atg
+atg
+atg
+atg
+atg
 fDZ
 fDZ
 aaa
@@ -31979,29 +32252,29 @@ fDZ
 fDZ
 fDZ
 fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
+aoO
+aoY
+aoY
+aoY
+aoY
+aoY
+aoY
+aoY
+aoY
+aoY
+aoY
+aoY
+aoY
+aoY
+aoY
+aoY
+aoY
+aoY
+aoY
+aoY
+aoY
+aoY
+apa
 fDZ
 "}
 (12,1,1) = {"
@@ -32093,29 +32366,29 @@ fDZ
 fDZ
 fDZ
 fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
+avz
+aoY
+aoY
+aoY
+aoY
+aoY
+aoY
+aoY
+aoY
+aoY
+aoY
+aoY
+aoY
+aoY
+aoY
+aoY
+aoY
+aoY
+aoY
+aoY
+aoY
+aoY
+avA
 fDZ
 aaa
 aaa
@@ -32141,29 +32414,29 @@ fDZ
 fDZ
 fDZ
 fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
+atg
+atg
+atg
+atg
+atg
+atg
+atg
+atg
+atg
+atg
+atg
+atg
+atg
+atg
+atg
+atg
+atg
+atg
+atg
+atg
+atg
+atg
+atg
 fDZ
 "}
 (13,1,1) = {"
@@ -32256,27 +32529,27 @@ fDZ
 fDZ
 fDZ
 fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
+awz
+aeR
+aeR
+aeR
+aeR
+aeR
+aeR
+aeR
+aeR
+aeR
+aeR
+aeR
+aeR
+aeR
+aeR
+aeR
+aeR
+aeR
+aeR
+aeR
+awO
 fDZ
 fDZ
 aaa
@@ -32303,29 +32576,29 @@ fDZ
 fDZ
 fDZ
 fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
+avt
+avt
+avt
+avt
+avt
+avt
+avt
+avt
+avt
+avt
+avt
+avt
+avt
+avt
+avt
+avt
+avt
+avt
+avt
+avt
+avt
+avt
+avt
 fDZ
 "}
 (14,1,1) = {"
@@ -32419,25 +32692,25 @@ fDZ
 fDZ
 fDZ
 fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
+awP
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+awQ
 fDZ
 fDZ
 fDZ
@@ -32465,29 +32738,29 @@ fDZ
 fDZ
 fDZ
 fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
+avu
+avu
+avu
+avu
+avu
+avu
+avu
+avu
+avu
+avu
+avu
+avu
+avu
+avu
+avu
+avu
+avu
+avu
+avu
+avu
+avu
+avu
+avu
 fDZ
 "}
 (15,1,1) = {"
@@ -32627,29 +32900,29 @@ fDZ
 fDZ
 fDZ
 fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
+avv
+avv
+avv
+avv
+avv
+avv
+avv
+avv
+avv
+avv
+avv
+awR
+avv
+avv
+avv
+avv
+avv
+avv
+avv
+avv
+avv
+avv
+avv
 fDZ
 "}
 (16,1,1) = {"
@@ -32789,29 +33062,29 @@ fDZ
 fDZ
 fDZ
 fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
+avu
+avu
+avu
+avu
+avu
+avu
+avu
+avu
+avu
+avu
+avu
+avu
+avu
+avu
+avu
+avu
+avu
+avu
+avu
+avu
+avu
+avu
+avu
 fDZ
 "}
 (17,1,1) = {"
@@ -32951,29 +33224,29 @@ fDZ
 fDZ
 fDZ
 fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
+avt
+avt
+avt
+avt
+avt
+avt
+avt
+avt
+avt
+avt
+avt
+avt
+avt
+avt
+avt
+avt
+avt
+avt
+avt
+avt
+avt
+avt
+avt
 fDZ
 "}
 (18,1,1) = {"
@@ -33113,29 +33386,29 @@ fDZ
 fDZ
 fDZ
 fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
+atg
+atg
+atg
+atg
+atg
+atg
+atg
+atg
+atg
+atg
+atg
+atg
+atg
+atg
+atg
+atg
+atg
+atg
+atg
+atg
+atg
+atg
+atg
 fDZ
 "}
 (19,1,1) = {"
@@ -33275,29 +33548,29 @@ fDZ
 fDZ
 fDZ
 fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
+avz
+aoY
+aoY
+aoY
+aoY
+aoY
+aoY
+aoY
+aoY
+aoY
+aoY
+aoY
+aoY
+aoY
+aoY
+aoY
+aoY
+aoY
+aoY
+aoY
+aoY
+aoY
+avA
 fDZ
 "}
 (20,1,1) = {"
@@ -33374,25 +33647,25 @@ acW
 awM
 avO
 avP
-avT
-avP
-avP
-avP
-avO
-avT
-avP
-avP
-avP
-avO
-avP
-avT
-avT
-avT
-avO
-avP
-avP
-avP
-avT
+awU
+awV
+awZ
+axc
+axd
+axi
+axc
+axc
+axc
+axd
+axc
+axi
+axi
+axi
+axd
+axc
+awZ
+awV
+awU
 avP
 avO
 avI
@@ -33438,27 +33711,27 @@ fDZ
 fDZ
 fDZ
 fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
+awz
+aeR
+aeR
+aeR
+aeR
+aeR
+aeR
+aeR
+aeR
+aeR
+aeR
+aeR
+aeR
+aeR
+aeR
+aeR
+aeR
+aeR
+aeR
+aeR
+awO
 fDZ
 fDZ
 "}
@@ -33535,27 +33808,27 @@ fDZ
 acW
 awN
 avP
-awH
-awe
-awe
-awb
-awe
-awe
-awe
-awe
-awe
-awe
-awe
-awe
-awe
-awe
-awe
-awe
-awe
-awe
-awe
-awb
-avV
+axj
+axp
+axQ
+axS
+axT
+axT
+axT
+axT
+axT
+axT
+axT
+axT
+axT
+axT
+axT
+axT
+axT
+axU
+axQ
+axV
+axX
 avP
 avI
 acW
@@ -33601,25 +33874,25 @@ fDZ
 fDZ
 fDZ
 fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
-fDZ
+awP
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+awQ
 fDZ
 fDZ
 fDZ
@@ -33696,29 +33969,29 @@ fDZ
 fDZ
 acW
 awN
-avT
-awJ
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-avX
-avQ
+axi
+axY
+axZ
+aya
+ayb
+ayd
+ayd
+ayd
+ayd
+ayd
+ayd
+ayd
+ayd
+ayd
+ayd
+ayd
+ayd
+ayd
+ayb
+aya
+axZ
+aye
+ayh
 avI
 acW
 acW
@@ -33858,29 +34131,29 @@ fDZ
 fDZ
 acW
 awN
-avT
-awJ
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-avY
-avS
+axi
+axY
+axZ
+aya
+ayb
+ayi
+ayi
+ayi
+ayi
+ayi
+ayi
+ayi
+ayi
+ayi
+ayi
+ayi
+ayi
+ayi
+ayb
+aya
+axZ
+ayj
+ayk
 avJ
 acW
 awD
@@ -34020,29 +34293,29 @@ fDZ
 fDZ
 acW
 awN
-avT
-awJ
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-avZ
-avT
+axi
+axY
+axZ
+aya
+ayb
+awV
+awV
+awV
+awV
+awV
+awV
+awV
+awV
+awV
+awV
+awV
+awV
+awV
+ayb
+aya
+axZ
+ayl
+axi
 avI
 acW
 acV
@@ -34182,29 +34455,29 @@ fDZ
 fDZ
 acW
 awM
-avP
-awJ
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-avZ
-avP
+axc
+axY
+axZ
+aya
+ayb
+aym
+aym
+aym
+aym
+aym
+aym
+aym
+aym
+aym
+aym
+aym
+aym
+aym
+ayb
+aya
+axZ
+ayl
+axc
 avK
 axJ
 adj
@@ -34344,29 +34617,29 @@ fDZ
 fDZ
 acW
 awM
-avO
-awJ
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-awx
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-avZ
-avO
+axd
+axY
+axZ
+aya
+ayb
+ayn
+ayn
+ayn
+ayn
+ayn
+ayn
+ayo
+ayn
+ayn
+ayn
+ayn
+ayn
+ayn
+ayb
+aya
+axZ
+ayl
+axd
 avK
 mST
 axH
@@ -34506,29 +34779,29 @@ fDZ
 fDZ
 acW
 awN
-avP
-awJ
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-avZ
-avP
+axc
+axY
+axZ
+aya
+ayb
+aym
+aym
+aym
+aym
+aym
+aym
+aym
+aym
+aym
+aym
+aym
+aym
+aym
+ayb
+aya
+axZ
+ayl
+axc
 avI
 axJ
 adj
@@ -34668,29 +34941,29 @@ fDZ
 fDZ
 acW
 awM
-avP
-awJ
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-avZ
-avP
+axc
+axY
+axZ
+aya
+ayb
+awV
+awV
+awV
+awV
+awV
+awV
+awV
+awV
+awV
+awV
+awV
+awV
+awV
+ayb
+aya
+axZ
+ayl
+axc
 avI
 acW
 axI
@@ -34830,29 +35103,29 @@ fDZ
 fDZ
 acW
 awN
-avP
-awJ
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-avZ
-avT
+axc
+axY
+axZ
+aya
+ayb
+ayi
+ayi
+ayi
+ayi
+ayi
+ayi
+ayi
+ayi
+ayi
+ayi
+ayi
+ayi
+ayi
+ayb
+aya
+axZ
+ayl
+axi
 avL
 acW
 axG
@@ -34992,29 +35265,29 @@ fDZ
 fDZ
 acW
 awN
-avP
-awJ
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-avX
-avP
+axc
+axY
+axZ
+aya
+ayb
+ayd
+ayd
+ayd
+ayd
+ayd
+ayd
+ayd
+ayd
+ayd
+ayd
+ayd
+ayd
+ayd
+ayb
+aya
+axZ
+aye
+axc
 avI
 acW
 acW
@@ -35155,27 +35428,27 @@ fDZ
 acW
 awN
 avP
-awK
-awc
-awc
-awc
-awc
-awc
-awc
-awc
-awc
-awc
-awc
-awc
-awc
-awc
-awc
-awc
-awc
-awc
-awc
-awc
-awa
+ayp
+ayq
+ayr
+ays
+ayt
+ayt
+ayt
+ayt
+ayt
+ayt
+ayt
+ayt
+ayt
+ayt
+ayt
+ayt
+ayt
+ays
+ayr
+ayq
+ayu
 avP
 avI
 acW
@@ -35318,25 +35591,25 @@ acW
 awN
 avO
 avP
-avT
-avT
-avP
-avT
-avO
-avP
-avP
-avP
-avP
-avO
-avP
-avP
-avT
-avP
-avO
-avP
-awg
-avP
-avT
+awU
+ayv
+awZ
+axi
+axd
+axc
+axc
+axc
+axc
+axd
+axc
+axc
+axi
+axc
+axd
+axc
+ayw
+awV
+awU
 avP
 avO
 avI
@@ -45966,25 +46239,25 @@ arz
 apE
 aNR
 aoB
-apt
-ugP
-ugP
-ugP
-ugP
-ugP
-aoF
-aoB
-aoB
-aoB
-aoB
-aoB
-apt
-ugP
-ugP
-ugP
-ugP
-ugP
-aoF
+ayx
+ayy
+ayz
+ayA
+ayA
+ayA
+ayB
+ayC
+ayC
+ayC
+ayC
+ayC
+ayD
+ayA
+ayA
+ayA
+ayz
+ayy
+ayE
 aoB
 gWJ
 adN
@@ -46127,27 +46400,27 @@ vQj
 arz
 adN
 arp
-pns
-vpv
-vpv
-vpv
-vpv
-vpv
-vpv
-vpv
-vpv
-vpv
-vpv
-vpv
-vpv
-vpv
-vpv
-vpv
-vpv
-vpv
-vpv
-vpv
-cyo
+ayF
+ayi
+awV
+awZ
+ayG
+ayG
+ayG
+ayG
+ayG
+ayG
+ayG
+ayG
+ayG
+ayG
+ayG
+ayG
+ayG
+awZ
+awV
+ayi
+ayF
 aor
 adN
 aZW
@@ -46288,29 +46561,29 @@ vQj
 vQj
 oWX
 adO
-arq
-ntu
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-bGd
-aos
+ayH
+ayG
+axZ
+aya
+ayb
+ayd
+ayd
+ayd
+ayd
+ayd
+ayd
+ayd
+ayd
+ayd
+ayd
+ayd
+ayd
+ayd
+ayb
+aya
+axZ
+ayG
+ayI
 adO
 cvk
 acZ
@@ -46450,29 +46723,29 @@ vQj
 vQj
 rhY
 bvP
-eQH
-ntu
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-bGd
-iyC
+ayJ
+ayG
+axZ
+aya
+ayb
+ayi
+ayi
+ayi
+ayi
+ayi
+ayi
+ayi
+ayi
+ayi
+ayi
+ayi
+ayi
+ayi
+ayb
+aya
+axZ
+ayG
+ayK
 bvP
 mFd
 aoe
@@ -46612,29 +46885,29 @@ vQj
 vQj
 agz
 acZ
-arr
-ntu
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-bGd
-iyC
+ayL
+ayG
+axZ
+aya
+ayb
+awV
+awV
+awV
+awV
+awV
+awV
+awV
+awV
+awV
+awV
+awV
+awV
+awV
+ayb
+aya
+axZ
+ayG
+ayK
 lFw
 fGJ
 amJ
@@ -46774,29 +47047,29 @@ vQj
 vQj
 agz
 amJ
-arr
-ntu
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-bGd
-iyC
+ayL
+ayG
+axZ
+aya
+ayb
+aym
+aym
+aym
+aym
+aym
+aym
+aym
+aym
+aym
+aym
+aym
+aym
+aym
+ayb
+aya
+axZ
+ayG
+ayK
 acZ
 aof
 amJ
@@ -46936,29 +47209,29 @@ vQj
 vQj
 agz
 amJ
-arr
-ntu
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-vRN
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-bGd
-iyC
+ayL
+ayG
+axZ
+aya
+ayb
+ayn
+ayn
+ayn
+ayn
+ayn
+ayn
+ayM
+ayn
+ayn
+ayn
+ayn
+ayn
+ayn
+ayb
+aya
+axZ
+ayG
+ayK
 qnY
 aof
 aoe
@@ -47098,29 +47371,29 @@ vQj
 vQj
 agz
 amJ
-arr
-ntu
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-bGd
-iyC
+ayL
+ayG
+axZ
+aya
+ayb
+aym
+aym
+aym
+aym
+aym
+aym
+aym
+aym
+aym
+aym
+aym
+aym
+aym
+ayb
+aya
+axZ
+ayG
+ayK
 wxd
 aof
 amJ
@@ -47260,29 +47533,29 @@ vQj
 vQj
 agz
 acZ
-arr
-ntu
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-bGd
-iyC
+ayL
+ayG
+axZ
+aya
+ayb
+awV
+awV
+awV
+awV
+awV
+awV
+awV
+awV
+awV
+awV
+awV
+awV
+awV
+ayb
+aya
+axZ
+ayG
+ayK
 ppn
 ygS
 acZ
@@ -47422,29 +47695,29 @@ vQj
 vQj
 rhY
 bvP
-arr
-ntu
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-bGd
-iyC
+ayL
+ayG
+axZ
+aya
+ayb
+ayi
+ayi
+ayi
+ayi
+ayi
+ayi
+ayi
+ayi
+ayi
+ayi
+ayi
+ayi
+ayi
+ayb
+aya
+axZ
+ayG
+ayK
 bvP
 hPA
 bVN
@@ -47584,29 +47857,29 @@ vQj
 vQj
 rdo
 agr
-ars
-ntu
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-aea
-bGd
-aot
+ayN
+ayG
+axZ
+aya
+ayb
+ayd
+ayd
+ayd
+ayd
+ayd
+ayd
+ayd
+ayd
+ayd
+ayd
+ayd
+ayd
+ayd
+ayb
+aya
+axZ
+ayG
+ayO
 pvw
 esY
 acZ
@@ -47747,27 +48020,27 @@ vQj
 wpx
 adN
 arp
-fWi
-bbB
-bbB
-bbB
-bbB
-bbB
-bbB
-bbB
-bbB
-bbB
-bbB
-bbB
-bbB
-bbB
-bbB
-bbB
-bbB
-bbB
-bbB
-bbB
-mbc
+ayF
+ayi
+awV
+awZ
+ayG
+ayG
+ayG
+ayG
+ayG
+ayG
+ayG
+ayG
+ayG
+ayG
+ayG
+ayG
+ayG
+awZ
+awV
+ayi
+ayF
 aor
 adN
 aSr
@@ -47910,25 +48183,25 @@ arz
 adN
 iwA
 aoC
-arf
-vEr
-vEr
-vEr
-vEr
-vEr
-aoG
-aoC
-aoC
-aoC
-aoC
-aoC
-apu
-vEr
-vEr
-vEr
-vEr
-vEr
-aoG
+ayP
+ayQ
+ayR
+ayS
+ayS
+ayS
+ayT
+ayU
+ayU
+ayU
+ayU
+ayU
+ayV
+ayS
+ayS
+ayS
+ayR
+ayQ
+ayW
 aoC
 atM
 adN
