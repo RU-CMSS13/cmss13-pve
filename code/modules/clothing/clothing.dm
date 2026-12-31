@@ -15,6 +15,7 @@
 	var/list/accessories
 	var/list/valid_accessory_slots = list()
 	var/list/restricted_accessory_slots = list()
+	var/allow_unrestricted_accessories = FALSE // SS220 ADD: allow selected clothing to bypass the accessory slot allowlist
 	var/drag_unequip = FALSE
 	var/blood_overlay_type = "" //which type of blood overlay to use on the mob when bloodied
 	var/list/clothing_traits // Trait modification, lazylist of traits to add/take away, on equipment/drop in the correct slot
