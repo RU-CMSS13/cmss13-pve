@@ -121,7 +121,7 @@
 		list("XM52 holster rig", 0, /obj/item/storage/belt/gun/xm52, MARINE_CAN_BUY_BELT, VENDOR_ITEM_REGULAR),
 		list("N45 battle hammer", 0, /obj/item/weapon/twohanded/breacher_hammer/iasf, MARINE_CAN_BUY_ATTACHMENT, VENDOR_ITEM_REGULAR),
 		list("Ballistic shield", 0, /obj/item/weapon/shield/riot/ballistic/iasf, MARINE_CAN_BUY_KIT, VENDOR_ITEM_REGULAR),
-		list("Combat gloves", 0, /obj/item/clothing/gloves/marine/veteran/royal_marine, MARINE_CAN_BUY_GLOVES, VENDOR_ITEM_REGULAR),
+		list("M40 breacher gloves", 0, /obj/item/clothing/gloves/marine/m40/twe, MARINE_CAN_BUY_GLOVES, VENDOR_ITEM_REGULAR),
 		list("Breacher helmet", 0, /obj/item/clothing/head/helmet/marine/veteran/royal_marine/breacher/iasf, MARINE_CAN_BUY_HELMET, VENDOR_ITEM_REGULAR),
 		list("Breacher vest", 0, /obj/item/clothing/suit/marine/veteran/royal_marine/heavy/iasf_breacher, MARINE_CAN_BUY_ARMOR, VENDOR_ITEM_REGULAR),
 		list("XM52 AP magazine", 8, /obj/item/ammo_magazine/rifle/xm52/iasf_ap, null, VENDOR_ITEM_REGULAR),

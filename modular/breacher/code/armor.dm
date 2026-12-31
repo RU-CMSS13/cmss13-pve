@@ -9,12 +9,13 @@
 	WEAR_JACKET = 'modular/breacher/assets/icons/mob/humans/onmob/clothing/suits/suits_by_map/jungle.dmi'
 	)
 	icon_state = "breach_armor"
-	armor_melee = CLOTHING_ARMOR_HIGHPLUS
-	armor_bullet = CLOTHING_ARMOR_HIGH
-	armor_energy = CLOTHING_ARMOR_LOW
-	armor_bomb = CLOTHING_ARMOR_MEDIUM
-	armor_bio = CLOTHING_ARMOR_MEDIUMLOW
-	armor_rad = CLOTHING_ARMOR_MEDIUMLOW
+	armor_melee = 65
+	armor_bullet = 65
+	armor_laser = 65
+	armor_energy = 65
+	armor_bomb = 65
+	armor_bio = 65
+	armor_rad = 65
 	armor_internaldamage = CLOTHING_ARMOR_HIGH
 	max_heat_protection_temperature = FIRESUIT_MAX_HEAT_PROT
 	flags_armor_protection = BODY_FLAG_CHEST|BODY_FLAG_GROIN|BODY_FLAG_ARMS|BODY_FLAG_LEGS|BODY_FLAG_FEET
@@ -25,6 +26,7 @@
 	light_power = 4
 	light_range = 5
 	var/enrage_active = FALSE
+	var/mob/living/carbon/human/enrage_user
 	var/enrage_activable = TRUE
 	var/saved_agu = TRUE
 	var/saved_feels = TRUE
@@ -84,6 +86,11 @@
 	H.say("RIP AND TEAR UNTIL IT'S DONE")
 	playsound(H, 'sound/items/hypospray.ogg', 25, TRUE)
 	enrage_active = TRUE
+	enrage_user = H
+	H.adjustBruteLoss(-25)
+	H.adjustFireLoss(-15)
+	RegisterSignal(H, COMSIG_HUMAN_POST_MOVE_DELAY, PROC_REF(boost_run_speed))
+	H.recalculate_move_delay = TRUE
 	enrage_activable = FALSE
 	src.flags_item |= NODROP
 	src.flags_inventory |= CANTSTRIP
@@ -104,12 +111,22 @@
 	START_PROCESSING(SSobj, src)
 	addtimer(CALLBACK(src, PROC_REF(end_enrage), H), 15 SECONDS)
 
+/obj/item/clothing/suit/storage/marine/m40/proc/boost_run_speed(mob/living/carbon/human/H, list/movedata)
+	SIGNAL_HANDLER
+	if(H.wear_suit == src && H.m_intent == MOVE_INTENT_RUN)
+		movedata["move_delay"] *= 0.75
+
 /obj/item/clothing/suit/storage/marine/m40/proc/end_enrage(mob/living/carbon/human/H)
+	if(!enrage_active)
+		return
+	enrage_user = null
 	enrage_active = FALSE
 	src.flags_item &= ~NODROP
 	src.flags_inventory &= ~CANTSTRIP
 	src.slowdown = saved_slowdown
 	if(istype(H) && !QDELETED(H))
+		UnregisterSignal(H, COMSIG_HUMAN_POST_MOVE_DELAY)
+		H.recalculate_move_delay = TRUE
 		H.allow_gun_usage = saved_agu
 		H.status_flags = saved_flags
 		H.pain.feels_pain = saved_feels
@@ -119,7 +136,8 @@
 		H.remove_filter("enrage_form")
 	STOP_PROCESSING(SSobj, src)
 
-	addtimer(CALLBACK(src, PROC_REF(activable_enrage), H), ENRAGE_CD)
+	if(!QDELETED(src))
+		addtimer(CALLBACK(src, PROC_REF(activable_enrage), H), ENRAGE_CD)
 
 /obj/item/clothing/suit/storage/marine/m40/proc/activable_enrage(mob/living/carbon/human/user)
 	enrage_activable = TRUE
@@ -165,6 +183,8 @@
 	armor.activate_enrage(owner)
 
 /obj/item/clothing/suit/storage/marine/m40/Destroy()
+	if(enrage_active)
+		end_enrage(enrage_user)
 	STOP_PROCESSING(SSobj, src)
 	return ..()
 

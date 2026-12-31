@@ -13,13 +13,6 @@
 	icon_state = "rmc_pointman"
 	item_state = "rmc_pointman"
 
-/obj/item/clothing/suit/storage/marine/m40/twe/activate_enrage(mob/living/carbon/human/H)
-	var/was_active = enrage_active
-	..()
-	if(!was_active && enrage_active)
-		H.adjustBruteLoss(-25)
-		H.adjustFireLoss(-15)
-
 /obj/item/clothing/head/helmet/marine/m40/twe
 	name = "TWE M40 breacher helmet"
 	icon = 'icons/obj/items/clothing/hats/hats_by_faction/TWE.dmi'
@@ -109,13 +102,3 @@
 	name = "TWE N45 battle hammer"
 	flags_item = TWOHANDED
 	force = MELEE_FORCE_STRONG
-
-/obj/item/weapon/twohanded/breacher_hammer/iasf/attack(mob/target, mob/user)
-	if(!skillcheck(user, SKILL_SPEC_WEAPONS, SKILL_SPEC_ALL) && user.skills.get_skill_level(SKILL_SPEC_WEAPONS) != SKILL_SPEC_BREACHER)
-		return ..()
-	. = ..()
-	if(!ishuman(target) || (flags_item & TWOHANDED && !(flags_item & WIELDED)))
-		return
-	var/mob/living/carbon/human/victim = target
-	victim.apply_effect(3, WEAKEN)
-	victim.apply_damage(20, BRUTE)

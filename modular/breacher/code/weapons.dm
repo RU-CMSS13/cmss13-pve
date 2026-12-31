@@ -14,7 +14,7 @@
 	hitsound = "modular/breacher/assets/sound/weapon/hammer_swing.ogg"
 	force = MELEE_FORCE_STRONG
 	flags_item = TWOHANDED
-	force_wielded = MELEE_FORCE_TIER_8
+	force_wielded = 70
 	throwforce = MELEE_FORCE_NORMAL
 	w_class = SIZE_LARGE
 	sharp = IS_SHARP_ITEM_BIG
@@ -34,17 +34,23 @@
 
 	. = ..()
 
-	if(!isxeno(target))
+	if(!. || !(flags_item & WIELDED))
 		return
-
-	if(flags_item & WIELDED || !(flags_item & TWOHANDED))
-		var/datum/effects/hammer_stacks/hammer_effect = locate() in target.effects_list
+	if(ishuman(target))
+		var/mob/living/carbon/human/victim = target
+		victim.apply_effect(3, WEAKEN)
+		victim.apply_effect(3, SLOW)
+	else if(isxeno(target))
+		var/mob/living/carbon/xenomorph/victim = target
+		var/datum/effects/hammer_stacks/hammer_effect = locate() in victim.effects_list
 		if(!hammer_effect)
-			hammer_effect = new /datum/effects/hammer_stacks(target)
+			hammer_effect = new /datum/effects/hammer_stacks(victim)
+		hammer_effect.increment_stack_count(victim.stat == CONSCIOUS ? 1 : 4, user)
 
-		hammer_effect.increment_stack_count(1, user)
-		if(target.stat != CONSCIOUS)
-			hammer_effect.increment_stack_count(4, user)
+/obj/item/weapon/twohanded/breacher_hammer/melee_attack_power(mob/living/target, mob/living/user)
+	if(isxeno(target) && (flags_item & WIELDED))
+		return 300
+	return ..()
 
 /obj/item/weapon/twohanded/breacher_hammer/pickup(mob/user)
 	RegisterSignal(user, COMSIG_HUMAN_POST_MOVE_DELAY, PROC_REF(handle_movedelay))
@@ -99,4 +105,4 @@
 	desc = "A heavy shield adept at blocking blunt or sharp objects from connecting with the shield wielder."
 	icon_state = "marine_shield"
 	passive_block = 45
-	readied_block = 80
+	readied_block = 100

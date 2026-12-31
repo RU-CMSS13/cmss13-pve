@@ -3,6 +3,17 @@
 	var/stance_cooldown_until = 0
 	var/stance_trait_source
 
+/obj/item/weapon/shield/riot/lower_shield(mob/user)
+	// A braced shield stays up across consecutive blocks until the stance ends.
+	if(stance_user && stance_user == user)
+		return
+	return ..()
+
+/obj/item/weapon/shield/riot/Initialize(mapload)
+	. = ..()
+	if(istype(src, /obj/item/weapon/shield/riot/montage) || istype(src, /obj/item/weapon/shield/riot/ballistic/iasf) || istype(src, /obj/item/weapon/shield/riot/ballistic/twe))
+		flags_item |= ITEM_OVERRIDE_NORTHFACE
+
 /obj/item/weapon/shield/riot/proc/toggle_breacher_stance(mob/user)
 	if(stance_user)
 		end_breacher_stance()
