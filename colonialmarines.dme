@@ -2915,7 +2915,7 @@
 #include "modular/fire_colony/_fire_colony.dme"
 #include "modular/yautja_military/_yautja_military.dme"
 #include "modular/cm_pve/_cm_pve.dme"
-#include "modular/pve_maps/suburb.dm"
+#include "modular/suburb/_suburb.dme"
 #include "modular\bastion\_bastion.dme"
 #include "modular\tank_roof\_tank_roof.dme"
 #include "modular\cooking_port\_cooking_port.dme"
