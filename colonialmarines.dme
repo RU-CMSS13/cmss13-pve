@@ -2940,5 +2940,6 @@
 #include "modular/sorokyne_assets/_sorokyne_assets.dme"
 #include "modular/squads/_squads.dme"
 #include "modular/iasf/code/status_map.dm"
+#include "modular/translations/_translations.dme"
 #include "modular\hardcore_rescue\synthetic_keys\synthetic_keys.dm"
 // END_INCLUDE

@@ -603,6 +603,7 @@ GLOBAL_LIST_INIT_TYPED(specialist_set_datums, /datum/specialist_set, setup_speci
 	for(var/path in subtypesof(/datum/emote))
 		var/datum/emote/E = new path()
 		if(E.key)
+			E.update_to_ru()
 			if(!.[E.key])
 				.[E.key] = list(E)
 			else
