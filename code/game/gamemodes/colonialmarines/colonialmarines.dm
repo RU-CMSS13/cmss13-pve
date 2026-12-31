@@ -31,7 +31,9 @@
 	to_chat_spaced(world, type = MESSAGE_TYPE_SYSTEM, html = SPAN_ROUNDHEADER("The current map is - [SSmapping.configs[GROUND_MAP].map_name]!"))
 
 /datum/game_mode/colonialmarines/get_roles_list()
-	return GLOB.ROLES_DISTRESS_SIGNAL
+	if(!GLOB.RoleAuthority)
+		return GLOB.ROLES_DISTRESS_SIGNAL
+	return GLOB.RoleAuthority.get_active_ship_distress_roles()
 
 ////////////////////////////////////////////////////////////////////////////////////////
 //Temporary, until we sort this out properly.
@@ -104,6 +106,8 @@
 
 /* Pre-setup */
 /datum/game_mode/colonialmarines/pre_setup()
+	if(type == /datum/game_mode/colonialmarines && MAIN_SHIP_PLATOON == /datum/squad/marine/marsoc)
+		role_mappings = GLOB.platoon_to_jobs[MAIN_SHIP_PLATOON]
 	QDEL_LIST(GLOB.hunter_primaries)
 	QDEL_LIST(GLOB.hunter_secondaries)
 	QDEL_LIST(GLOB.crap_items)

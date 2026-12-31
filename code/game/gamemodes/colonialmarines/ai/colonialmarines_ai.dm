@@ -90,6 +90,9 @@
 		return
 
 /datum/game_mode/colonialmarines/ai/get_roles_list()
+	// LoadModes runs before the ship and role authority are initialized.
+	if(!GLOB.RoleAuthority)
+		return GLOB.ROLES_AI
 	return GLOB.RoleAuthority.get_active_ship_lowpop_roles()
 
 /datum/game_mode/colonialmarines/ai/check_queen_status()
