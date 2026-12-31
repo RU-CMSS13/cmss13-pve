@@ -98,6 +98,8 @@
 
 /mob/living/carbon/human/get_status_tab_items()
 	. = ..()
+	if(ship_status_map())
+		. += "<a href='byond://?src=\ref[src];ship_map=1'>View Tactical Map</a>"
 
 	. += ""
 	. += "Security Level: [uppertext(get_security_level())]"
@@ -390,6 +392,10 @@
 
 
 /mob/living/carbon/human/Topic(href, href_list)
+	if(href_list["ship_map"] && usr == src)
+		var/datum/tacmap/map = ship_status_map()
+		map?.tgui_interact(src)
+		return
 
 	if(href_list["mach_close"])
 		var/t1 = text("window=[]", href_list["mach_close"])
@@ -1327,6 +1333,8 @@
 
 //very similar to xeno's queen_locator() but this is for locating squad leader.
 /mob/living/carbon/human/proc/locate_squad_leader(tracker_setting = TRACKER_SL)
+	if(istype(assigned_squad, /datum/squad/marine/rust_rat) && (tracker_setting in list(TRACKER_PLTCO, TRACKER_SL, TRACKER_FTL)))
+		return locate_rust_rat_member(tracker_setting)
 	if(!hud_used)
 		return
 

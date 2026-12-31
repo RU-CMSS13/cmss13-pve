@@ -949,6 +949,7 @@
 /obj/structure/machinery/computer/overwatch/twe
 	faction = FACTION_TWE
 /obj/structure/machinery/computer/overwatch/freelance
+	minimap_type = MINIMAP_FLAG_FREELANCER
 	faction = FACTION_FREELANCER
 
 /obj/structure/machinery/computer/overwatch/toc

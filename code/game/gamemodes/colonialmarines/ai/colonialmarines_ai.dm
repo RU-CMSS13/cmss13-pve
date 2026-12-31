@@ -90,7 +90,7 @@
 		return
 
 /datum/game_mode/colonialmarines/ai/get_roles_list()
-	return GLOB.platoon_to_role_list[MAIN_SHIP_PLATOON]
+	return GLOB.RoleAuthority.get_active_ship_lowpop_roles()
 
 /datum/game_mode/colonialmarines/ai/check_queen_status()
 	return

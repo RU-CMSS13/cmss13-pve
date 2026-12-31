@@ -2936,5 +2936,7 @@
 #include "modular\soft_drinks\bottles.dm"
 #include "modular\combat_belts\_combat_belts.dme"
 #include "modular\pmc_minigun\_pmc_minigun.dme"
+#include "modular/squads/_squads.dme"
+#include "modular/iasf/code/status_map.dm"
 #include "modular\hardcore_rescue\synthetic_keys\synthetic_keys.dm"
 // END_INCLUDE

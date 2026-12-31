@@ -493,19 +493,14 @@ GLOBAL_LIST_EMPTY(personal_closets)
 	var/obj/structure/closet/secure_closet/marine_personal/closet_to_spawn_in
 	if(!new_human?.client?.prefs?.gear)
 		return//We want to equip them with custom stuff second, after they are equipped with everything else.
-	for(var/obj/structure/closet/secure_closet/marine_personal/closet in GLOB.personal_closets)
-		if(closet.owner)
-			continue
-		if(closet.linked_spawn_turf)
-			if(new_human.loc != closet.linked_spawn_turf)
-				continue
-		else if(new_human.job != closet.job)
-			continue
-
-		closet.owner = new_human.real_name
-		closet_to_spawn_in = closet
+	closet_to_spawn_in = find_personal_locker_for_player(new_human)
+	if(closet_to_spawn_in)
+		closet_to_spawn_in.owner = new_human.real_name
 		closet_to_spawn_in.name = "[closet_to_spawn_in.owner]'s personal locker"
-		break
+		if(istype(new_human.assigned_squad, /datum/squad/marine/rust_rat))
+			for(var/obj/item/device/radio/headset/old_headset in closet_to_spawn_in.contents)
+				qdel(old_headset)
+			new /obj/item/device/radio/headset/almayer/freelancer(closet_to_spawn_in)
 	if(!closet_to_spawn_in)
 		load_vanity(new_human, mob_client)
 		return
