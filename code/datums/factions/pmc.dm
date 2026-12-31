@@ -51,10 +51,10 @@
 			hud_icon_state = "commando_sg"
 		if(JOB_WY_COMMANDO_DOGCATHER)
 			hud_icon_state = "commando_dogcatcher"
-	var/image/onyx_commando_icon = get_onyx_commando_hud_image(H, _role)
-	if(onyx_commando_icon)
-		holder.overlays += onyx_commando_icon
-	else if(hud_icon_state)
+	var/image/commando_icon = get_onyx_commando_hud_image(H, _role)
+	if(!commando_icon && hud_icon_state && findtext(hud_icon_state, "commando_") == 1)
+		commando_icon = image(base_icon_file, H, "pmc_[hud_icon_state]")
+	if(!commando_icon && hud_icon_state)
 		holder.overlays += image(override_icon_file ? override_icon_file : base_icon_file, H, "pmc_[hud_icon_state]")
 
 
@@ -72,8 +72,9 @@
 			H.langchat_styles = initial(H.langchat_styles)
 		H.langchat_color = H.assigned_squad.chat_color
 
-		if(!hud_icon_state) hud_icon_state = H.rank_fallback
-		if(hud_icon_state)
+		if(!hud_icon_state && !commando_icon)
+			hud_icon_state = H.rank_fallback
+		if(hud_icon_state && !commando_icon)
 			var/image/IMG = image('icons/mob/hud/marine_hud.dmi', H, "hudsquad")
 			if(squad_clr)
 				IMG.color = squad_clr
@@ -89,6 +90,10 @@
 				var/image/IMG3 = image('icons/mob/hud/marine_hud.dmi', H, "hudsquad_ftl")
 				IMG3.color = squad_clr
 				holder.overlays += IMG3
+
+	// Commando badges already contain their background. Keep fireteam markers underneath.
+	if(commando_icon)
+		holder.overlays += commando_icon
 
 /datum/faction/pmc/get_antag_guns_snowflake_equipment()
 	return list(
