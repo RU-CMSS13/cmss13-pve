@@ -2943,4 +2943,5 @@
 #include "modular/translations/_translations.dme"
 #include "modular/xeno_races/_xeno_races.dme"
 #include "modular\hardcore_rescue\synthetic_keys\synthetic_keys.dm"
+#include "code/controllers/subsystem/processing/superfastobj.dm"
 // END_INCLUDE
