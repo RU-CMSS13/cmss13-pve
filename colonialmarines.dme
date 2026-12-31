@@ -2937,6 +2937,7 @@
 #include "modular\combat_belts\_combat_belts.dme"
 #include "modular\pmc_minigun\_pmc_minigun.dme"
 #include "modular/rto_support/code/items/rto_sling_pouch.dm"
+#include "modular/sorokyne_assets/_sorokyne_assets.dme"
 #include "modular/squads/_squads.dme"
 #include "modular/iasf/code/status_map.dm"
 #include "modular\hardcore_rescue\synthetic_keys\synthetic_keys.dm"
