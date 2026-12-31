@@ -98,9 +98,6 @@
 
 /mob/living/carbon/human/get_status_tab_items()
 	. = ..()
-	if(ship_status_map())
-		. += "<a href='byond://?src=\ref[src];ship_map=1'>View Tactical Map</a>"
-
 	. += ""
 	. += "Security Level: [uppertext(get_security_level())]"
 
@@ -392,11 +389,6 @@
 
 
 /mob/living/carbon/human/Topic(href, href_list)
-	if(href_list["ship_map"] && usr == src)
-		var/datum/tacmap/map = ship_status_map()
-		map?.tgui_interact(src)
-		return
-
 	if(href_list["mach_close"])
 		var/t1 = text("window=[]", href_list["mach_close"])
 		unset_interaction()
