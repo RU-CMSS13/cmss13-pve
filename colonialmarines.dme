@@ -2920,7 +2920,7 @@
 #include "modular/new_varadero/_new_varadero.dme"
 #include "modular/fire_colony/_fire_colony.dme"
 #include "modular/yautja_military/_yautja_military.dme"
-#include "modular/cm_pve/code/upp_airborne/ak82.dm"
+#include "modular/cm_pve/_cm_pve.dme"
 #include "modular/pve_maps/suburb.dm"
 #include "modular\bastion\_bastion.dme"
 #include "modular\tank_roof\_tank_roof.dme"

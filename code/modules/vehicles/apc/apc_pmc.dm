@@ -10,7 +10,7 @@
 	hardpoints_allowed = list(
 		/obj/item/hardpoint/primary/dualcannon/pmc,
 		/obj/item/hardpoint/secondary/frontalcannon/pmc,
-		/obj/item/hardpoint/support/flare_launcher,
+		/obj/item/hardpoint/support/flare_launcher/pmc,
 		/obj/item/hardpoint/locomotion/apc_wheels/pmc,
 	)
 
@@ -222,14 +222,14 @@
 /obj/effect/vehicle_spawner/apc_pmc/decrepit/load_hardpoints(obj/vehicle/multitile/apc/V)
 	V.add_hardpoint(new /obj/item/hardpoint/primary/dualcannon/pmc)
 	V.add_hardpoint(new /obj/item/hardpoint/secondary/frontalcannon/pmc)
-	V.add_hardpoint(new /obj/item/hardpoint/support/flare_launcher)
+	V.add_hardpoint(new /obj/item/hardpoint/support/flare_launcher/pmc)
 	V.add_hardpoint(new /obj/item/hardpoint/locomotion/apc_wheels/pmc)
 
 //PRESET: FPWs, default hardpoints
 /obj/effect/vehicle_spawner/apc_pmc/fixed/load_hardpoints(obj/vehicle/multitile/apc/V)
 	V.add_hardpoint(new /obj/item/hardpoint/primary/dualcannon/pmc)
 	V.add_hardpoint(new /obj/item/hardpoint/secondary/frontalcannon/pmc)
-	V.add_hardpoint(new /obj/item/hardpoint/support/flare_launcher)
+	V.add_hardpoint(new /obj/item/hardpoint/support/flare_launcher/pmc)
 	V.add_hardpoint(new /obj/item/hardpoint/locomotion/apc_wheels/pmc)
 
 //Transport version without FPWs
@@ -269,7 +269,7 @@
 /obj/effect/vehicle_spawner/apc_pmc/unarmed/decrepit/load_hardpoints(obj/vehicle/multitile/apc/V)
 	V.add_hardpoint(new /obj/item/hardpoint/primary/dualcannon/pmc)
 	V.add_hardpoint(new /obj/item/hardpoint/secondary/frontalcannon/pmc)
-	V.add_hardpoint(new /obj/item/hardpoint/support/flare_launcher)
+	V.add_hardpoint(new /obj/item/hardpoint/support/flare_launcher/pmc)
 	V.add_hardpoint(new /obj/item/hardpoint/locomotion/apc_wheels/pmc)
 
 //PRESET: no FPWs, wheels installed
@@ -280,5 +280,5 @@
 /obj/effect/vehicle_spawner/apc_pmc/unarmed/fixed/load_hardpoints(obj/vehicle/multitile/apc/unarmed/V)
 	V.add_hardpoint(new /obj/item/hardpoint/primary/dualcannon/pmc)
 	V.add_hardpoint(new /obj/item/hardpoint/secondary/frontalcannon/pmc)
-	V.add_hardpoint(new /obj/item/hardpoint/support/flare_launcher)
+	V.add_hardpoint(new /obj/item/hardpoint/support/flare_launcher/pmc)
 	V.add_hardpoint(new /obj/item/hardpoint/locomotion/apc_wheels/pmc)
