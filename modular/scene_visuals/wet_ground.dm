@@ -31,6 +31,10 @@
 			return raining ? "puddle_rain" : "puddle"
 		return material == "stone" ? "earth" : "metal"
 
+/turf/open/proc/puddle_variant()
+	// Use a different period from the placement pattern. Keep the outline when rain stops.
+	return (x * 31 + y * 13 + z * 17 + (x * y % 23)) % 7
+
 /image/wet_ground
 	var/last_exposed_at
 	var/last_exposed_wetness
@@ -83,13 +87,17 @@ SUBSYSTEM_DEF(wet_ground)
 			var/amount = exposed ? wetness : max(0, last_exposed_wetness - (world.time - last_exposed) / WET_GROUND_DRY_TIME)
 			var/state = ground.wet_ground_state(raining && exposed)
 			var/puddle = state == "puddle" || state == "puddle_rain"
+			var/variant = puddle ? ground.puddle_variant() : 0
+			if(variant)
+				state = "[state]_[variant]"
 			var/opacity = round(clamp(amount * (puddle ? 400 : 255), 0, 255), 17)
 			if(!state || opacity <= 0)
 				continue
 			if(!patch || patch.icon_state != state)
 				if(patch)
 					images -= patch
-				patch = new('modular/scene_visuals/icons/wet_ground.dmi', ground, state, ABOVE_WEED_LAYER - 0.004)
+				var/ground_icon = variant ? 'modular/scene_visuals/icons/rain_pools.dmi' : 'modular/scene_visuals/icons/wet_ground.dmi'
+				patch = new(ground_icon, ground, state, ABOVE_WEED_LAYER - 0.004)
 				patch.last_exposed_at = last_exposed
 				patch.last_exposed_wetness = last_exposed_wetness
 				patch.plane = FLOOR_PLANE

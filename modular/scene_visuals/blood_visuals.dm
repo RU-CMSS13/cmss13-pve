@@ -54,11 +54,16 @@ SUBSYSTEM_DEF(blood_visuals)
 	var/smear_direction
 	var/material = "floor"
 	var/painted_gloss = -1
+	var/pool_suffix = ""
 
 /obj/effect/decal/cleanable/blood/splatter/progressive/Initialize(mapload)
 	. = ..()
 	if(!cleanable_turf)
 		return INITIALIZE_HINT_QDEL
+	var/variant = rand(0, 6)
+	if(variant)
+		pool_suffix = "_[variant]"
+		icon = 'modular/scene_visuals/icons/blood_pools.dmi'
 	var/turf/open/surface = cleanable_turf
 	if(istype(surface) && surface.get_dirt_type() != NO_DIRT)
 		material = "soil"
@@ -107,7 +112,7 @@ SUBSYSTEM_DEF(blood_visuals)
 		SSblood_visuals.wet_pools -= src
 		amount = 0
 	var/size = clamp(ceil((volume * (1 - washed * 0.55)) / 5), 1, 4)
-	var/new_state = "[material][size]"
+	var/new_state = "[material][size][pool_suffix]"
 	var/new_alpha = round(255 * (1 - washed), 15)
 	var/gloss = material == "soil" ? 0 : round(freshness * new_alpha * (material == "metal" ? 0.45 : 0.32), 12)
 	var/new_color = BlendRGB(basecolor, "#431413", round(1 - freshness, 0.2))
@@ -124,7 +129,7 @@ SUBSYSTEM_DEF(blood_visuals)
 			smear.transform = matrix().Turn(dir2angle(smear_direction))
 			overlays += smear
 		if(gloss)
-			var/image/sheen = image(VISUAL_BLOOD_ICON, icon_state = "gloss[size]")
+			var/image/sheen = image(icon, icon_state = "gloss[size][pool_suffix]")
 			sheen.appearance_flags = RESET_COLOR | RESET_ALPHA
 			sheen.alpha = gloss
 			overlays += sheen
