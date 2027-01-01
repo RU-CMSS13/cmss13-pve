@@ -15,9 +15,31 @@
 	},
 /turf/open/space,
 /area/space)
+"aac" = (
+/turf/open/floor/almayer/plate,
+/area/almayer/hallways/hangar/blackfoot_launch)
+"aad" = (
+/turf/open/floor/almayer,
+/area/almayer/hallways/hangar/blackfoot_launch)
+"aae" = (
+/obj/vehicle/multitile/blackfoot,
+/turf/open/floor/almayer,
+/area/almayer/hallways/hangar/blackfoot_launch)
+"aaf" = (
+/turf/open/floor/plating/plating_catwalk,
+/area/almayer/hallways/hangar/blackfoot_launch)
 "aag" = (
 /turf/open/floor/almayer_hull,
 /area/space)
+"aah" = (
+/obj/structure/landing_pad_folded,
+/obj/structure/largecrate/supply/blackfoot_peripherals,
+/turf/open/floor/almayer,
+/area/almayer/hallways/hangar)
+"aai" = (
+/obj/item/hardpoint/locomotion/blackfoot_thrusters,
+/turf/open/floor/almayer,
+/area/almayer/hallways/hangar)
 "aak" = (
 /obj/effect/step_trigger/teleporter/random{
 	affect_ghosts = 1;
@@ -84908,9 +84930,9 @@ vNt
 vNt
 kCK
 vNt
-vNt
-vNt
-vNt
+aac
+aac
+aac
 vNt
 vNt
 vNt
@@ -85111,9 +85133,9 @@ aYt
 aYt
 aYt
 aYt
-aYt
-aYt
-aYt
+aad
+aad
+aae
 aYt
 aYt
 puI
@@ -85314,9 +85336,9 @@ mDM
 dWU
 aYt
 bfJ
-btO
-btO
-btO
+aaf
+aaf
+aaf
 btO
 aYt
 bcm
@@ -85517,9 +85539,9 @@ vNt
 eca
 aYt
 bfK
+aah
 aYt
-aYt
-aYt
+aai
 aYt
 aYt
 anW
