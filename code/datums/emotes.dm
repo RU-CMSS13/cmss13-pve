@@ -57,6 +57,7 @@
 	var/keybind_category = CATEGORY_EMOTE
 	/// Should this emote replace pronouns?
 	var/replace_pronouns = TRUE
+	var/move_mouth = FALSE // SS220 EDIT: PR13148 emote mouth motion.
 
 /datum/emote/New()
 	switch(mob_type_allowed_typecache)
@@ -106,6 +107,11 @@
 			TIMER_COOLDOWN_START(user, type, audio_cooldown)
 			S_TIMER_COOLDOWN_START(user, COOLDOWN_MOB_AUDIO, 8 SECONDS) // We won't ever want to stop this except during qdel
 		playsound(user, tmp_sound, volume, vary)
+
+	if(ishuman(user) && move_mouth != FALSE)
+		var/mob/living/carbon/human/mouthy_human = user
+		if(mouthy_human.species?.flags & HAS_MOUTH)
+			mouthy_human.move_mouth(move_mouth < 0 ? abs(move_mouth) : 1, move_mouth > 0 ? (move_mouth != round(move_mouth) ? 3 : 2) : 1, move_mouth > 0 ? move_mouth : null)
 
 	log_emote("[user.name]/[user.key] : [msg ? msg : key]")
 

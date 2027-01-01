@@ -71,6 +71,8 @@
 	if(ispowerclamp(O))
 		var/obj/item/powerloader_clamp/PC = O
 		HP = PC.loaded
+	if(!can_install_hardpoint(HP, user))
+		return
 
 	for(var/obj/item/hardpoint/holder/H in hardpoints)
 		// Attempt to install on holder hardpoints first

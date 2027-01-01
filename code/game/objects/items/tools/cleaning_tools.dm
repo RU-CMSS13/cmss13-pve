@@ -40,14 +40,16 @@
 		reagent_overlay.color = reagent_color
 		overlays += reagent_overlay
 
-/turf/proc/clean_cleanables()
+/turf/proc/clean_cleanables(cleaning_reagent)
 	for(var/i in cleanables)
 		var/obj/effect/decal/cleanable/C = cleanables[i]
-		C.cleanup_cleanable()
+		C.cleanup_cleanable(cleaning_reagent)
 
 /turf/proc/clean(atom/source)
 	if(source.reagents.has_reagent("water", 1))
-		clean_cleanables()
+		clean_cleanables("water")
+	if(source.reagents.has_reagent("cleaner", 1))
+		clean_cleanables("cleaner")
 	source.reagents.reaction(src, TOUCH, 10) //10 is the multiplier for the reaction effect. probably needed to wet the floor properly.
 	source.reagents.remove_any(1) //reaction() doesn't use up the reagents
 
@@ -142,11 +144,11 @@
 		qdel(target)
 	else if(isturf(target))
 		var/turf/T = target
-		T.clean_cleanables()
+		T.clean_cleanables("soap")
 		to_chat(user, SPAN_NOTICE("You scrub all dirt out of \the [target.name]."))
 	else
 		to_chat(user, SPAN_NOTICE("You clean \the [target.name]."))
-		target.clean_blood()
+		target.clean_blood(cleaning_reagent = "soap")
 
 
 /obj/item/tool/soap/attack(mob/target, mob/user)

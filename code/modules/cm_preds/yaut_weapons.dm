@@ -611,6 +611,9 @@
 			victim.mob_flags |= MOB_FLAYED
 			victim.name = "???"
 			victim.add_flay_overlay(stage = 3)
+			victim.stop_eyelid_timers()
+			if(victim.species.flags & HAS_EYELIDS)
+				victim.apply_eyelid_state(EYELID_FLAYED)
 
 			//End the loop and remove all references to the datum.
 			current_flayer = null
@@ -622,7 +625,8 @@
 
 /mob/living/carbon/human/proc/add_flay_overlay(stage = 1)
 	remove_overlay(FLAY_LAYER)
-	var/image/flay_icon = new /image('icons/mob/humans/dam_human.dmi', "human_[stage]")
+	//var/image/flay_icon = new /image('icons/mob/humans/dam_human.dmi', "human_[stage]")
+	var/image/flay_icon = new /image(stage == 3 ? 'modular/eyelids/icons/dam_human.dmi' : 'icons/mob/humans/dam_human.dmi', "human_[stage]") // SS220 EDIT: original eyelid-compatible flayed head
 	flay_icon.layer = -FLAY_LAYER
 	flay_icon.blend_mode = BLEND_INSET_OVERLAY
 	overlays_standing[FLAY_LAYER] = flay_icon

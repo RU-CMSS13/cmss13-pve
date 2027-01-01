@@ -202,7 +202,8 @@
 ///Adds the luminosity and source for the affected movable atoms to keep track of their visibility.
 /datum/component/overlay_lighting/proc/add_dynamic_lumi()
 	LAZYSET(current_holder.affected_movable_lights, src, lumcount_range + 1)
-	current_holder.underlays += visible_mask
+	if(!uses_rail_flashlight()) // SS220 EDIT: rail lights render only their muzzle beam.
+		current_holder.underlays += visible_mask
 	current_holder.update_dynamic_luminosity()
 	if(directional)
 		current_holder.underlays += cone
@@ -214,6 +215,7 @@
 	current_holder.update_dynamic_luminosity()
 	if(directional)
 		current_holder.underlays -= cone
+		stop_flashlight_air() // SS220 EDIT: remove particles when the light or holder changes.
 
 ///Called to change the value of parent_attached_to.
 /datum/component/overlay_lighting/proc/set_parent_attached_to(atom/movable/new_parent_attached_to)
@@ -358,7 +360,7 @@
 	visible_mask.transform = transform
 	directional_offset_x = 0
 	directional_offset_y = 0
-	if(current_holder && overlay_lighting_flags & LIGHTING_ON)
+	if(current_holder && (overlay_lighting_flags & LIGHTING_ON) && !uses_rail_flashlight()) // SS220 EDIT
 		current_holder.underlays += visible_mask
 	if(directional)
 		cast_range = clamp(floor(new_range * 0.5), 1, 3)
@@ -374,7 +376,7 @@
 	if(current_holder && overlay_lighting_flags & LIGHTING_ON)
 		current_holder.underlays -= visible_mask
 	visible_mask.alpha = set_alpha
-	if(current_holder && overlay_lighting_flags & LIGHTING_ON)
+	if(current_holder && (overlay_lighting_flags & LIGHTING_ON) && !uses_rail_flashlight()) // SS220 EDIT
 		current_holder.underlays += visible_mask
 
 	if(!directional)
@@ -393,7 +395,7 @@
 	if(current_holder && overlay_lighting_flags & LIGHTING_ON)
 		current_holder.underlays -= visible_mask
 	visible_mask.color = new_color
-	if(current_holder && overlay_lighting_flags & LIGHTING_ON)
+	if(current_holder && (overlay_lighting_flags & LIGHTING_ON) && !uses_rail_flashlight()) // SS220 EDIT
 		current_holder.underlays += visible_mask
 
 	if(!directional)
@@ -467,6 +469,8 @@
 
 ///Here we append the behavior associated to changing lum_power.
 /datum/component/overlay_lighting/proc/cast_directional_light()
+	if(cast_rail_flashlight(overlay_lighting_flags & LIGHTING_ON)) // SS220 EDIT: rail attachments use the cursor cone.
+		return
 	var/final_distance = cast_range
 	//Lower the distance by 1 if we're not looking at a cardinal direction, and we're not a short cast
 	if(final_distance > SHORT_CAST && !(ALL_CARDINALS & current_direction))
@@ -527,6 +531,8 @@
 	if(overlay_lighting_flags & LIGHTING_ON)
 		current_holder.underlays += visible_mask
 		current_holder.underlays += cone
+		if(!multitile_light)
+			track_flashlight_air(dir2angle(current_direction), final_distance) // SS220 EDIT: sample the active light cone.
 
 /datum/component/overlay_lighting/proc/handle_multitile_light()
 	var/multitile_translate_x = 0

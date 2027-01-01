@@ -15,6 +15,10 @@
 		change_real_name(src, "unknown")
 	AddElement(/datum/element/strippable, GLOB.strippable_human_items, TYPE_PROC_REF(/mob/living/carbon/human, should_strip))
 	. = ..()
+	maxHealth = endurance_health()
+	health = maxHealth
+	update_cqc_actions()
+	apply_mouth_visibility_to_viewers() // SS220 EDIT: PR13148 viewer preference.
 
 	prev_gender = gender // Debug for plural genders
 
@@ -52,6 +56,7 @@
 	stamina = new /datum/stamina(src)
 
 /mob/living/carbon/human/Destroy()
+	stop_eyelid_timers() // SS220 EDIT: timer ownership cleanup
 	SSround_recording.recorder.stop_tracking(src)
 	remove_from_all_mob_huds()
 	assigned_equipment_preset = null
@@ -93,7 +98,6 @@
 
 /mob/living/carbon/human/get_status_tab_items()
 	. = ..()
-
 	. += ""
 	. += "Security Level: [uppertext(get_security_level())]"
 
@@ -152,6 +156,9 @@
 		create_shrapnel(oldloc, rand(5, 9), direction, 30, /datum/ammo/bullet/shrapnel/light/human/var1, last_damage_data)
 		create_shrapnel(oldloc, rand(5, 9), direction, 45, /datum/ammo/bullet/shrapnel/light/human/var2, last_damage_data)
 		return
+
+	if(damage > 0)
+		apply_blast_concussion(TRUE)
 
 	if(!HAS_TRAIT(src, TRAIT_EAR_PROTECTION))
 		ear_damage += severity * 0.15
@@ -382,7 +389,6 @@
 
 
 /mob/living/carbon/human/Topic(href, href_list)
-
 	if(href_list["mach_close"])
 		var/t1 = text("window=[]", href_list["mach_close"])
 		unset_interaction()
@@ -974,6 +980,10 @@
 	if(glasses)
 		number += glasses.eye_protection
 
+	// SS220 EDIT - START: voluntary safety squint from PR13216.
+	if(number == 0 && eyelids_status == EYELID_CLOSED_VOLUNTARILY)
+		return EYE_PROTECTION_FLAVOR
+	// SS220 EDIT - END
 	return number
 
 
@@ -1227,6 +1237,8 @@
 	species.handle_post_spawn(src)
 
 	INVOKE_ASYNC(src, PROC_REF(regenerate_icons))
+	update_endurance_blood()
+	update_cqc_actions()
 	INVOKE_ASYNC(src, PROC_REF(restore_blood))
 	INVOKE_ASYNC(src, PROC_REF(update_body), 1, 0)
 	if(!(species.flags & HAS_UNDERWEAR))
@@ -1313,6 +1325,8 @@
 
 //very similar to xeno's queen_locator() but this is for locating squad leader.
 /mob/living/carbon/human/proc/locate_squad_leader(tracker_setting = TRACKER_SL)
+	if(istype(assigned_squad, /datum/squad/marine/rust_rat) && (tracker_setting in list(TRACKER_PLTCO, TRACKER_SL, TRACKER_FTL)))
+		return locate_rust_rat_member(tracker_setting)
 	if(!hud_used)
 		return
 

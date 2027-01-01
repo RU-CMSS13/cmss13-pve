@@ -345,7 +345,16 @@
 
 	M.set_interaction(src)
 	M.reset_view(src)
-	give_action(M, /datum/action/human_action/vehicle_unbuckle)
+	give_seated_mob_actions(M)
+	return TRUE
+
+/obj/vehicle/multitile/proc/give_seated_mob_actions(mob/seated_mob)
+	give_action(seated_mob, /datum/action/human_action/vehicle_unbuckle)
+
+/obj/vehicle/multitile/proc/before_move(direction)
+	return
+
+/obj/vehicle/multitile/proc/can_install_hardpoint(obj/item/hardpoint/hardpoint, mob/user)
 	return TRUE
 
 /// Get crewmember of seat.

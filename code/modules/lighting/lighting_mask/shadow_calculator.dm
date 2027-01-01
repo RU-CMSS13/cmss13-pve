@@ -97,7 +97,7 @@
 			//The turf is no longer affected by any lights, make it non-luminous.
 			var/area/A = T.loc
 			if(T?.luminosity && !A.base_lighting_alpha)
-				T.luminosity -= 1
+				T.luminosity = max(!!T.has_surface_daylight(), T.luminosity - 1)
 
 	//Clear the list
 	LAZYCLEARLIST(affecting_turfs)

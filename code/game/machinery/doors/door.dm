@@ -38,7 +38,11 @@
 	layer = density ? closed_layer : open_layer
 	handle_multidoor()
 
+	if(!density)
+		set_doorway_daylight(TRUE)
+
 /obj/structure/machinery/door/Destroy()
+	set_doorway_daylight(FALSE)
 	. = ..()
 	if(length(filler_turfs) && width > 1)
 		change_filler_opacity(0) // It still doesn't check for walls, might want to add checking that in the future
@@ -237,6 +241,7 @@
 	layer = open_layer
 	density = FALSE
 	update_icon()
+	set_doorway_daylight(TRUE)
 
 	operating = DOOR_OPERATING_IDLE
 	if(autoclose)
@@ -258,6 +263,7 @@
 
 	operating = DOOR_OPERATING_CLOSING
 	density = TRUE
+	set_doorway_daylight(FALSE)
 	layer = closed_layer
 	do_animate("closing")
 	addtimer(CALLBACK(src, PROC_REF(finish_close)), openspeed, TIMER_UNIQUE|TIMER_OVERRIDE|TIMER_NO_HASH_WAIT)

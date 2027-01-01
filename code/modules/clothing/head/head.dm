@@ -294,6 +294,7 @@
 	pockets.storage_slots = storage_slots + storage_slots_reserved_for_garb
 	pockets.slots_reserved_for_garb = storage_slots_reserved_for_garb
 	pockets.max_w_class = storage_max_w_class
+	smoking_port_hat_items()
 	pockets.bypass_w_limit = allowed_hat_items
 	pockets.max_storage_space = storage_max_storage_space
 
@@ -334,7 +335,7 @@
 				var/garb_state = allowed_hat_items[garb_object.type]
 				if(garb_state == HAT_GARB_RELAY_ICON_STATE)
 					garb_state = "hat_[garb_object.icon_state]"
-				var/image/garb_image = overlay_image('icons/mob/humans/onmob/helmet_garb.dmi', "[garb_state]", color, RESET_COLOR)
+				var/image/garb_image = overlay_image(smoking_port_garb_icon(garb_state), "[garb_state]", color, RESET_COLOR)
 				return_image.overlays += garb_image
 
 	return return_image

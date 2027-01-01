@@ -22,6 +22,9 @@ GLOBAL_LIST_INIT_TYPED(huds, /datum/mob_hud, flatten_numeric_alist(alist(
 	MOB_HUD_FACTION_TWE = new /datum/mob_hud/faction/twe(),
 	MOB_HUD_FACTION_IASF = new /datum/mob_hud/faction/iasf(),
 	MOB_HUD_FACTION_CLF = new /datum/mob_hud/faction/clf(),
+	MOB_HUD_FACTION_LB = new /datum/mob_hud/faction/lasalle_bionational(),
+	MOB_HUD_FACTION_LACN = new /datum/mob_hud/faction/lacn(),
+	MOB_HUD_FACTION_FREELANCER = new /datum/mob_hud/faction/freelancer(),
 	MOB_HUD_FACTION_PMC = new /datum/mob_hud/faction/pmc(),
 	MOB_HUD_FACTION_MARSHAL = new /datum/mob_hud/faction/cmb(),
 	MOB_HUD_FACTION_UACG = new /datum/mob_hud/faction/guard(),
@@ -236,6 +239,8 @@ GLOBAL_LIST_INIT_TYPED(huds, /datum/mob_hud, flatten_numeric_alist(alist(
 
 /datum/mob_hud/faction/clf
 	faction_to_check = FACTION_CLF
+/datum/mob_hud/faction/freelancer
+	faction_to_check = FACTION_FREELANCER
 
 /datum/mob_hud/faction/pmc
 	faction_to_check = FACTION_PMC
@@ -494,7 +499,7 @@ GLOBAL_LIST_INIT_TYPED(huds, /datum/mob_hud, flatten_numeric_alist(alist(
 
 		if(stat == DEAD || status_flags & FAKEDEATH)
 			if(revive_enabled)
-				if(!client)
+				if(!client && !uses_hardcore_rescue())
 					var/mob/dead/observer/G = get_ghost(FALSE, TRUE)
 					if(!G)
 						holder.icon_state = "huddeaddnr"
@@ -508,7 +513,7 @@ GLOBAL_LIST_INIT_TYPED(huds, /datum/mob_hud, flatten_numeric_alist(alist(
 					else if(!G.client)
 						holder.overlays += image('icons/mob/hud/hud.dmi', "hudnoclient")
 						holder2.overlays += image('icons/mob/hud/hud.dmi', "hudnoclient")
-				if(world.time > timeofdeath + revive_grace_period - 1 MINUTES)
+				if(uses_hardcore_rescue() || world.time > timeofdeath + revive_grace_period - 1 MINUTES)
 					holder.icon_state = "huddeadalmost"
 					holder5.icon_state = "hudalien_mycoready"
 					if(!holder2_set)
@@ -727,6 +732,13 @@ GLOBAL_LIST_INIT_TYPED(huds, /datum/mob_hud, flatten_numeric_alist(alist(
 	set waitfor = FALSE
 
 	var/image/holder = hud_list[HUNTER_CLAN]
+
+	if(faction == FACTION_MILITARY_CASTE)
+		var/is_enforcer = job == JOB_MCASTE_ENFORCER
+		var/whitelisted = client?.check_whitelist_status(WHITELIST_YAUTJA)
+		holder.icon_state = is_enforcer ? (whitelisted ? "enforcerhud_wl" : "enforcerhud") : (whitelisted ? "soldierhud_wl" : "soldierhud")
+		holder.color = null
+		return
 
 	holder.icon_state = "predhud"
 

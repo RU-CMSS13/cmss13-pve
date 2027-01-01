@@ -1,13 +1,4 @@
 //MAP CONVERTED BY dmm2tgm.py THIS HEADER COMMENT PREVENTS RECONVERSION, DO NOT REMOVE
-"aaa" = (
-/obj/effect/decal/cleanable/dirt{
-	layer = 2.52
-	},
-/obj/structure/machinery/landinglight/ds1{
-	dir = 8
-	},
-/turf/open/floor/almayer/plate,
-/area/golden_arrow/hangar)
 "aab" = (
 /obj/structure/machinery/light/double/blue{
 	light_color = "#dae2ff";
@@ -15,20 +6,6 @@
 	},
 /turf/open/floor/almayer/dark_sterile,
 /area/golden_arrow/cryo_cells)
-"aac" = (
-/obj/effect/decal/cleanable/dirt{
-	layer = 2.52
-	},
-/obj/structure/cable/heavyduty{
-	icon_state = "1-4-8"
-	},
-/obj/structure/pipes/standard/manifold/hidden/supply,
-/obj/structure/disposalpipe/segment{
-	dir = 8;
-	icon_state = "pipe-c"
-	},
-/turf/open/floor/plating/plating_catwalk,
-/area/golden_arrow/platoonprep)
 "aad" = (
 /obj/structure/machinery/door/poddoor/almayer/locked{
 	name = "\improper Cargo Elevator Blast Door";
@@ -94,15 +71,6 @@
 /obj/structure/machinery/vending/cigarette/wy,
 /turf/open/floor/almayer/test_floor4,
 /area/golden_arrow/hangar)
-"aam" = (
-/obj/structure/closet/secure_closet/marine_personal/platoon_leader{
-	pixel_x = -7
-	},
-/obj/structure/closet/secure_closet/marine_personal/corpsman{
-	pixel_x = 8
-	},
-/turf/open/floor/almayer/plate,
-/area/golden_arrow/cryo_cells)
 "aan" = (
 /obj/effect/decal/cleanable/dirt{
 	layer = 2.52
@@ -165,17 +133,6 @@
 	},
 /turf/open/floor/almayer/dark_sterile,
 /area/golden_arrow/cryo_cells)
-"aar" = (
-/obj/structure/closet/secure_closet/marine_personal/smartgunner{
-	pixel_x = 8;
-	pixel_y = 0
-	},
-/obj/structure/closet/secure_closet/marine_personal/squad_leader{
-	pixel_x = -7;
-	pixel_y = 0
-	},
-/turf/open/floor/almayer/plate,
-/area/golden_arrow/cryo_cells)
 "aas" = (
 /obj/effect/decal/warning_stripes{
 	icon_state = "N";
@@ -235,15 +192,6 @@
 	dir = 4
 	},
 /turf/open/floor/almayer/edge/smooth/east,
-/area/golden_arrow/cryo_cells)
-"aay" = (
-/obj/effect/decal/cleanable/dirt{
-	layer = 2.52
-	},
-/obj/structure/machinery/camera/autoname/golden_arrow{
-	dir = 4
-	},
-/turf/open/floor/almayer/edge/smooth/endcap_left/west,
 /area/golden_arrow/cryo_cells)
 "aaz" = (
 /obj/structure/cable/heavyduty{
@@ -634,30 +582,6 @@
 	},
 /turf/open/floor/almayer/edge/smooth/west,
 /area/golden_arrow/platoonprep)
-"abn" = (
-/obj/effect/decal/cleanable/dirt{
-	layer = 2.52
-	},
-/obj/structure/pipes/standard/simple/hidden/supply{
-	dir = 8
-	},
-/obj/structure/cable/heavyduty{
-	icon_state = "4-8"
-	},
-/obj/structure/disposalpipe/segment{
-	dir = 4
-	},
-/turf/open/floor/plating/plating_catwalk,
-/area/golden_arrow/platoonprep)
-"abo" = (
-/obj/effect/decal/cleanable/dirt{
-	layer = 2.52
-	},
-/obj/structure/machinery/landinglight/ds1/delaythree{
-	dir = 8
-	},
-/turf/open/floor/almayer/plate,
-/area/golden_arrow/hangar)
 "abp" = (
 /obj/structure/prop/invuln/lattice_prop{
 	icon_state = "lattice3";
@@ -823,22 +747,6 @@
 "abK" = (
 /turf/open/floor/almayer/edge/smooth/corner/west,
 /area/golden_arrow/hangar)
-"abL" = (
-/obj/effect/decal/cleanable/dirt{
-	layer = 2.52
-	},
-/obj/structure/pipes/standard/simple/hidden/supply{
-	dir = 8
-	},
-/obj/structure/cable/heavyduty{
-	icon_state = "4-8"
-	},
-/obj/effect/decal/cleanable/blood/oil,
-/obj/structure/disposalpipe/segment{
-	dir = 4
-	},
-/turf/open/floor/plating/plating_catwalk,
-/area/golden_arrow/platoonprep)
 "abM" = (
 /obj/structure/machinery/door/poddoor/almayer{
 	dir = 4;
@@ -893,10 +801,6 @@
 	},
 /turf/open/floor/almayer/mono,
 /area/golden_arrow/motor_pool)
-"abT" = (
-/obj/structure/machinery/landinglight/ds1/delaytwo,
-/turf/open/floor/almayer/plate,
-/area/golden_arrow/hangar)
 "abU" = (
 /obj/structure/machinery/power/apc/almayer/east,
 /obj/structure/cable{
@@ -918,12 +822,6 @@
 	},
 /turf/open/floor/almayer/plate,
 /area/golden_arrow/cryo_cells)
-"abX" = (
-/obj/effect/decal/siding{
-	icon_state = "siding9"
-	},
-/turf/open/floor/plating,
-/area/golden_arrow/hangar)
 "abY" = (
 /obj/structure/pipes/standard/simple/hidden/supply{
 	dir = 8
@@ -1676,17 +1574,6 @@
 /obj/structure/disposalpipe/segment,
 /turf/open/floor/plating/plating_catwalk,
 /area/golden_arrow/platoonprep)
-"adC" = (
-/obj/effect/decal/cleanable/dirt{
-	layer = 2.52
-	},
-/obj/structure/closet/secure_closet/smartgunner{
-	req_access_txt = "14;39";
-	req_one_access = list();
-	name = "squad one smartgunner locker"
-	},
-/turf/open/floor/almayer/plate,
-/area/golden_arrow/platoonprep)
 "adD" = (
 /obj/structure/pipes/standard/simple/hidden/supply,
 /obj/structure/machinery/door/poddoor/almayer/locked{
@@ -1884,12 +1771,6 @@
 	},
 /turf/open/floor/almayer/edge/smooth/west,
 /area/golden_arrow/hangar)
-"aeb" = (
-/obj/effect/landmark/nightmare{
-	insert_tag = "briefing"
-	},
-/turf/closed/wall/almayer/outer,
-/area/golden_arrow/prep_hallway)
 "aec" = (
 /obj/effect/decal/cleanable/dirt{
 	layer = 2.52
@@ -2373,13 +2254,6 @@
 	},
 /turf/open/floor/almayer/plate,
 /area/golden_arrow/engineering)
-"afy" = (
-/obj/structure/machinery/light/double/blue/golden_arrow{
-	dir = 1;
-	light_power = 0.7
-	},
-/turf/open/floor/almayer/edge/smooth,
-/area/golden_arrow/cryo_cells)
 "afz" = (
 /turf/open/floor/almayer,
 /area/golden_arrow/supply)
@@ -2544,11 +2418,6 @@
 	pixel_y = 1
 	},
 /turf/closed/wall/almayer,
-/area/golden_arrow/platoonarmory)
-"aga" = (
-/obj/structure/surface/table/reinforced/almayer_B,
-/obj/effect/landmark/personal_weapon,
-/turf/open/floor/almayer/mono,
 /area/golden_arrow/platoonarmory)
 "agb" = (
 /obj/structure/machinery/telecomms/relay/preset/tower,
@@ -2855,12 +2724,6 @@
 /obj/item/storage/box/pdt_kit/advanced,
 /turf/open/floor/almayer/plate,
 /area/golden_arrow/platoonprep)
-"ahb" = (
-/obj/structure/machinery/landinglight/ds1{
-	dir = 4
-	},
-/turf/open/floor/almayer/plate,
-/area/golden_arrow/hangar)
 "ahc" = (
 /obj/structure/machinery/landinglight/ds1{
 	dir = 1
@@ -2951,15 +2814,6 @@
 	},
 /turf/open/floor/almayer/edge/smooth,
 /area/golden_arrow/supply)
-"ahp" = (
-/obj/effect/decal/cleanable/dirt{
-	layer = 2.52
-	},
-/obj/effect/decal/siding{
-	icon_state = "siding2"
-	},
-/turf/open/floor/plating,
-/area/golden_arrow/hangar)
 "aht" = (
 /obj/structure/bed/chair/comfy,
 /obj/effect/decal/cleanable/dirt{
@@ -3277,21 +3131,6 @@
 	},
 /turf/open/floor/almayer/test_floor4,
 /area/golden_arrow/hangar)
-"aiz" = (
-/obj/structure/largecrate/supply/ammo/m41amk1{
-	layer = 3.1;
-	pixel_y = -1
-	},
-/obj/structure/largecrate/supply/ammo/m41amk1{
-	pixel_y = 10;
-	layer = 3.2;
-	pixel_x = -2
-	},
-/obj/effect/decal/cleanable/dirt{
-	layer = 2.52
-	},
-/turf/open/floor/almayer,
-/area/golden_arrow/supply)
 "aiB" = (
 /obj/effect/decal/cleanable/dirt{
 	layer = 2.52
@@ -3433,16 +3272,6 @@
 	},
 /turf/open/floor/almayer/test_floor4,
 /area/golden_arrow/supply)
-"aiY" = (
-/obj/structure/machinery/landinglight/ds1{
-	dir = 8
-	},
-/obj/structure/machinery/floodlight/landing/floor{
-	color = "#dae2ff";
-	light_color = "#dae2ff"
-	},
-/turf/open/floor/almayer/plate,
-/area/golden_arrow/hangar)
 "ajb" = (
 /obj/structure/pipes/standard/manifold/hidden/supply{
 	dir = 8
@@ -3669,20 +3498,6 @@
 	},
 /turf/open/floor/almayer/edge/smooth/east,
 /area/golden_arrow/supply)
-"ajR" = (
-/obj/effect/decal/cleanable/dirt{
-	layer = 2.52
-	},
-/obj/effect/decal/cleanable/dirt{
-	layer = 2.52
-	},
-/obj/structure/prop/invuln/overhead_pipe{
-	icon = 'icons/obj/structures/props/almayer_props.dmi';
-	icon_state = "wallpipe_2";
-	pixel_y = -1
-	},
-/turf/open/floor/almayer/mono,
-/area/golden_arrow/cryo_cells)
 "ajU" = (
 /obj/effect/decal/warning_stripes{
 	icon_state = "W";
@@ -3731,13 +3546,6 @@
 	},
 /turf/open/floor/almayer/edge/smooth/corner,
 /area/golden_arrow/hangar)
-"akg" = (
-/obj/structure/machinery/door/poddoor/almayer/locked{
-	name = "\improper Hangar Lockdown Blast Door";
-	dir = 4
-	},
-/turf/open/floor/almayer/test_floor4,
-/area/golden_arrow/supply)
 "akk" = (
 /obj/item/paper{
 	icon_state = "paper_words";
@@ -3799,22 +3607,6 @@
 	},
 /turf/open/floor/almayer,
 /area/golden_arrow/hangar)
-"akv" = (
-/obj/structure/pipes/standard/simple/hidden/supply{
-	dir = 6
-	},
-/obj/structure/cable/heavyduty{
-	icon_state = "2-4"
-	},
-/obj/effect/decal/cleanable/dirt{
-	layer = 2.52
-	},
-/obj/structure/disposalpipe/segment{
-	dir = 4;
-	icon_state = "pipe-c"
-	},
-/turf/open/floor/plating/plating_catwalk,
-/area/golden_arrow/platoonprep)
 "akx" = (
 /obj/effect/decal/cleanable/dirt{
 	layer = 2.52
@@ -3987,15 +3779,6 @@
 	},
 /turf/open/floor/almayer/edge/smooth/east,
 /area/golden_arrow/hangar)
-"alc" = (
-/obj/structure/closet/secure_closet/marine_personal/corpsman{
-	pixel_x = 8
-	},
-/obj/structure/closet/secure_closet/marine_personal/platoon_leader{
-	pixel_x = -7
-	},
-/turf/open/floor/almayer/plate,
-/area/golden_arrow/cryo_cells)
 "alf" = (
 /obj/structure/machinery/alarm/almayer{
 	dir = 1
@@ -4053,22 +3836,6 @@
 	},
 /turf/open/floor/almayer,
 /area/golden_arrow/lower_cargo)
-"als" = (
-/obj/structure/surface/table/almayer,
-/obj/item/prop/almayer/comp_open{
-	pixel_y = 9;
-	pixel_x = -12
-	},
-/obj/item/reagent_container/food/drinks/cans/souto/diet{
-	pixel_x = 8;
-	pixel_y = 11
-	},
-/obj/item/trash/chips{
-	layer = 2.7;
-	pixel_y = -9
-	},
-/turf/open/floor/almayer/plate,
-/area/golden_arrow/hangar)
 "alt" = (
 /obj/item/storage/toolbox/mechanical{
 	pixel_y = -6;
@@ -4133,14 +3900,6 @@
 	},
 /turf/open/floor/almayer,
 /area/golden_arrow/shared_office)
-"alI" = (
-/obj/structure/surface/table/almayer,
-/obj/item/weapon/straight_razor{
-	pixel_x = -5;
-	pixel_y = -5
-	},
-/turf/open/floor/almayer/edge/smooth/southwest,
-/area/golden_arrow/platoon_commander_rooms)
 "alK" = (
 /obj/effect/decal/cleanable/dirt{
 	layer = 2.52
@@ -4268,13 +4027,6 @@
 	},
 /turf/open/floor/almayer/edge/smooth,
 /area/golden_arrow/motor_pool)
-"ame" = (
-/obj/effect/decal/cleanable/dirt{
-	layer = 2.52
-	},
-/obj/structure/machinery/landinglight/ds1/delayone,
-/turf/open/floor/almayer/plate,
-/area/golden_arrow/hangar)
 "amf" = (
 /obj/effect/decal/warning_stripes{
 	icon_state = "S";
@@ -4413,20 +4165,6 @@
 	},
 /turf/open/floor/almayer/mono,
 /area/golden_arrow/briefing)
-"amC" = (
-/obj/effect/decal/cleanable/dirt{
-	layer = 2.52
-	},
-/obj/structure/sign/poster{
-	desc = "This poster features Audrey Rainwater standing in a jacuzzi. She was the July 2182 centerfold in Playboy Magazine. Don't ask how you know that.";
-	icon_state = "poster16";
-	layer = 3.3;
-	name = "'Miss July' Pinup";
-	pixel_y = 29;
-	serial_number = 16
-	},
-/turf/open/floor/almayer/mono,
-/area/golden_arrow/cryo_cells)
 "amF" = (
 /obj/item/tool/mop{
 	pixel_x = -1;
@@ -4493,16 +4231,6 @@
 	},
 /turf/open/floor/almayer/edge/smooth/corner/west,
 /area/golden_arrow/lower_cargo)
-"amQ" = (
-/obj/structure/machinery/landinglight/ds1/delayone{
-	dir = 1
-	},
-/obj/structure/machinery/floodlight/landing/floor{
-	color = "#dae2ff";
-	light_color = "#dae2ff"
-	},
-/turf/open/floor/almayer/plate,
-/area/golden_arrow/hangar)
 "amS" = (
 /obj/structure/pipes/standard/simple/hidden/supply{
 	dir = 8
@@ -4523,12 +4251,6 @@
 	},
 /turf/open/floor/plating/plating_catwalk,
 /area/golden_arrow/dorms)
-"amU" = (
-/obj/effect/decal/siding{
-	icon_state = "siding5"
-	},
-/turf/open/floor/plating,
-/area/golden_arrow/hangar)
 "amW" = (
 /obj/effect/decal/warning_stripes{
 	icon_state = "SW-out";
@@ -4715,12 +4437,6 @@
 	},
 /turf/open/floor/plating,
 /area/golden_arrow/hangar)
-"anx" = (
-/obj/structure/machinery/landinglight/ds1/delaytwo{
-	dir = 1
-	},
-/turf/open/floor/almayer/plate,
-/area/golden_arrow/hangar)
 "anz" = (
 /obj/effect/decal/cleanable/dirt{
 	layer = 2.52
@@ -4801,24 +4517,6 @@
 	},
 /turf/open/floor/almayer/sterile_green_side/southeast,
 /area/golden_arrow/medical)
-"anN" = (
-/obj/effect/decal/cleanable/dirt{
-	layer = 2.52
-	},
-/obj/structure/machinery/prop{
-	density = 1;
-	icon_state = "pipe_d";
-	name = "refueling pump";
-	desc = "A pump used for refueling the dropship.";
-	pixel_x = -4;
-	pixel_y = -5;
-	layer = 2.7
-	},
-/obj/effect/decal/siding{
-	icon_state = "siding2"
-	},
-/turf/open/floor/plating,
-/area/golden_arrow/hangar)
 "anQ" = (
 /obj/structure/cable/heavyduty{
 	icon_state = "4-8"
@@ -4915,10 +4613,6 @@
 "aog" = (
 /turf/closed/wall/almayer,
 /area/golden_arrow/cryo_cells)
-"aoj" = (
-/obj/structure/bed/chair/comfy/bench/mid/east,
-/turf/open/floor/almayer/plate,
-/area/golden_arrow/platoonprep)
 "aok" = (
 /obj/effect/decal/cleanable/dirt{
 	layer = 2.52
@@ -5026,13 +4720,6 @@
 /obj/structure/pipes/standard/simple/hidden/supply,
 /turf/open/floor/almayer,
 /area/golden_arrow/engineering)
-"aox" = (
-/obj/effect/decal/cleanable/dirt{
-	layer = 2.52
-	},
-/obj/structure/machinery/landinglight/ds1/delaythree,
-/turf/open/floor/almayer/plate,
-/area/golden_arrow/hangar)
 "aoz" = (
 /obj/structure/machinery/camera/autoname/golden_arrow{
 	dir = 8;
@@ -5282,9 +4969,6 @@
 	},
 /turf/open/floor/almayer/plate,
 /area/golden_arrow/cryo_cells)
-"apA" = (
-/turf/open/floor/almayer/edge/smooth/corner/east,
-/area/golden_arrow/cryo_cells)
 "apD" = (
 /obj/effect/decal/warning_stripes{
 	icon_state = "E";
@@ -5426,20 +5110,6 @@
 	},
 /turf/open/floor/almayer/edge/smooth/corner/east,
 /area/golden_arrow/supply)
-"aqb" = (
-/obj/effect/decal/cleanable/dirt{
-	layer = 2.52
-	},
-/obj/structure/machinery/light/small/blue/golden_arrow{
-	dir = 4;
-	light_power = 0.5;
-	pixel_y = 10
-	},
-/obj/structure/pipes/vents/scrubber{
-	dir = 8
-	},
-/turf/open/floor/almayer/edge/east,
-/area/golden_arrow/platoonarmory)
 "aqd" = (
 /turf/open/floor/almayer/edge/smooth/endcap_left/east,
 /area/golden_arrow/cryo_cells)
@@ -5695,15 +5365,6 @@
 	layer = 2.52
 	},
 /turf/open/floor/almayer/edge/smooth/corner,
-/area/golden_arrow/hangar)
-"aqT" = (
-/obj/effect/decal/cleanable/dirt{
-	layer = 2.52
-	},
-/obj/structure/machinery/landinglight/ds1/delayone{
-	dir = 8
-	},
-/turf/open/floor/almayer/plate,
 /area/golden_arrow/hangar)
 "aqU" = (
 /obj/structure/sign/safety/bulkhead_door{
@@ -6069,15 +5730,6 @@
 /obj/structure/disposalpipe/segment,
 /turf/open/floor/almayer,
 /area/golden_arrow/prep_hallway)
-"asd" = (
-/obj/effect/decal/cleanable/dirt{
-	layer = 2.52
-	},
-/obj/structure/machinery/light/double/blue/golden_arrow{
-	light_power = 0.7
-	},
-/turf/open/floor/almayer/edge/smooth/north,
-/area/golden_arrow/cryo_cells)
 "ase" = (
 /obj/structure/pipes/vents/scrubber{
 	dir = 4
@@ -6836,12 +6488,6 @@
 /obj/structure/pipes/standard/simple/hidden/supply,
 /turf/open/floor/almayer/edge/smooth/north,
 /area/golden_arrow/hangar)
-"ave" = (
-/obj/effect/decal/cleanable/dirt{
-	layer = 2.52
-	},
-/turf/open/floor/almayer/mono,
-/area/golden_arrow/cryo_cells)
 "avh" = (
 /obj/structure/cable/heavyduty{
 	icon_state = "2-8"
@@ -6913,14 +6559,6 @@
 	},
 /turf/open/floor/almayer/plate,
 /area/golden_arrow/lower_cargo)
-"avE" = (
-/obj/structure/pipes/standard/simple/hidden/supply,
-/obj/structure/cable/heavyduty{
-	icon_state = "1-2"
-	},
-/obj/structure/disposalpipe/segment,
-/turf/open/floor/almayer,
-/area/golden_arrow/cryo_cells)
 "avH" = (
 /obj/structure/surface/rack{
 	pixel_y = 19
@@ -6959,16 +6597,6 @@
 	},
 /turf/open/floor/almayer/dark_sterile,
 /area/golden_arrow/medical)
-"avL" = (
-/obj/structure/machinery/landinglight/ds1{
-	dir = 4
-	},
-/obj/structure/machinery/floodlight/landing/floor{
-	color = "#dae2ff";
-	light_color = "#dae2ff"
-	},
-/turf/open/floor/almayer/plate,
-/area/golden_arrow/hangar)
 "avM" = (
 /obj/effect/decal/cleanable/dirt{
 	layer = 2.52
@@ -7040,15 +6668,6 @@
 	},
 /turf/open/floor/almayer/edge/smooth/north,
 /area/golden_arrow/lower_cargo)
-"awb" = (
-/obj/effect/decal/cleanable/dirt{
-	layer = 2.52
-	},
-/obj/effect/decal/siding{
-	icon_state = "siding8"
-	},
-/turf/open/floor/plating,
-/area/golden_arrow/hangar)
 "awc" = (
 /obj/structure/surface/table/almayer,
 /turf/open/floor/plating/plating_catwalk,
@@ -7127,18 +6746,6 @@
 	},
 /turf/open/floor/almayer/edge/smooth/north,
 /area/golden_arrow/lower_cargo)
-"aww" = (
-/obj/structure/pipes/standard/simple/hidden/supply{
-	dir = 8
-	},
-/obj/structure/cable/heavyduty{
-	icon_state = "4-8"
-	},
-/obj/structure/disposalpipe/segment{
-	dir = 8
-	},
-/turf/open/floor/plating/plating_catwalk,
-/area/golden_arrow/platoonprep)
 "awx" = (
 /obj/effect/decal/warning_stripes{
 	icon_state = "SW-out"
@@ -7208,17 +6815,6 @@
 "awL" = (
 /turf/closed/wall/almayer/outer,
 /area/golden_arrow/briefing)
-"awM" = (
-/obj/effect/decal/cleanable/dirt{
-	layer = 2.52
-	},
-/obj/structure/surface/table/almayer,
-/obj/item/attachable/scope/pve{
-	pixel_x = 3;
-	pixel_y = -1
-	},
-/turf/open/floor/almayer/plate,
-/area/golden_arrow/platoonprep)
 "awN" = (
 /obj/structure/machinery/door/poddoor/almayer/locked{
 	name = "\improper Hangar Lockdown Blast Door";
@@ -7274,15 +6870,6 @@
 	name = "\improper Hangar Lockdown Blast Door"
 	},
 /turf/open/floor/almayer/test_floor4,
-/area/golden_arrow/hangar)
-"axb" = (
-/obj/effect/decal/cleanable/dirt{
-	layer = 2.52
-	},
-/obj/structure/machinery/landinglight/ds1/delaytwo{
-	dir = 4
-	},
-/turf/open/floor/almayer/plate,
 /area/golden_arrow/hangar)
 "axd" = (
 /obj/effect/decal/warning_stripes{
@@ -7514,15 +7101,6 @@
 	},
 /turf/open/floor/almayer/black/east,
 /area/golden_arrow/vehicle_shuttle/upper)
-"axD" = (
-/obj/effect/decal/cleanable/dirt{
-	layer = 2.52
-	},
-/obj/structure/machinery/landinglight/ds1/delayone{
-	dir = 4
-	},
-/turf/open/floor/almayer/plate,
-/area/golden_arrow/hangar)
 "axE" = (
 /obj/structure/pipes/standard/simple/hidden/supply,
 /obj/effect/decal/cleanable/dirt{
@@ -8153,15 +7731,6 @@
 	},
 /turf/open/floor/plating/plating_catwalk,
 /area/golden_arrow/platoon_commander_rooms)
-"azl" = (
-/obj/effect/decal/cleanable/dirt{
-	layer = 2.52
-	},
-/obj/structure/machinery/landinglight/ds1{
-	dir = 4
-	},
-/turf/open/floor/almayer/plate,
-/area/golden_arrow/hangar)
 "azn" = (
 /obj/structure/prop/invuln/overhead{
 	dir = 10;
@@ -8274,13 +7843,6 @@
 /obj/structure/window/framed/almayer,
 /turf/open/floor/plating,
 /area/golden_arrow/cryo_cells)
-"azz" = (
-/obj/structure/surface/table/almayer,
-/obj/item/prop/almayer/flight_recorder{
-	pixel_y = 3
-	},
-/turf/open/floor/almayer/plate,
-/area/golden_arrow/hangar)
 "azA" = (
 /obj/structure/platform_decoration,
 /obj/effect/decal/cleanable/dirt{
@@ -8357,15 +7919,6 @@
 	icon_state = "1-2"
 	},
 /turf/open/floor/plating/plating_catwalk,
-/area/golden_arrow/hangar)
-"azO" = (
-/obj/effect/decal/cleanable/dirt{
-	layer = 2.52
-	},
-/obj/structure/machinery/landinglight/ds1/delaythree{
-	dir = 4
-	},
-/turf/open/floor/almayer/plate,
 /area/golden_arrow/hangar)
 "azQ" = (
 /obj/structure/bed/chair{
@@ -8693,21 +8246,6 @@
 	},
 /turf/open/floor/almayer/edge/north,
 /area/golden_arrow/dorms)
-"aAI" = (
-/obj/structure/closet/secure_closet/marine_personal/squad_leader{
-	pixel_x = -7
-	},
-/obj/structure/closet/secure_closet/marine_personal/smartgunner{
-	pixel_x = 8
-	},
-/turf/open/floor/almayer/plate,
-/area/golden_arrow/cryo_cells)
-"aAJ" = (
-/obj/structure/machinery/landinglight/ds1{
-	dir = 8
-	},
-/turf/open/floor/almayer/plate,
-/area/golden_arrow/hangar)
 "aAK" = (
 /obj/structure/machinery/cryopod/big{
 	layer = 3.1;
@@ -8842,14 +8380,6 @@
 /area/golden_arrow/motor_pool)
 "aBg" = (
 /turf/open/floor/almayer/cargo_arrow/north,
-/area/golden_arrow/hangar)
-"aBi" = (
-/obj/structure/machinery/landinglight/ds1,
-/obj/structure/machinery/floodlight/landing/floor{
-	color = "#dae2ff";
-	light_color = "#dae2ff"
-	},
-/turf/open/floor/almayer/plate,
 /area/golden_arrow/hangar)
 "aBj" = (
 /obj/structure/pipes/vents/pump{
@@ -9016,19 +8546,6 @@
 /obj/structure/machinery/light/small/red,
 /turf/open/floor/almayer,
 /area/golden_arrow/lower_cargo)
-"aBK" = (
-/obj/effect/decal/cleanable/dirt{
-	layer = 2.52
-	},
-/obj/structure/machinery/landinglight/ds1/delayone{
-	dir = 4
-	},
-/obj/structure/machinery/floodlight/landing/floor{
-	color = "#dae2ff";
-	light_color = "#dae2ff"
-	},
-/turf/open/floor/almayer/plate,
-/area/golden_arrow/hangar)
 "aBL" = (
 /obj/structure/machinery/door/poddoor/almayer/locked{
 	dir = 2;
@@ -9051,13 +8568,6 @@
 	},
 /turf/open/floor/almayer/black/east,
 /area/golden_arrow/vehicle_shuttle/upper)
-"aBN" = (
-/obj/structure/machinery/door/poddoor/almayer/locked{
-	dir = 2;
-	name = "\improper Hangar Lockdown Blast Door"
-	},
-/turf/open/floor/almayer,
-/area/golden_arrow/prep_hallway)
 "aBO" = (
 /obj/effect/decal/cleanable/dirt{
 	layer = 2.52
@@ -9150,12 +8660,6 @@
 	},
 /turf/open/floor/almayer/mono,
 /area/golden_arrow/motor_pool)
-"aCh" = (
-/obj/effect/decal/siding{
-	icon_state = "siding4"
-	},
-/turf/open/floor/plating,
-/area/golden_arrow/hangar)
 "aCi" = (
 /obj/effect/decal/warning_stripes{
 	icon_state = "N";
@@ -9200,19 +8704,6 @@
 	icon_state = "4-8"
 	},
 /turf/open/floor/plating/plating_catwalk,
-/area/golden_arrow/hangar)
-"aCr" = (
-/obj/item/stack/catwalk{
-	pixel_x = 4
-	},
-/obj/item/stack/catwalk{
-	pixel_x = -3;
-	pixel_y = 6
-	},
-/obj/structure/machinery/landinglight/ds1{
-	dir = 8
-	},
-/turf/open/floor/almayer/plate,
 /area/golden_arrow/hangar)
 "aCs" = (
 /obj/structure/machinery/gear{
@@ -9754,15 +9245,6 @@
 	},
 /turf/open/floor/almayer/edge,
 /area/golden_arrow/prep_hallway)
-"aEe" = (
-/obj/structure/closet/secure_closet/marine_personal/smartgunner{
-	pixel_x = -7
-	},
-/obj/structure/closet/secure_closet/marine_personal/squad_leader{
-	pixel_x = 8
-	},
-/turf/open/floor/almayer/plate,
-/area/golden_arrow/cryo_cells)
 "aEf" = (
 /turf/open/floor/almayer/cargo,
 /area/golden_arrow/hangar)
@@ -9812,12 +9294,6 @@
 "aEo" = (
 /turf/closed/wall/almayer,
 /area/golden_arrow/briefing)
-"aEp" = (
-/obj/effect/decal/siding{
-	icon_state = "siding10"
-	},
-/turf/open/floor/plating,
-/area/golden_arrow/hangar)
 "aEq" = (
 /obj/structure/platform,
 /obj/structure/cable/heavyduty{
@@ -9930,10 +9406,6 @@
 /area/golden_arrow/briefing)
 "aEC" = (
 /turf/open/floor/almayer/edge/smooth,
-/area/golden_arrow/hangar)
-"aED" = (
-/obj/docking_port/stationary/marine_dropship/golden_arrow_hangar,
-/turf/open/floor/plating,
 /area/golden_arrow/hangar)
 "aEE" = (
 /obj/effect/decal/warning_stripes{
@@ -10097,13 +9569,6 @@
 	},
 /turf/open/floor/almayer/edge/smooth/east,
 /area/golden_arrow/platoonprep)
-"aFo" = (
-/obj/structure/closet/secure_closet/marine_personal/platoon_commander{
-	pixel_x = -7;
-	pixel_y = 0
-	},
-/turf/open/floor/almayer/plate,
-/area/golden_arrow/cryo_cells)
 "aFr" = (
 /obj/effect/decal/warning_stripes{
 	icon_state = "cargo_arrow";
@@ -10376,30 +9841,6 @@
 	},
 /turf/open/floor/almayer/test_floor4,
 /area/golden_arrow/hangar)
-"aGl" = (
-/obj/effect/decal/cleanable/dirt{
-	layer = 2.52
-	},
-/obj/structure/prop/invuln/overhead_pipe{
-	icon = 'icons/obj/structures/props/almayer_props.dmi';
-	icon_state = "wallpipe_2";
-	pixel_y = -1
-	},
-/obj/structure/prop/invuln/overhead_pipe{
-	icon = 'icons/obj/structures/props/almayer_props.dmi';
-	icon_state = "wallpipe_3";
-	pixel_y = 22
-	},
-/turf/open/floor/almayer/mono,
-/area/golden_arrow/cryo_cells)
-"aGm" = (
-/obj/structure/surface/table/reinforced/almayer_B,
-/obj/item/storage/box/guncase/heavy/m49a_pve{
-	pixel_y = 10
-	},
-/obj/item/storage/box/guncase/heavy/hpr,
-/turf/open/floor/almayer,
-/area/golden_arrow/platoonarmory)
 "aGo" = (
 /obj/structure/pipes/standard/simple/hidden/supply{
 	dir = 8
@@ -10528,12 +9969,6 @@
 	id = "cargobay2"
 	},
 /turf/open/floor/almayer/test_floor4,
-/area/golden_arrow/hangar)
-"aGF" = (
-/obj/structure/machinery/landinglight/ds1/delaythree{
-	dir = 4
-	},
-/turf/open/floor/almayer/plate,
 /area/golden_arrow/hangar)
 "aGJ" = (
 /obj/structure/machinery/door/poddoor/almayer{
@@ -11352,35 +10787,6 @@
 	},
 /turf/open/floor/almayer/edge/smooth/west,
 /area/golden_arrow/hangar)
-"aJw" = (
-/obj/effect/decal/cleanable/dirt{
-	layer = 2.52
-	},
-/obj/structure/surface/table/almayer,
-/obj/item/ammo_box/magazine/mk1{
-	layer = 3.1;
-	pixel_y = 13;
-	pixel_x = 3
-	},
-/obj/item/facepaint/sunscreen_stick{
-	pixel_y = 2;
-	pixel_x = -2;
-	layer = 3.2
-	},
-/obj/structure/sign/poster{
-	desc = "YOU ALWAYS KNOW A WORKING JOE. YOU ALWAYS KNOW A WORKING JOE. YOU ALWAYS KNOW A WORKING JOE. YOU ALWAYS KNOW A WORKING JOE. YOU ALWAYS KNOW A WORKING JOE.";
-	icon_state = "poster11";
-	name = "YOU ALWAYS KNOW A WORKING JOE.";
-	pixel_x = 24;
-	serial_number = 11
-	},
-/obj/structure/machinery/power/apc/almayer/north,
-/obj/structure/cable{
-	icon_state = "0-8";
-	layer = 2.36
-	},
-/turf/open/floor/almayer/plate,
-/area/golden_arrow/platoonprep)
 "aJz" = (
 /turf/open/floor/almayer,
 /area/golden_arrow/briefing)
@@ -11468,16 +10874,6 @@
 	layer = 2.52
 	},
 /turf/open/floor/almayer/edge/east,
-/area/golden_arrow/platoonarmory)
-"aJY" = (
-/obj/item/reagent_container/food/drinks/coffeecup/wy{
-	desc = "A matte gray coffee mug bearing the Weyland-Yutani logo on its front. Looks like someone spat in it.";
-	name = "dip cup";
-	pixel_x = -5;
-	pixel_y = 18
-	},
-/obj/structure/gun_rack/m41/unloaded,
-/turf/open/floor/almayer,
 /area/golden_arrow/platoonarmory)
 "aJZ" = (
 /obj/effect/decal/warning_stripes{
@@ -11610,21 +11006,6 @@
 	},
 /turf/open/floor/almayer/plate,
 /area/golden_arrow/hangar)
-"aKw" = (
-/obj/effect/decal/warning_stripes{
-	icon_state = "E";
-	pixel_x = 1
-	},
-/obj/structure/cable{
-	icon_state = "0-8";
-	layer = 2.36
-	},
-/obj/structure/machinery/light/small/blue/golden_arrow{
-	light_power = 0.5;
-	dir = 1
-	},
-/turf/open/floor/almayer/edge/north,
-/area/golden_arrow/platoonarmory)
 "aKx" = (
 /obj/structure/pipes/vents/pump,
 /obj/effect/decal/cleanable/dirt{
@@ -11748,13 +11129,6 @@
 	},
 /turf/open/floor/almayer/edge/west,
 /area/golden_arrow/lower_cargo)
-"aLb" = (
-/obj/structure/machinery/light/double/blue/golden_arrow{
-	dir = 8;
-	light_power = 0.7
-	},
-/turf/open/floor/almayer/edge/smooth/west,
-/area/golden_arrow/cryo_cells)
 "aLd" = (
 /obj/structure/bed/chair{
 	dir = 1
@@ -11785,27 +11159,6 @@
 	},
 /turf/open/floor/almayer/cargo,
 /area/golden_arrow/hangar)
-"aLk" = (
-/obj/effect/decal/cleanable/dirt{
-	layer = 2.52
-	},
-/turf/open/floor/almayer/edge/west,
-/area/golden_arrow/platoonarmory)
-"aLm" = (
-/obj/effect/decal/siding{
-	icon_state = "siding2"
-	},
-/turf/open/floor/plating,
-/area/golden_arrow/hangar)
-"aLp" = (
-/obj/effect/decal/cleanable/dirt{
-	layer = 2.52
-	},
-/obj/structure/pipes/vents/pump{
-	dir = 4
-	},
-/turf/open/floor/almayer/edge/west,
-/area/golden_arrow/platoonarmory)
 "aLs" = (
 /obj/structure/platform{
 	dir = 1
@@ -12051,10 +11404,6 @@
 /obj/structure/disposalpipe/junction,
 /turf/open/floor/almayer,
 /area/golden_arrow/dorms)
-"aMi" = (
-/obj/structure/machinery/landinglight/ds1,
-/turf/open/floor/almayer/plate,
-/area/golden_arrow/hangar)
 "aMl" = (
 /obj/structure/pipes/standard/manifold/hidden/supply,
 /obj/structure/cable/heavyduty{
@@ -12446,15 +11795,6 @@
 /obj/structure/disposalpipe/segment,
 /turf/open/floor/almayer/edge/smooth/north,
 /area/golden_arrow/hangar)
-"aNN" = (
-/obj/effect/decal/cleanable/dirt{
-	layer = 2.52
-	},
-/obj/structure/machinery/landinglight/ds1/delaytwo{
-	dir = 8
-	},
-/turf/open/floor/almayer/plate,
-/area/golden_arrow/hangar)
 "aNO" = (
 /obj/effect/decal/warning_stripes{
 	icon_state = "E";
@@ -12511,13 +11851,6 @@
 	},
 /turf/open/floor/almayer/mono,
 /area/golden_arrow/cryo_cells)
-"aNV" = (
-/obj/effect/decal/cleanable/dirt{
-	layer = 2.52
-	},
-/obj/structure/machinery/landinglight/ds1,
-/turf/open/floor/almayer/plate,
-/area/golden_arrow/hangar)
 "aNY" = (
 /obj/structure/machinery/medical_pod/sleeper{
 	pixel_y = 6
@@ -12534,21 +11867,6 @@
 	},
 /turf/open/floor/almayer/edge/smooth,
 /area/golden_arrow/hangar)
-"aOe" = (
-/obj/structure/pipes/standard/manifold/hidden/supply{
-	dir = 1
-	},
-/obj/structure/cable/heavyduty{
-	icon_state = "2-8"
-	},
-/obj/structure/cable/heavyduty{
-	icon_state = "0-4"
-	},
-/obj/structure/disposalpipe/segment{
-	dir = 8
-	},
-/turf/open/floor/almayer/mono,
-/area/golden_arrow/platoonprep)
 "aOi" = (
 /obj/structure/machinery/power/terminal{
 	dir = 4
@@ -12665,15 +11983,6 @@
 	layer = 3.6
 	},
 /turf/open/floor/almayer/edge/smooth/east,
-/area/golden_arrow/hangar)
-"aOC" = (
-/obj/effect/decal/cleanable/dirt{
-	layer = 2.52
-	},
-/obj/structure/machinery/landinglight/ds1{
-	dir = 1
-	},
-/turf/open/floor/almayer/plate,
 /area/golden_arrow/hangar)
 "aOE" = (
 /obj/effect/decal/warning_stripes{
@@ -12836,12 +12145,6 @@
 	},
 /turf/open/floor/almayer/cargo_arrow/north,
 /area/golden_arrow/hangar)
-"aPl" = (
-/obj/structure/machinery/landinglight/ds1/delayone{
-	dir = 8
-	},
-/turf/open/floor/almayer/plate,
-/area/golden_arrow/hangar)
 "aPm" = (
 /obj/structure/machinery/autodoc_console{
 	pixel_y = 6
@@ -12875,12 +12178,6 @@
 	},
 /turf/open/floor/almayer,
 /area/golden_arrow/hangar)
-"aPo" = (
-/obj/structure/machinery/light/double/blue/golden_arrow{
-	light_power = 0.7
-	},
-/turf/open/floor/almayer/edge/smooth/north,
-/area/golden_arrow/cryo_cells)
 "aPp" = (
 /obj/structure/bed{
 	can_buckle = 0
@@ -12918,16 +12215,6 @@
 	},
 /turf/open/floor/almayer/dark_sterile,
 /area/golden_arrow/medical)
-"aPv" = (
-/obj/structure/pipes/standard/manifold/hidden/supply,
-/obj/structure/cable/heavyduty{
-	icon_state = "1-4-8"
-	},
-/obj/structure/disposalpipe/junction{
-	dir = 8
-	},
-/turf/open/floor/almayer/mono,
-/area/golden_arrow/platoonprep)
 "aPw" = (
 /obj/structure/pipes/standard/simple/hidden/supply,
 /turf/open/floor/almayer/mono,
@@ -13048,14 +12335,6 @@
 	},
 /turf/open/floor/almayer/edge/smooth/corner/east,
 /area/golden_arrow/motor_pool)
-"aQa" = (
-/obj/docking_port/stationary/marine_dropship/golden_arrow_hangar{
-	name = "Hangar Bay Aft";
-	id = "golden arrow lz2";
-	roundstart_template = null
-	},
-/turf/open/floor/plating,
-/area/golden_arrow/hangar)
 "aQb" = (
 /obj/structure/machinery/disposal{
 	density = 0;
@@ -13527,20 +12806,6 @@
 	},
 /turf/open/floor/plating/plating_catwalk,
 /area/golden_arrow/hangar)
-"aRI" = (
-/obj/structure/machinery/door_control{
-	id = "hangarlockdownwest";
-	name = "hangarlockdownwest";
-	pixel_x = 23;
-	needs_power = 0
-	},
-/obj/effect/decal/warning_stripes{
-	icon_state = "cargo_arrow";
-	color = "#E10600";
-	dir = 4
-	},
-/turf/open/space/basic,
-/area/space)
 "aRJ" = (
 /obj/structure/cargo_container/uscm/right{
 	pixel_y = 7;
@@ -13603,10 +12868,6 @@
 	},
 /turf/open/floor/plating/plating_catwalk,
 /area/golden_arrow/platoonarmory)
-"aRR" = (
-/obj/effect/decal/siding,
-/turf/open/floor/plating,
-/area/golden_arrow/hangar)
 "aRU" = (
 /obj/effect/decal/cleanable/dirt{
 	layer = 2.52
@@ -13672,12 +12933,6 @@
 /obj/effect/decal/cleanable/blood/oil,
 /turf/open/floor/almayer/plate,
 /area/golden_arrow/hangar)
-"aSj" = (
-/obj/structure/machinery/landinglight/ds1/delayone{
-	dir = 4
-	},
-/turf/open/floor/almayer/plate,
-/area/golden_arrow/hangar)
 "aSk" = (
 /obj/structure/machinery/door/poddoor/shutters/almayer{
 	dir = 4;
@@ -13704,31 +12959,6 @@
 	},
 /turf/open/floor/almayer/cargo_arrow/east,
 /area/golden_arrow/hangar)
-"aSq" = (
-/obj/effect/decal/siding{
-	icon_state = "siding8"
-	},
-/turf/open/floor/plating,
-/area/golden_arrow/hangar)
-"aSr" = (
-/obj/structure/surface/table/reinforced/almayer_B,
-/obj/structure/machinery/light/small/blue/golden_arrow{
-	pixel_y = -1
-	},
-/obj/item/ammo_box/magazine/nade_box{
-	pixel_y = 15;
-	layer = 3.2;
-	pixel_x = -4
-	},
-/obj/item/storage/box/guncase/heavy/fuel{
-	pixel_y = 14
-	},
-/obj/item/storage/box/guncase/heavy/motiondetectors{
-	pixel_y = 2;
-	pixel_x = -3
-	},
-/turf/open/floor/almayer,
-/area/golden_arrow/platoonarmory)
 "aSt" = (
 /obj/structure/machinery/camera/autoname/golden_arrow{
 	dir = 4;
@@ -14157,21 +13387,6 @@
 	},
 /turf/open/floor/almayer/test_floor4,
 /area/golden_arrow/hangar)
-"aTX" = (
-/obj/effect/decal/cleanable/dirt{
-	layer = 2.52
-	},
-/obj/structure/pipes/standard/simple/hidden/supply{
-	dir = 8
-	},
-/obj/structure/cable/heavyduty{
-	icon_state = "4-8"
-	},
-/obj/structure/disposalpipe/segment{
-	dir = 8
-	},
-/turf/open/floor/plating/plating_catwalk,
-/area/golden_arrow/platoonprep)
 "aUb" = (
 /turf/open/floor/almayer/uscm/directional/up_down/southwest,
 /area/golden_arrow/hangar)
@@ -14267,16 +13482,6 @@
 	},
 /turf/open/floor/almayer/plating/northeast,
 /area/golden_arrow/motor_pool)
-"aUv" = (
-/obj/effect/decal/cleanable/dirt{
-	layer = 2.52
-	},
-/obj/effect/decal/warning_stripes{
-	icon_state = "SE-out";
-	pixel_x = 1
-	},
-/turf/closed/wall/almayer/outer,
-/area/golden_arrow/platoonarmory)
 "aUy" = (
 /obj/structure/machinery/door/poddoor/almayer/locked{
 	name = "\improper Hangar Lockdown Blast Door";
@@ -14391,15 +13596,6 @@
 	},
 /turf/open/floor/almayer/edge/smooth,
 /area/golden_arrow/motor_pool)
-"aUR" = (
-/obj/effect/decal/cleanable/dirt{
-	layer = 2.52
-	},
-/obj/structure/machinery/landinglight/ds1/delaythree{
-	dir = 1
-	},
-/turf/open/floor/almayer/plate,
-/area/golden_arrow/hangar)
 "aUT" = (
 /obj/structure/platform{
 	dir = 4;
@@ -14498,10 +13694,6 @@
 	},
 /turf/open/floor/almayer,
 /area/golden_arrow/briefing)
-"aVj" = (
-/obj/item/device/flashlight/lamp/tripod/grey,
-/turf/open/floor/almayer/plate,
-/area/golden_arrow/hangar)
 "aVk" = (
 /obj/effect/decal/cleanable/dirt{
 	layer = 2.52
@@ -14561,23 +13753,6 @@
 /obj/structure/pipes/standard/simple/hidden/supply,
 /turf/open/floor/almayer/edge/smooth/north,
 /area/golden_arrow/hangar)
-"aVx" = (
-/obj/effect/decal/cleanable/dirt{
-	layer = 2.52
-	},
-/obj/item/stack/catwalk{
-	pixel_x = 2;
-	pixel_y = -9
-	},
-/obj/structure/machinery/landinglight/ds1/delayone{
-	dir = 8
-	},
-/obj/structure/machinery/floodlight/landing/floor{
-	color = "#dae2ff";
-	light_color = "#dae2ff"
-	},
-/turf/open/floor/almayer/plate,
-/area/golden_arrow/hangar)
 "aVy" = (
 /obj/structure/pipes/standard/simple/hidden/supply{
 	dir = 8
@@ -14594,22 +13769,6 @@
 	},
 /turf/open/floor/almayer/edge/smooth/corner/east,
 /area/golden_arrow/motor_pool)
-"aVC" = (
-/obj/effect/decal/cleanable/dirt{
-	layer = 2.52
-	},
-/obj/structure/pipes/standard/simple/hidden/supply{
-	dir = 5
-	},
-/obj/structure/cable/heavyduty{
-	icon_state = "1-4"
-	},
-/obj/structure/disposalpipe/junction{
-	dir = 2;
-	icon_state = "pipe-j2"
-	},
-/turf/open/floor/plating/plating_catwalk,
-/area/golden_arrow/platoonprep)
 "aVD" = (
 /turf/open/floor/plating/plating_catwalk,
 /area/golden_arrow/hangar)
@@ -14796,12 +13955,6 @@
 	},
 /turf/open/floor/plating/plating_catwalk,
 /area/golden_arrow/hangar)
-"aWm" = (
-/obj/structure/machinery/landinglight/ds1/delaythree{
-	dir = 8
-	},
-/turf/open/floor/almayer/plate,
-/area/golden_arrow/hangar)
 "aWo" = (
 /obj/effect/decal/warning_stripes{
 	icon_state = "door_warning"
@@ -14901,22 +14054,6 @@
 /obj/structure/disposalpipe/segment,
 /turf/open/floor/almayer,
 /area/golden_arrow/cryo_cells)
-"aWI" = (
-/obj/structure/bed/chair/comfy/bench/south/east,
-/obj/item/reagent_container/food/drinks/plasticcup,
-/obj/item/trash/plate{
-	pixel_x = 2;
-	pixel_y = 14
-	},
-/obj/item/reagent_container/food/snacks/cracker/tachyon{
-	pixel_y = 15
-	},
-/obj/item/reagent_container/food/snacks/cracker/tachyon{
-	pixel_y = 17;
-	pixel_x = -2
-	},
-/turf/open/floor/almayer/plate,
-/area/golden_arrow/platoonprep)
 "aWJ" = (
 /turf/open/floor/almayer/edge/smooth/corner/west,
 /area/golden_arrow/supply)
@@ -15212,22 +14349,6 @@
 /obj/structure/pipes/standard/simple/hidden/supply,
 /turf/open/floor/almayer/edge/smooth/north,
 /area/golden_arrow/hangar)
-"aXM" = (
-/obj/structure/pipes/standard/manifold/hidden/supply{
-	dir = 1
-	},
-/obj/structure/cable/heavyduty{
-	icon_state = "4-8"
-	},
-/obj/structure/cable/heavyduty{
-	icon_state = "0-2"
-	},
-/obj/structure/disposalpipe/segment{
-	dir = 2;
-	icon_state = "pipe-c"
-	},
-/turf/open/floor/plating/plating_catwalk,
-/area/golden_arrow/platoonprep)
 "aXN" = (
 /obj/structure/cargo_container/horizontal/blue/bottom{
 	pixel_x = 16
@@ -15281,16 +14402,6 @@
 	},
 /turf/open/floor/almayer/plate,
 /area/golden_arrow/hangar)
-"aYb" = (
-/obj/effect/decal/cleanable/dirt{
-	layer = 2.52
-	},
-/obj/structure/machinery/light/double/blue/golden_arrow{
-	dir = 1;
-	light_power = 0.7
-	},
-/turf/open/floor/almayer/edge/smooth,
-/area/golden_arrow/cryo_cells)
 "aYd" = (
 /obj/structure/phone_base{
 	pixel_y = 30;
@@ -15426,17 +14537,6 @@
 /obj/structure/pipes/standard/simple/hidden/supply,
 /turf/open/floor/almayer/edge/smooth,
 /area/golden_arrow/hangar)
-"aYG" = (
-/obj/effect/decal/cleanable/dirt{
-	layer = 2.52
-	},
-/obj/structure/machinery/door/poddoor/shutters/almayer{
-	dir = 4;
-	id = "squadarmory";
-	name = "\improper Gear Lockers"
-	},
-/turf/open/floor/almayer/test_floor4,
-/area/golden_arrow/platoonprep)
 "aYH" = (
 /obj/structure/machinery/shower{
 	dir = 8
@@ -15749,12 +14849,6 @@
 	},
 /turf/open/floor/almayer/cargo_arrow,
 /area/golden_arrow/hangar)
-"aZL" = (
-/obj/structure/machinery/landinglight/ds1/delaythree{
-	dir = 1
-	},
-/turf/open/floor/almayer/plate,
-/area/golden_arrow/hangar)
 "aZM" = (
 /obj/effect/decal/cleanable/dirt{
 	layer = 2.52
@@ -15824,15 +14918,6 @@
 	},
 /turf/open/floor/almayer/edge/smooth/east,
 /area/golden_arrow/platoonprep)
-"aZY" = (
-/obj/effect/decal/cleanable/dirt{
-	layer = 2.52
-	},
-/obj/effect/decal/siding{
-	icon_state = "siding6"
-	},
-/turf/open/floor/plating,
-/area/golden_arrow/hangar)
 "aZZ" = (
 /obj/structure/machinery/door/poddoor/railing{
 	id = "garrow_vehicle_elevator_two";
@@ -16057,11 +15142,6 @@
 "bBB" = (
 /turf/closed/wall/almayer/outer,
 /area/golden_arrow/cargo_shuttle/upper)
-"bDh" = (
-/obj/structure/cable/heavyduty/west_east,
-/obj/structure/machinery/camera/autoname/almayer,
-/turf/open/floor/almayer,
-/area/golden_arrow/prep_hallway)
 "bDB" = (
 /obj/structure/cable/heavyduty{
 	icon_state = "1-2"
@@ -16325,11 +15405,6 @@
 	},
 /turf/open/floor/almayer,
 /area/golden_arrow/prep_hallway)
-"cDx" = (
-/obj/structure/machinery/light/double/blue/golden_arrow,
-/obj/structure/machinery/vending/cigarette/koorlander,
-/turf/open/floor/almayer,
-/area/golden_arrow/prep_hallway)
 "cGQ" = (
 /turf/open/floor/corsat,
 /area/golden_arrow/cargo_shuttle/lower)
@@ -16536,15 +15611,6 @@
 	},
 /turf/open/floor/almayer/edge/east,
 /area/golden_arrow/engineering)
-"dzT" = (
-/obj/structure/surface/table/reinforced/almayer_B,
-/obj/item/ammo_box/magazine/nade_box/flare{
-	pixel_x = 1
-	},
-/obj/item/ammo_box/magazine/m4a3,
-/obj/item/ammo_box/magazine/vp70,
-/turf/open/floor/almayer,
-/area/golden_arrow/platoonarmory)
 "dAO" = (
 /obj/effect/decal/warning_stripes{
 	icon_state = "cargo"
@@ -16589,16 +15655,6 @@
 	},
 /turf/open/floor/almayer,
 /area/golden_arrow/engineering)
-"dGg" = (
-/obj/structure/machinery/landinglight/ds1/delaythree{
-	dir = 8
-	},
-/obj/structure/machinery/floodlight/landing/floor{
-	color = "#dae2ff";
-	light_color = "#dae2ff"
-	},
-/turf/open/floor/almayer/plate,
-/area/golden_arrow/hangar)
 "dJo" = (
 /obj/effect/decal/cleanable/dirt{
 	layer = 2.52
@@ -16750,20 +15806,6 @@
 	},
 /turf/open/floor/almayer,
 /area/golden_arrow/synthcloset)
-"edr" = (
-/obj/structure/surface/table/reinforced/black,
-/obj/item/ashtray/plastic{
-	icon_state = "ashtray_full_bl";
-	pixel_x = 5;
-	pixel_y = 1
-	},
-/obj/item/weapon/gun/pistol/m1911{
-	pixel_x = -1;
-	pixel_y = 7;
-	name = "\improper 'Phantom' M1911 pistol"
-	},
-/turf/open/floor/almayer,
-/area/golden_arrow/prep_hallway)
 "egO" = (
 /obj/structure/roof/cargocrane_tracks/vertical/endcap1{
 	pixel_y = 14
@@ -16921,23 +15963,6 @@
 	},
 /turf/open/floor/almayer/edge/smooth/east,
 /area/golden_arrow/supply)
-"eBG" = (
-/obj/structure/surface/table/almayer,
-/obj/item/trash/crushed_cup,
-/obj/item/reagent_container/food/drinks/cup{
-	pixel_x = -5;
-	pixel_y = 9
-	},
-/obj/item/spacecash/c10{
-	pixel_x = 5;
-	pixel_y = 10
-	},
-/obj/item/ashtray/plastic{
-	pixel_x = 5;
-	pixel_y = -10
-	},
-/turf/open/floor/almayer,
-/area/golden_arrow/prep_hallway)
 "eEG" = (
 /turf/open/floor/almayer/edge/smooth,
 /area/golden_arrow/motor_pool)
@@ -17135,41 +16160,6 @@
 	},
 /turf/open/floor/almayer,
 /area/golden_arrow/engineering)
-"fsm" = (
-/obj/effect/decal/warning_stripes{
-	icon_state = "N";
-	pixel_y = 1
-	},
-/obj/structure/prop/invuln/overhead_pipe{
-	dir = 4;
-	pixel_y = 19;
-	pixel_x = -15
-	},
-/obj/effect/decal/cleanable/dirt{
-	layer = 2.52
-	},
-/obj/structure/bed/bedroll{
-	pixel_x = -2;
-	color = "#333333";
-	name = "gym mat";
-	buckle_lying = null;
-	can_buckle = 0;
-	foldabletype = null;
-	desc = "A black gym mat, useful if you don't want to use the cold hard floor for exercise."
-	},
-/obj/item/reagent_container/food/snacks/protein_pack/rmc,
-/turf/open/floor/almayer/edge/smooth/north,
-/area/golden_arrow/briefing)
-"ftY" = (
-/obj/structure/machinery/landinglight/ds1/delaythree{
-	dir = 4
-	},
-/obj/structure/machinery/floodlight/landing/floor{
-	color = "#dae2ff";
-	light_color = "#dae2ff"
-	},
-/turf/open/floor/almayer/plate,
-/area/golden_arrow/hangar)
 "fuL" = (
 /obj/effect/decal/warning_stripes{
 	icon_state = "SE-out"
@@ -17209,15 +16199,6 @@
 	},
 /turf/open/floor/plating/plating_catwalk,
 /area/golden_arrow/supply)
-"fBD" = (
-/obj/structure/bed/chair/comfy/bench/north/east{
-	dir = 2
-	},
-/obj/structure/prop/almayer/sadar_decoration{
-	pixel_y = 29
-	},
-/turf/open/floor/almayer/plate,
-/area/golden_arrow/platoonprep)
 "fFO" = (
 /obj/effect/decal/warning_stripes{
 	icon_state = "W"
@@ -17614,19 +16595,6 @@
 	},
 /turf/open/floor/plating/plating_catwalk,
 /area/golden_arrow/prep_hallway)
-"gSr" = (
-/obj/structure/surface/table/reinforced/almayer_B,
-/obj/item/ammo_box/magazine/mk1{
-	pixel_y = 12;
-	pixel_x = 16;
-	layer = 2.98
-	},
-/obj/item/ammo_box/magazine/m4a3,
-/obj/item/ammo_box/magazine/vp70,
-/obj/item/ammo_magazine/hpr_box,
-/obj/item/ammo_magazine/hpr_box,
-/turf/open/floor/almayer,
-/area/golden_arrow/platoonarmory)
 "gUY" = (
 /obj/structure/surface/table/almayer,
 /turf/open/floor/almayer,
@@ -18044,33 +17012,6 @@
 /obj/structure/closet/emcloset,
 /turf/open/floor/almayer/cargo,
 /area/golden_arrow/prep_hallway)
-"iKm" = (
-/obj/effect/decal/warning_stripes{
-	icon_state = "W";
-	layer = 3.3
-	},
-/obj/effect/decal/cleanable/dirt{
-	layer = 2.52
-	},
-/obj/structure/roof/cargocrane_tracks/horizontal{
-	pixel_y = 14
-	},
-/obj/effect/decal/warning_stripes{
-	icon_state = "cargo_arrow";
-	dir = 4
-	},
-/obj/structure/cable/heavyduty{
-	icon_state = "4-8"
-	},
-/obj/structure/pipes/vents/pump{
-	dir = 4
-	},
-/obj/structure/disposalpipe/segment{
-	dir = 8
-	},
-/obj/structure/closet/secure_closet/platoon_sergeant,
-/turf/open/floor/almayer/edge/east,
-/area/golden_arrow/supply)
 "iLR" = (
 /obj/structure/machinery/light/double/blue/golden_arrow{
 	dir = 1;
@@ -18120,15 +17061,6 @@
 	},
 /turf/open/floor/almayer/plate,
 /area/golden_arrow/lower_cargo)
-"iST" = (
-/obj/structure/cable/heavyduty/west_east,
-/obj/structure/machinery/sentry_holder/almayer,
-/obj/structure/machinery/light/double/blue/golden_arrow{
-	dir = 1;
-	light_power = 0.7
-	},
-/turf/open/floor/almayer,
-/area/golden_arrow/prep_hallway)
 "iTu" = (
 /obj/effect/decal/warning_stripes{
 	icon_state = "E";
@@ -18141,17 +17073,6 @@
 	},
 /turf/open/floor/almayer/plate,
 /area/golden_arrow/lower_cargo)
-"iUm" = (
-/obj/effect/decal/warning_stripes{
-	icon_state = "cargo_arrow";
-	color = "#E10600";
-	dir = 4
-	},
-/obj/structure/pipes/standard/simple/hidden/supply{
-	dir = 9
-	},
-/turf/open/floor/almayer,
-/area/golden_arrow/prep_hallway)
 "iUC" = (
 /obj/structure/machinery/light/small/blue/golden_arrow{
 	light_power = 0.25;
@@ -18467,12 +17388,6 @@
 /obj/structure/disposalpipe/segment,
 /turf/open/floor/almayer/edge,
 /area/golden_arrow/supply)
-"kiT" = (
-/obj/structure/machinery/computer/supply_drop_console/limited/alternate{
-	density = 1
-	},
-/turf/open/floor/almayer/plating/northeast,
-/area/golden_arrow/supplydrop)
 "kjn" = (
 /obj/structure/machinery/light/small/red{
 	dir = 1
@@ -18509,24 +17424,6 @@
 	},
 /turf/open/floor/almayer,
 /area/golden_arrow/synthcloset)
-"kBG" = (
-/obj/structure/surface/table/reinforced/almayer_B,
-/obj/item/storage/box/guncase/heavy/sentry{
-	pixel_y = 13
-	},
-/obj/item/storage/box/guncase/heavy/sentry,
-/obj/structure/machinery/power/apc/almayer/east,
-/obj/item/ammo_box/magazine/nade_box{
-	pixel_y = 13;
-	layer = 3.2
-	},
-/obj/item/ammo_box/magazine/nade_box{
-	pixel_y = 20;
-	layer = 3.2;
-	pixel_x = 3
-	},
-/turf/open/floor/almayer,
-/area/golden_arrow/platoonarmory)
 "kDp" = (
 /obj/effect/decal/warning_stripes{
 	icon_state = "SW-out"
@@ -19030,14 +17927,6 @@
 /obj/structure/disposalpipe/junction,
 /turf/open/floor/almayer/edge/smooth/corner/east,
 /area/golden_arrow/supply)
-"moW" = (
-/obj/structure/gun_rack/m41/unloaded,
-/obj/structure/machinery/light/double/blue/golden_arrow{
-	dir = 1;
-	light_power = 0.7
-	},
-/turf/open/floor/almayer,
-/area/golden_arrow/platoonarmory)
 "mpf" = (
 /obj/effect/decal/warning_stripes{
 	icon_state = "NE-out";
@@ -19276,25 +18165,6 @@
 /obj/structure/pipes/standard/simple/hidden/supply,
 /turf/closed/wall/almayer/outer,
 /area/golden_arrow/engineering)
-"mSK" = (
-/obj/structure/machinery/door/poddoor/almayer/locked{
-	name = "\improper Hangar Lockdown Blast Door";
-	dir = 4
-	},
-/obj/structure/roof/cargocrane_tracks/horizontal{
-	pixel_y = 14
-	},
-/obj/structure/cable/heavyduty{
-	icon_state = "4-8"
-	},
-/obj/structure/pipes/standard/simple/hidden/supply{
-	dir = 8
-	},
-/obj/structure/disposalpipe/segment{
-	dir = 8
-	},
-/turf/open/floor/almayer/test_floor4,
-/area/golden_arrow/supply)
 "mTo" = (
 /obj/docking_port/stationary/escape_pod/south,
 /turf/open/floor/plating,
@@ -20368,32 +19238,9 @@
 	},
 /turf/open/floor/almayer/test_floor4,
 /area/golden_arrow/lower_cargo)
-"qtd" = (
-/obj/effect/decal/warning_stripes{
-	icon_state = "cargo_arrow";
-	color = "#E10600"
-	},
-/obj/structure/pipes/standard/simple/hidden/supply,
-/turf/open/floor/almayer,
-/area/golden_arrow/prep_hallway)
-"qvL" = (
-/obj/structure/cable/heavyduty/west_east,
-/obj/structure/sign/poster/blacklight{
-	pixel_y = 35
-	},
-/turf/open/floor/almayer,
-/area/golden_arrow/prep_hallway)
 "qwH" = (
 /turf/open/floor/plating,
 /area/golden_arrow/lower_cargo)
-"qxw" = (
-/obj/structure/cable/heavyduty/west_east,
-/obj/structure/machinery/sentry_holder/almayer,
-/obj/structure/pipes/standard/simple/hidden/supply{
-	dir = 10
-	},
-/turf/open/floor/almayer,
-/area/golden_arrow/prep_hallway)
 "qEe" = (
 /obj/effect/decal/cleanable/dirt{
 	layer = 2.52
@@ -20502,11 +19349,6 @@
 	},
 /turf/open/floor/almayer/edge/smooth/west,
 /area/golden_arrow/supply)
-"rcj" = (
-/obj/structure/surface/table/reinforced/black,
-/obj/item/clothing/suit/space/pressure/uscm,
-/turf/open/floor/almayer,
-/area/golden_arrow/prep_hallway)
 "rdX" = (
 /obj/structure/phone_base{
 	pixel_y = 2;
@@ -20661,29 +19503,6 @@
 	},
 /turf/open/floor/almayer/edge/east,
 /area/golden_arrow/lower_cargo)
-"rBG" = (
-/obj/structure/cargo_container/kelland/left{
-	layer = 3;
-	opacity = 0;
-	pixel_y = 8
-	},
-/obj/structure/cargo_container/kelland/left{
-	pixel_y = 31;
-	opacity = 0
-	},
-/obj/structure/largecrate/supply/ammo/m41amk1{
-	layer = 3.1;
-	pixel_y = -1
-	},
-/obj/structure/largecrate/supply/ammo/m41amk1{
-	pixel_y = 10;
-	layer = 3.2
-	},
-/obj/structure/machinery/camera/autoname/golden_arrow{
-	dir = 4
-	},
-/turf/open/floor/almayer,
-/area/golden_arrow/supply)
 "rEz" = (
 /obj/structure/roof/cargocrane_tracks/vertical{
 	pixel_y = 14
@@ -20720,16 +19539,6 @@
 	},
 /turf/open/floor/almayer/edge/smooth/west,
 /area/golden_arrow/briefing)
-"rOa" = (
-/obj/structure/machinery/sentry_holder/almayer,
-/obj/structure/cable/heavyduty/west_east,
-/obj/structure/machinery/light/double/blue/golden_arrow{
-	dir = 1;
-	light_power = 0.7
-	},
-/obj/structure/cable/heavyduty/west_east,
-/turf/open/floor/almayer,
-/area/golden_arrow/prep_hallway)
 "rOB" = (
 /obj/structure/machinery/light/small/blue/golden_arrow{
 	light_power = 0.25;
@@ -20812,15 +19621,6 @@
 	},
 /turf/open/floor/almayer/edge/smooth/north,
 /area/golden_arrow/lower_cargo)
-"rZR" = (
-/obj/structure/gun_rack/mk221{
-	pixel_x = -11
-	},
-/obj/structure/gun_rack/flamer/unloaded{
-	pixel_x = 7
-	},
-/turf/open/floor/almayer,
-/area/golden_arrow/platoonarmory)
 "rZY" = (
 /obj/structure/machinery/door/poddoor/almayer/locked{
 	name = "\improper Hangar Lockdown Blast Door"
@@ -20902,14 +19702,6 @@
 	},
 /turf/open/floor/almayer,
 /area/golden_arrow/supply)
-"sqd" = (
-/obj/structure/machinery/door/poddoor/almayer/locked{
-	dir = 2;
-	name = "\improper Hangar Lockdown Blast Door"
-	},
-/obj/structure/pipes/standard/simple/hidden/supply,
-/turf/open/floor/almayer,
-/area/golden_arrow/prep_hallway)
 "sru" = (
 /obj/structure/roof/cargocrane_tracks/vertical{
 	pixel_y = 14
@@ -21048,18 +19840,6 @@
 	},
 /turf/open/floor/almayer,
 /area/golden_arrow/engineering)
-"sFP" = (
-/obj/structure/cable/heavyduty/west_east,
-/obj/structure/machinery/sentry_holder/almayer,
-/obj/structure/machinery/light/double/blue/golden_arrow{
-	dir = 1;
-	light_power = 0.7
-	},
-/obj/structure/pipes/standard/simple/hidden/supply{
-	dir = 4
-	},
-/turf/open/floor/almayer,
-/area/golden_arrow/prep_hallway)
 "sIB" = (
 /obj/structure/pipes/vents/scrubber,
 /obj/structure/surface/table/reinforced/black,
@@ -21315,16 +20095,6 @@
 /obj/structure/disposalpipe/segment,
 /turf/open/floor/almayer/edge/smooth,
 /area/golden_arrow/supply)
-"tJw" = (
-/obj/structure/cable/heavyduty{
-	icon_state = "1-2"
-	},
-/obj/effect/decal/warning_stripes{
-	icon_state = "cargo_arrow";
-	color = "#E10600"
-	},
-/turf/open/floor/almayer,
-/area/golden_arrow/prep_hallway)
 "tNi" = (
 /obj/structure/surface/table/almayer,
 /obj/structure/disposalpipe/segment,
@@ -21365,11 +20135,6 @@
 	},
 /turf/open/floor/almayer/edge/smooth/corner,
 /area/golden_arrow/hangar)
-"tXf" = (
-/obj/structure/cable/heavyduty/west_east,
-/obj/structure/prop/invuln/joey,
-/turf/open/floor/almayer,
-/area/golden_arrow/prep_hallway)
 "uel" = (
 /obj/structure/roof/cargocrane_tracks/vertical{
 	pixel_y = 14
@@ -21460,22 +20225,6 @@
 "uue" = (
 /turf/open/floor/almayer_hull/outerhull_dir/southwest,
 /area/space)
-"uwt" = (
-/obj/structure/surface/table/reinforced/almayer_B,
-/obj/item/ammo_box/magazine/mk1/large{
-	layer = 2.98;
-	pixel_y = 5
-	},
-/obj/item/ammo_box/magazine/mk1/large{
-	pixel_y = 13;
-	pixel_x = -3
-	},
-/obj/item/ammo_box/magazine/shotgun/buckshot,
-/obj/item/ammo_box/magazine/shotgun{
-	pixel_y = 9
-	},
-/turf/open/floor/almayer,
-/area/golden_arrow/platoonarmory)
 "uxq" = (
 /obj/structure/machinery/light/small/blue/golden_arrow{
 	light_power = 0.25;
@@ -21569,14 +20318,6 @@
 "vbQ" = (
 /turf/open/floor/almayer_hull,
 /area/space)
-"veS" = (
-/obj/structure/cable/heavyduty/west_east,
-/obj/structure/machinery/camera/autoname/almayer,
-/obj/structure/pipes/standard/simple/hidden/supply{
-	dir = 4
-	},
-/turf/open/floor/almayer,
-/area/golden_arrow/prep_hallway)
 "vfK" = (
 /obj/structure/surface/table/almayer,
 /obj/structure/machinery/reagentgrinder/industrial{
@@ -21639,15 +20380,6 @@
 /obj/structure/pipes/standard/simple/hidden/supply,
 /obj/structure/machinery/door/airlock/multi_tile/almayer/almayer/glass{
 	name = "\improper Evac Lockers"
-	},
-/turf/open/floor/almayer,
-/area/golden_arrow/prep_hallway)
-"vtI" = (
-/obj/structure/cable/heavyduty{
-	icon_state = "1-4"
-	},
-/obj/structure/pipes/standard/simple/hidden/supply{
-	dir = 6
 	},
 /turf/open/floor/almayer,
 /area/golden_arrow/prep_hallway)
@@ -21806,29 +20538,6 @@
 	},
 /turf/open/floor/almayer/edge/smooth/west,
 /area/golden_arrow/supply)
-"vNW" = (
-/obj/structure/surface/table/reinforced/almayer_B,
-/obj/structure/machinery/light/small/blue/golden_arrow{
-	pixel_y = -1
-	},
-/obj/item/ammo_magazine/smartgun{
-	pixel_x = -9;
-	pixel_y = 4
-	},
-/obj/item/ammo_magazine/smartgun{
-	pixel_x = -9;
-	pixel_y = -3
-	},
-/obj/item/ammo_magazine/smartgun{
-	pixel_x = 9;
-	pixel_y = 4
-	},
-/obj/item/ammo_magazine/smartgun{
-	pixel_x = 9;
-	pixel_y = -3
-	},
-/turf/open/floor/almayer,
-/area/golden_arrow/platoonarmory)
 "vQy" = (
 /obj/structure/machinery/door_control{
 	pixel_y = -21;
@@ -22137,15 +20846,6 @@
 	},
 /turf/open/floor/almayer/edge/smooth/corner,
 /area/golden_arrow/motor_pool)
-"xlN" = (
-/obj/structure/closet/crate/medical,
-/obj/item/storage/firstaid/adv,
-/obj/item/tank/emergency_oxygen/double,
-/obj/structure/machinery/light/small{
-	dir = 4
-	},
-/turf/open/floor/almayer,
-/area/golden_arrow/prep_hallway)
 "xpl" = (
 /obj/structure/machinery/door/poddoor/almayer/locked{
 	name = "\improper Hangar Lockdown Blast Door";
@@ -22184,15 +20884,6 @@
 /obj/structure/disposalpipe/segment,
 /turf/open/floor/almayer/test_floor4,
 /area/golden_arrow/lower_cargo)
-"xAS" = (
-/obj/structure/machinery/light/double/blue/golden_arrow,
-/obj/structure/machinery/blackbox_recorder,
-/obj/item/prop/almayer/flight_recorder{
-	pixel_x = -5;
-	pixel_y = 10
-	},
-/turf/open/floor/almayer,
-/area/golden_arrow/prep_hallway)
 "xFF" = (
 /obj/effect/decal/warning_stripes{
 	icon_state = "SE-out";
@@ -22338,6 +21029,3009 @@
 	},
 /turf/open/floor/almayer/test_floor4,
 /area/golden_arrow/lower_cargo)
+"aet" = (
+/obj/effect/hangar_airlock/half_tile{
+	layer = 2
+	},
+/turf/open/floor/hangar_airlock/outer/frame49,
+/area/space)
+"aeu" = (
+/turf/open/floor/hangar_airlock/outer/frame49,
+/area/space)
+"aew" = (
+/obj/effect/hangar_airlock/half_tile{
+	dir = 1;
+	layer = 2
+	},
+/turf/open/floor/hangar_airlock/outer/frame49,
+/area/space)
+"aex" = (
+/obj/effect/hangar_airlock/half_tile{
+	layer = 2
+	},
+/turf/open/floor/hangar_airlock/outer/frame43,
+/area/space)
+"aeB" = (
+/turf/open/floor/hangar_airlock/outer/frame43,
+/area/space)
+"aeD" = (
+/obj/effect/hangar_airlock/half_tile{
+	dir = 1;
+	layer = 2
+	},
+/turf/open/floor/hangar_airlock/outer/frame43,
+/area/space)
+"aeI" = (
+/obj/effect/hangar_airlock/half_tile{
+	layer = 2
+	},
+/turf/open/floor/hangar_airlock/outer/frame35,
+/area/space)
+"aeJ" = (
+/turf/open/floor/hangar_airlock/outer/frame35,
+/area/space)
+"aeN" = (
+/obj/effect/hangar_airlock/half_tile{
+	dir = 1;
+	layer = 2
+	},
+/obj/effect/hangar_airlock/half_tile{
+	dir = 1;
+	layer = 2
+	},
+/turf/open/floor/hangar_airlock/outer/frame35,
+/area/space)
+"aeP" = (
+/turf/open/floor/hangar_airlock/outer/frame27,
+/area/space)
+"aeS" = (
+/turf/open/floor/hangar_airlock/outer/frame19,
+/area/space)
+"aeY" = (
+/turf/open/floor/hangar_airlock/outer/frame11,
+/area/space)
+"afa" = (
+/turf/open/floor/hangar_airlock/outer/frame4,
+/area/space)
+"afb" = (
+/obj/docking_port/stationary/marine_dropship/airlock/outer{
+	name = "Hangar Bay Aft approach";
+	id = "golden arrow lz2-outer";
+	dropship_airlock_id = "ship-golden_arrow-81-33"
+	},
+/turf/open/floor/hangar_airlock/outer/frame4,
+/area/space)
+"afc" = (
+/obj/docking_port/stationary/marine_dropship/airlock/outer{
+	name = "Hangar Bay approach";
+	id = "golden arrow lz-outer";
+	dropship_airlock_id = "ship-golden_arrow-81-63"
+	},
+/turf/open/floor/hangar_airlock/outer/frame4,
+/area/space)
+"afe" = (
+/obj/effect/hangar_airlock/half_tile{
+	dir = 8;
+	layer = 2
+	},
+/turf/open/floor/hangar_airlock/outer/frame35,
+/area/space)
+"afg" = (
+/obj/effect/hangar_airlock/half_tile{
+	dir = 4;
+	layer = 2
+	},
+/obj/effect/hangar_airlock/half_tile{
+	dir = 4;
+	layer = 2
+	},
+/turf/open/floor/hangar_airlock/outer/frame35,
+/area/space)
+"afi" = (
+/obj/effect/hangar_airlock/half_tile{
+	dir = 8;
+	layer = 2
+	},
+/turf/open/floor/hangar_airlock/outer/frame43,
+/area/space)
+"afj" = (
+/obj/effect/hangar_airlock/half_tile{
+	dir = 4;
+	layer = 2
+	},
+/turf/open/floor/hangar_airlock/outer/frame43,
+/area/space)
+"afp" = (
+/obj/effect/hangar_airlock/half_tile{
+	dir = 8;
+	layer = 2
+	},
+/turf/open/floor/hangar_airlock/outer/frame49,
+/area/space)
+"afr" = (
+/obj/effect/hangar_airlock/half_tile{
+	dir = 4;
+	layer = 2
+	},
+/turf/open/floor/hangar_airlock/outer/frame49,
+/area/space)
+"aft" = (
+/obj/structure/cable/heavyduty/east_south,
+/turf/open/floor/plating/plating_catwalk,
+/area/golden_arrow/prep_hallway)
+"afw" = (
+/obj/structure/target,
+/obj/structure/cable/heavyduty/north_south,
+/turf/open/floor/plating/plating_catwalk,
+/area/golden_arrow/prep_hallway)
+"afC" = (
+/obj/structure/cable/heavyduty/north_south,
+/turf/open/floor/plating/plating_catwalk,
+/area/golden_arrow/prep_hallway)
+"afE" = (
+/obj/structure/target,
+/obj/structure/cable/heavyduty/north_east_south,
+/turf/open/floor/plating/plating_catwalk,
+/area/golden_arrow/prep_hallway)
+"afF" = (
+/obj/structure/cable/heavyduty/north_east,
+/turf/open/floor/plating/plating_catwalk,
+/area/golden_arrow/prep_hallway)
+"afG" = (
+/obj/structure/surface/rack,
+/obj/item/tool/dumbbell{
+	pixel_x = 0;
+	pixel_y = 1
+	},
+/obj/item/tool/dumbbell{
+	pixel_x = 0;
+	pixel_y = 1
+	},
+/obj/item/tool/dumbbell{
+	pixel_x = 0;
+	pixel_y = 1
+	},
+/obj/item/tool/dumbbell{
+	pixel_x = 0;
+	pixel_y = 1
+	},
+/obj/item/tool/dumbbell/alt{
+	pixel_x = 0;
+	pixel_y = -8
+	},
+/obj/item/tool/dumbbell/alt{
+	pixel_x = 0;
+	pixel_y = -8
+	},
+/obj/item/tool/dumbbell/alt{
+	pixel_x = 0;
+	pixel_y = -8
+	},
+/obj/item/tool/dumbbell/alt{
+	pixel_x = 0;
+	pixel_y = -8
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/prep_hallway)
+"afH" = (
+/obj/structure/machinery/light/double/blue/golden_arrow{
+	dir = 8
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/prep_hallway)
+"afK" = (
+/obj/structure/machinery/treadmill/console{
+	dir = 8
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/prep_hallway)
+"afM" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/machinery/treadmill/console{
+	dir = 8
+	},
+/turf/open/floor/almayer/edge,
+/area/golden_arrow/prep_hallway)
+"afS" = (
+/obj/structure/target,
+/obj/structure/cable/heavyduty/west_east,
+/obj/structure/machinery/light/double/blue/golden_arrow{
+	dir = 1
+	},
+/turf/open/floor/plating/plating_catwalk,
+/area/golden_arrow/prep_hallway)
+"afV" = (
+/obj/effect/decal/cleanable/hybrisa/dirt,
+/turf/open/floor/almayer/plate,
+/area/golden_arrow/prep_hallway)
+"afY" = (
+/obj/structure/target,
+/turf/open/floor/almayer/plate,
+/area/golden_arrow/prep_hallway)
+"agg" = (
+/obj/structure/cable/heavyduty/west_east,
+/turf/open/floor/plating/plating_catwalk,
+/area/golden_arrow/prep_hallway)
+"agi" = (
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/almayer/plate,
+/area/golden_arrow/prep_hallway)
+"agk" = (
+/obj/structure/target,
+/obj/structure/machinery/light/double/blue/golden_arrow,
+/obj/structure/cable/heavyduty/west_east,
+/turf/open/floor/plating/plating_catwalk,
+/area/golden_arrow/prep_hallway)
+"agl" = (
+/obj/structure/weightmachine/stacklifter,
+/turf/open/floor/almayer,
+/area/golden_arrow/prep_hallway)
+"agm" = (
+/obj/effect/decal/hybrisa/dirt_2,
+/turf/open/floor/almayer,
+/area/golden_arrow/prep_hallway)
+"agn" = (
+/obj/structure/machinery/treadmill{
+	dir = 8
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/prep_hallway)
+"agp" = (
+/obj/structure/barricade/handrail/boxing_ring{
+	dir = 8;
+	pixel_x = 0;
+	pixel_y = 0
+	},
+/obj/structure/barricade/handrail/boxing_ring{
+	pixel_x = 5;
+	pixel_y = 3;
+	dir = 1
+	},
+/turf/open/floor/prison/whitefull2,
+/area/golden_arrow/prep_hallway)
+"agr" = (
+/obj/structure/barricade/handrail/boxing_ring{
+	dir = 8
+	},
+/turf/open/floor/prison/whitefull2,
+/area/golden_arrow/prep_hallway)
+"ags" = (
+/obj/structure/barricade/handrail/boxing_ring{
+	pixel_x = 2;
+	pixel_y = 0
+	},
+/obj/structure/barricade/handrail/boxing_ring{
+	dir = 8;
+	pixel_x = 0;
+	pixel_y = 2
+	},
+/obj/effect/decal/cleanable/dirt/alt_dirt,
+/turf/open/floor/prison/whitefull2,
+/area/golden_arrow/prep_hallway)
+"agt" = (
+/turf/open/floor/almayer/plate,
+/area/golden_arrow/prep_hallway)
+"agu" = (
+/obj/effect/decal/cleanable/hybrisa/dirt,
+/obj/structure/cable/heavyduty/west_east,
+/turf/open/floor/plating/plating_catwalk,
+/area/golden_arrow/prep_hallway)
+"agw" = (
+/obj/structure/sign/poster/pinup{
+	pixel_x = 0;
+	pixel_y = 4
+	},
+/turf/closed/wall/almayer/outer,
+/area/golden_arrow/prep_hallway)
+"agx" = (
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/almayer,
+/area/golden_arrow/prep_hallway)
+"agz" = (
+/obj/structure/barricade/handrail/boxing_ring{
+	pixel_x = 1;
+	pixel_y = 3;
+	dir = 1
+	},
+/turf/open/floor/prison/whitefull2,
+/area/golden_arrow/prep_hallway)
+"agA" = (
+/turf/open/floor/almayer/redfull2,
+/area/golden_arrow/prep_hallway)
+"agF" = (
+/turf/open/floor/prison/whitefull2,
+/area/golden_arrow/prep_hallway)
+"agJ" = (
+/turf/open/floor/almayer/greenfull2,
+/area/golden_arrow/prep_hallway)
+"agK" = (
+/obj/structure/barricade/handrail/boxing_ring,
+/turf/open/floor/prison/whitefull2,
+/area/golden_arrow/prep_hallway)
+"agL" = (
+/obj/structure/closet/secure_closet/marine_personal/smartgunner{
+	pixel_x = -7
+	},
+/obj/structure/closet/secure_closet/marine_personal/smartgunner{
+	pixel_x = 8;
+	pixel_y = 0
+	},
+/turf/open/floor/almayer/plate,
+/area/golden_arrow/cryo_cells)
+"agQ" = (
+/obj/structure/machinery/light/double/blue/golden_arrow{
+	light_power = 0.7
+	},
+/turf/open/floor/almayer/mono,
+/area/golden_arrow/cryo_cells)
+"agU" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/sign/poster{
+	desc = "This poster features Audrey Rainwater standing in a jacuzzi. She was the July 2182 centerfold in Playboy Magazine. Don't ask how you know that.";
+	icon_state = "poster16";
+	layer = 3.3;
+	name = "'Miss July' Pinup";
+	pixel_y = 29;
+	serial_number = 16
+	},
+/obj/structure/machinery/light/double/blue/golden_arrow{
+	dir = 1;
+	light_power = 0.7
+	},
+/turf/open/floor/almayer/mono,
+/area/golden_arrow/cryo_cells)
+"agW" = (
+/turf/open/floor/almayer/plate,
+/area/golden_arrow/cryo_cells)
+"agZ" = (
+/obj/effect/decal/cleanable/dirt/alt_dirt,
+/obj/structure/weightmachine/stacklifter,
+/turf/open/floor/almayer,
+/area/golden_arrow/prep_hallway)
+"ahd" = (
+/obj/structure/punching_bag,
+/turf/open/floor/almayer,
+/area/golden_arrow/prep_hallway)
+"ahe" = (
+/obj/effect/decal/cleanable/dirt/alt_dirt,
+/turf/open/floor/almayer,
+/area/golden_arrow/prep_hallway)
+"ahf" = (
+/obj/effect/decal/hybrisa/dirt_2,
+/obj/structure/punching_bag,
+/turf/open/floor/almayer,
+/area/golden_arrow/prep_hallway)
+"ahh" = (
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/prison/whitefull2,
+/area/golden_arrow/prep_hallway)
+"ahn" = (
+/obj/structure/cable/heavyduty/west_east,
+/obj/structure/machinery/light/double/blue/golden_arrow{
+	dir = 1
+	},
+/turf/open/floor/plating/plating_catwalk,
+/area/golden_arrow/prep_hallway)
+"ahq" = (
+/obj/structure/machinery/light/double/blue/golden_arrow,
+/obj/structure/cable/heavyduty/west_east,
+/turf/open/floor/plating/plating_catwalk,
+/area/golden_arrow/prep_hallway)
+"ahr" = (
+/obj/structure/sign/poster/music,
+/turf/closed/wall/almayer/outer,
+/area/golden_arrow/prep_hallway)
+"ahs" = (
+/obj/structure/machinery/light/double/blue/golden_arrow{
+	dir = 1
+	},
+/obj/item/hardpoint/locomotion/humvee_wheels{
+	anchored = 1;
+	name = "barbell weights";
+	desc = "There's about extra 200 kg's for bench press."
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/prep_hallway)
+"ahu" = (
+/obj/structure/pipes/vents/scrubber,
+/turf/open/floor/almayer,
+/area/golden_arrow/prep_hallway)
+"ahv" = (
+/obj/structure/cable/heavyduty/north_east_south,
+/obj/structure/pipes/standard/simple/hidden/supply{
+	dir = 5
+	},
+/obj/structure/cable{
+	icon_state = "0-4";
+	layer = 2.36
+	},
+/turf/open/floor/plating/plating_catwalk,
+/area/golden_arrow/prep_hallway)
+"ahx" = (
+/obj/effect/decal/hybrisa/dirt_2,
+/turf/open/floor/prison/whitefull2,
+/area/golden_arrow/prep_hallway)
+"ahy" = (
+/obj/structure/barricade/handrail/boxing_ring,
+/obj/structure/machinery/light/double/blue/golden_arrow,
+/turf/open/floor/prison/whitefull2,
+/area/golden_arrow/prep_hallway)
+"ahC" = (
+/obj/structure/closet/secure_closet/marine_personal/squad_leader{
+	pixel_x = -7
+	},
+/obj/structure/closet/secure_closet/marine_personal/squad_leader{
+	pixel_x = 7;
+	pixel_y = 0
+	},
+/turf/open/floor/almayer/plate,
+/area/golden_arrow/cryo_cells)
+"ahD" = (
+/obj/structure/closet/secure_closet/marine_personal/rifleman{
+	pixel_x = 8
+	},
+/obj/structure/closet/secure_closet/marine_personal/rifleman{
+	pixel_x = -7
+	},
+/turf/open/floor/almayer/plate,
+/area/golden_arrow/cryo_cells)
+"ahE" = (
+/obj/structure/closet/secure_closet/marine_personal/rifleman{
+	pixel_x = 8
+	},
+/obj/structure/closet/secure_closet/marine_personal/rifleman{
+	pixel_x = -6;
+	pixel_y = 0
+	},
+/turf/open/floor/almayer/plate,
+/area/golden_arrow/cryo_cells)
+"ahG" = (
+/turf/open/floor/almayer/edge/smooth,
+/area/golden_arrow/cryo_cells)
+"ahL" = (
+/obj/structure/surface/table/reinforced/almayer_B,
+/obj/item/clothing/ears/earmuffs,
+/obj/item/clothing/glasses/sunglasses/big/orange,
+/turf/open/space/basic,
+/area/golden_arrow/prep_hallway)
+"ahM" = (
+/obj/structure/machinery/door/window,
+/turf/open/floor/almayer,
+/area/golden_arrow/prep_hallway)
+"ahO" = (
+/obj/structure/weightmachine/weightlifter,
+/turf/open/floor/almayer,
+/area/golden_arrow/prep_hallway)
+"ahP" = (
+/obj/structure/cable/heavyduty/west_east,
+/obj/structure/pipes/standard/simple/hidden/supply{
+	dir = 4
+	},
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/cable{
+	icon_state = "4-8"
+	},
+/turf/open/floor/plating/plating_catwalk,
+/area/golden_arrow/prep_hallway)
+"ahQ" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/turf/open/floor/almayer/edge/smooth/north,
+/area/golden_arrow/cryo_cells)
+"ahS" = (
+/obj/structure/closet/secure_closet/marine_personal/corpsman{
+	pixel_x = 8
+	},
+/obj/structure/closet/secure_closet/marine_personal/corpsman{
+	pixel_x = -7;
+	pixel_y = 0
+	},
+/turf/open/floor/almayer/plate,
+/area/golden_arrow/cryo_cells)
+"ahU" = (
+/obj/structure/sign/poster/propaganda,
+/turf/closed/wall/almayer,
+/area/golden_arrow/prep_hallway)
+"ahW" = (
+/obj/structure/reagent_dispensers/water_cooler/stacks{
+	pixel_x = -3;
+	pixel_y = 12
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/prep_hallway)
+"ahX" = (
+/obj/structure/cable/heavyduty/west_east,
+/obj/structure/pipes/standard/simple/hidden/supply{
+	dir = 4
+	},
+/obj/structure/cable{
+	icon_state = "4-8"
+	},
+/obj/structure/punching_bag,
+/turf/open/floor/plating/plating_catwalk,
+/area/golden_arrow/prep_hallway)
+"aie" = (
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/almayer/bluefull2,
+/area/golden_arrow/prep_hallway)
+"aif" = (
+/turf/open/floor/prison/darkyellowfull2,
+/area/golden_arrow/prep_hallway)
+"aik" = (
+/obj/structure/closet/secure_closet/marine_personal/platoon_leader{
+	pixel_x = -7
+	},
+/obj/structure/closet/secure_closet/marine_personal/platoon_leader{
+	pixel_x = 8;
+	pixel_y = 0
+	},
+/turf/open/floor/almayer/plate,
+/area/golden_arrow/cryo_cells)
+"aim" = (
+/obj/structure/closet/secure_closet/marine_personal/corpsman{
+	pixel_x = 8
+	},
+/obj/structure/closet/secure_closet/marine_personal/rifleman{
+	pixel_x = -7
+	},
+/turf/open/floor/almayer/plate,
+/area/golden_arrow/cryo_cells)
+"ain" = (
+/obj/effect/decal/cleanable/hybrisa/dirt,
+/turf/open/floor/almayer,
+/area/golden_arrow/prep_hallway)
+"aio" = (
+/obj/effect/decal/cleanable/dirt/alt_dirt,
+/obj/structure/pipes/standard/simple/hidden/supply{
+	dir = 6
+	},
+/obj/structure/cable/heavyduty/east_south,
+/turf/open/floor/almayer,
+/area/golden_arrow/prep_hallway)
+"aip" = (
+/obj/structure/pipes/vents/scrubber,
+/obj/structure/cable/heavyduty,
+/obj/structure/cable{
+	icon_state = "0-2";
+	layer = 2.36;
+	pixel_y = -3
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/prep_hallway)
+"aiw" = (
+/obj/structure/cable{
+	icon_state = "1-4"
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/prep_hallway)
+"aiA" = (
+/obj/structure/weightmachine/weightlifter,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/almayer,
+/area/golden_arrow/prep_hallway)
+"aiC" = (
+/obj/structure/pipes/standard/simple/hidden/supply{
+	dir = 4
+	},
+/obj/structure/cable{
+	icon_state = "4-8"
+	},
+/obj/structure/cable/heavyduty/west_east,
+/turf/open/floor/almayer,
+/area/golden_arrow/prep_hallway)
+"aiE" = (
+/obj/structure/barricade/handrail/boxing_ring{
+	dir = 4;
+	pixel_x = 0;
+	pixel_y = 0
+	},
+/obj/structure/barricade/handrail/boxing_ring{
+	pixel_x = -4;
+	pixel_y = 3;
+	dir = 1
+	},
+/turf/open/floor/prison/whitefull2,
+/area/golden_arrow/prep_hallway)
+"aiF" = (
+/obj/structure/barricade/handrail/boxing_ring{
+	dir = 4
+	},
+/turf/open/floor/prison/whitefull2,
+/area/golden_arrow/prep_hallway)
+"aiI" = (
+/obj/structure/barricade/handrail/boxing_ring{
+	pixel_x = -1;
+	pixel_y = 0
+	},
+/obj/structure/barricade/handrail/boxing_ring{
+	dir = 4;
+	pixel_x = 0;
+	pixel_y = 2
+	},
+/turf/open/floor/prison/whitefull2,
+/area/golden_arrow/prep_hallway)
+"aiJ" = (
+/obj/structure/closet/secure_closet/marine_personal/platoon_commander{
+	pixel_x = 8;
+	pixel_y = 0
+	},
+/obj/structure/closet/secure_closet/marine_personal/platoon_commander{
+	pixel_x = -7;
+	pixel_y = 0
+	},
+/turf/open/floor/almayer/plate,
+/area/golden_arrow/cryo_cells)
+"aiR" = (
+/obj/structure/machinery/cm_vending/sorted/medical/wall_med/limited,
+/turf/closed/wall/almayer/outer,
+/area/golden_arrow/prep_hallway)
+"aiS" = (
+/obj/structure/machinery/light/double/blue/golden_arrow{
+	dir = 4
+	},
+/obj/structure/surface/table/reinforced/almayer_B,
+/obj/item/prop/magazine/boots/n054,
+/obj/item/prop/magazine/boots/n055,
+/obj/item/prop/magazine/boots/n056,
+/obj/item/prop/magazine/boots/n067,
+/obj/item/prop/magazine/boots/n117,
+/obj/item/prop/magazine/boots/n150,
+/obj/item/prop/magazine/boots/n160,
+/turf/open/floor/almayer,
+/area/golden_arrow/prep_hallway)
+"aiW" = (
+/obj/structure/pipes/standard/simple/hidden/supply{
+	dir = 4
+	},
+/obj/structure/cable/heavyduty/west_east,
+/turf/open/floor/almayer,
+/area/golden_arrow/prep_hallway)
+"aiZ" = (
+/obj/structure/machinery/light/double/blue/golden_arrow{
+	dir = 4
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/prep_hallway)
+"aja" = (
+/obj/structure/machinery/power/apc/power/east,
+/obj/structure/cable{
+	icon_state = "0-8";
+	layer = 2.36
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/prep_hallway)
+"ajf" = (
+/obj/item/ammo_box/magazine/nade_box/training,
+/obj/structure/surface/table/reinforced/almayer_B,
+/turf/open/floor/almayer,
+/area/golden_arrow/prep_hallway)
+"ajg" = (
+/obj/item/ammo_box/magazine/mk1/large/rubber{
+	pixel_x = 0;
+	pixel_y = 8
+	},
+/obj/item/ammo_box/magazine/shotgun/beanbag,
+/obj/structure/surface/table/reinforced/almayer_B,
+/turf/open/floor/almayer,
+/area/golden_arrow/prep_hallway)
+"ajh" = (
+/obj/structure/machinery/vending/cola{
+	pixel_x = 0;
+	pixel_y = 11
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/prep_hallway)
+"ajj" = (
+/obj/structure/machinery/power/apc/power/east,
+/obj/structure/cable{
+	icon_state = "0-2";
+	layer = 2.36;
+	pixel_y = -3;
+	pixel_x = -1
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/prep_hallway)
+"ajl" = (
+/obj/structure/pipes/standard/simple/hidden/supply{
+	dir = 4
+	},
+/obj/structure/cable{
+	icon_state = "1-8"
+	},
+/obj/structure/cable/heavyduty/west_east,
+/turf/open/floor/almayer,
+/area/golden_arrow/prep_hallway)
+"ajn" = (
+/obj/structure/closet/boxinggloves,
+/turf/open/floor/almayer,
+/area/golden_arrow/prep_hallway)
+"ajo" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/prop/invuln/overhead_pipe{
+	icon = 'icons/obj/structures/props/almayer_props.dmi';
+	icon_state = "wallpipe_2";
+	pixel_y = -1
+	},
+/obj/structure/machinery/light/double/blue/golden_arrow{
+	light_power = 0.7
+	},
+/turf/open/floor/almayer/mono,
+/area/golden_arrow/cryo_cells)
+"ajp" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/prop/invuln/overhead_pipe{
+	icon = 'icons/obj/structures/props/almayer_props.dmi';
+	icon_state = "wallpipe_2";
+	pixel_y = -1
+	},
+/obj/structure/prop/invuln/overhead_pipe{
+	icon = 'icons/obj/structures/props/almayer_props.dmi';
+	icon_state = "wallpipe_3";
+	pixel_y = 22
+	},
+/obj/structure/machinery/light/double/blue/golden_arrow{
+	dir = 1;
+	light_power = 0.7
+	},
+/turf/open/floor/almayer/mono,
+/area/golden_arrow/cryo_cells)
+"ajv" = (
+/obj/structure/sign/safety/firingrange,
+/turf/closed/wall/almayer/outer,
+/area/golden_arrow/prep_hallway)
+"ajw" = (
+/obj/structure/machinery/door/airlock/multi_tile/almayer/almayer/glass{
+	dir = 1;
+	name = "\improper Evac Lockers"
+	},
+/obj/structure/pipes/standard/simple/hidden/supply{
+	dir = 4
+	},
+/obj/structure/cable/heavyduty/west_east,
+/turf/open/floor/almayer,
+/area/golden_arrow/prep_hallway)
+"ajx" = (
+/obj/structure/pipes/standard/simple/hidden/supply,
+/obj/structure/cable/heavyduty/west_east,
+/turf/open/floor/plating/plating_catwalk,
+/area/golden_arrow/prep_hallway)
+"ajz" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/machinery/camera/autoname/golden_arrow{
+	dir = 4
+	},
+/obj/structure/bed/chair/comfy,
+/turf/open/floor/almayer/edge/smooth/endcap_left/west,
+/area/golden_arrow/cryo_cells)
+"ajC" = (
+/obj/structure/machinery/light/double/blue/golden_arrow{
+	dir = 8;
+	light_power = 0.7
+	},
+/obj/structure/surface/table/almayer,
+/turf/open/floor/almayer/edge/smooth/west,
+/area/golden_arrow/cryo_cells)
+"ajD" = (
+/obj/structure/bed/chair/comfy{
+	dir = 1
+	},
+/turf/open/floor/almayer/edge/smooth/endcap_right/west,
+/area/golden_arrow/cryo_cells)
+"ajE" = (
+/obj/structure/pipes/vents/scrubber{
+	dir = 4
+	},
+/obj/structure/cable/heavyduty/west_east,
+/obj/structure/cable/heavyduty/north_west,
+/turf/open/floor/almayer,
+/area/golden_arrow/prep_hallway)
+"ajJ" = (
+/obj/structure/pipes/standard/manifold/hidden/supply{
+	dir = 4
+	},
+/obj/structure/cable/heavyduty/north_west_south,
+/turf/open/floor/plating/plating_catwalk,
+/area/golden_arrow/prep_hallway)
+"ajK" = (
+/obj/structure/pipes/standard/simple/hidden/supply{
+	dir = 6
+	},
+/obj/structure/cable/heavyduty/north_east_south,
+/turf/open/floor/almayer,
+/area/golden_arrow/prep_hallway)
+"ajL" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "cargo_arrow";
+	color = "#E10600";
+	dir = 4
+	},
+/obj/structure/pipes/standard/simple/hidden/supply{
+	dir = 9
+	},
+/obj/structure/cable/heavyduty/north_west,
+/turf/open/floor/almayer,
+/area/golden_arrow/prep_hallway)
+"ajN" = (
+/obj/structure/disposalpipe/segment{
+	dir = 8
+	},
+/turf/closed/wall/almayer/outer,
+/area/golden_arrow/supply)
+"ajP" = (
+/obj/structure/cable/heavyduty/west_east,
+/obj/structure/pipes/standard/simple/hidden/supply{
+	dir = 4
+	},
+/obj/structure/machinery/light/double/blue/golden_arrow{
+	dir = 1
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/prep_hallway)
+"ajQ" = (
+/turf/open/floor/almayer/empty/requisitions,
+/area/supply/station)
+"ajS" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/machinery/door/poddoor/railing{
+	id = "supply_elevator_railing"
+	},
+/obj/structure/machinery/light/double/blue/golden_arrow{
+	dir = 8
+	},
+/turf/open/floor/almayer/orange/north,
+/area/golden_arrow/supply)
+"ajT" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/machinery/light/double/blue/golden_arrow{
+	dir = 8
+	},
+/obj/vehicle/powerloader{
+	dir = 4
+	},
+/turf/open/floor/almayer/cargo,
+/area/golden_arrow/supply)
+"ajW" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/machinery/power/apc/power/west,
+/obj/structure/cable{
+	icon_state = "0-4";
+	layer = 2.36
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/supply)
+"ajY" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/vehicle/powerloader{
+	dir = 4
+	},
+/turf/open/floor/almayer/cargo,
+/area/golden_arrow/supply)
+"aka" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/machinery/light/double/blue/golden_arrow{
+	dir = 8
+	},
+/obj/structure/disposalpipe/segment{
+	dir = 8
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/supply)
+"ake" = (
+/obj/structure/machinery/recharge_station{
+	desc = "Where the cargo department's Working Joe used to charge before it tragically fell into the ASRS elevator three years ago. The replacement still hasn't arrived.";
+	name = "Working Joe charging station"
+	},
+/obj/structure/machinery/light/double/blue/golden_arrow{
+	dir = 1;
+	light_power = 0.7
+	},
+/turf/open/floor/almayer/test_floor4,
+/area/golden_arrow/supply)
+"akf" = (
+/obj/structure/closet/crate/freezer/cooler{
+	pixel_x = -7
+	},
+/obj/structure/largecrate/random/mini/ammo{
+	pixel_x = 10;
+	pixel_y = -4
+	},
+/obj/item/reagent_container/food/drinks/cans/aspen,
+/obj/item/reagent_container/food/drinks/cans/aspen,
+/obj/item/reagent_container/food/drinks/cans/aspen,
+/obj/item/reagent_container/food/drinks/cans/aspen,
+/obj/structure/sign/safety/storage{
+	pixel_x = -24
+	},
+/turf/open/floor/almayer/test_floor4,
+/area/golden_arrow/supply)
+"akh" = (
+/obj/structure/closet/coffin/woodencrate,
+/obj/item/frame/table/wood/poor,
+/obj/item/frame/table/wood/poor,
+/turf/open/floor/almayer/test_floor4,
+/area/golden_arrow/supply)
+"aki" = (
+/obj/structure/closet/crate/ammo,
+/obj/structure/machinery/door_control{
+	id = "crate_room3";
+	name = "storage shutters";
+	pixel_x = -26
+	},
+/obj/effect/decal/cleanable/cobweb2/dynamic,
+/obj/structure/machinery/light/double/blue/golden_arrow,
+/turf/open/floor/almayer/test_floor5,
+/area/golden_arrow/supply)
+"akj" = (
+/obj/structure/surface/table/reinforced/black,
+/obj/item/ashtray/plastic{
+	icon_state = "ashtray_full_bl";
+	pixel_x = 5;
+	pixel_y = 1
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/prep_hallway)
+"akl" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/machinery/door/poddoor/railing{
+	id = "supply_elevator_railing"
+	},
+/turf/open/floor/almayer/orange/north,
+/area/golden_arrow/supply)
+"akn" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/cable/heavyduty/east,
+/obj/structure/cable{
+	icon_state = "0-8";
+	layer = 2.36
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/supply)
+"akq" = (
+/obj/structure/pipes/vents/pump,
+/obj/structure/disposalpipe/segment{
+	dir = 8
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/supply)
+"akr" = (
+/turf/open/floor/almayer/test_floor5,
+/area/golden_arrow/supply)
+"akw" = (
+/obj/effect/decal/cleanable/generic,
+/obj/effect/decal/warning_stripes{
+	icon_state = "W"
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/supply)
+"akz" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "W"
+	},
+/turf/open/floor/plating/plating_catwalk,
+/area/golden_arrow/supply)
+"akA" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "S"
+	},
+/obj/effect/decal/warning_stripes{
+	icon_state = "W"
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/supply)
+"akB" = (
+/obj/structure/largecrate,
+/obj/structure/prop/server_equipment/laptop{
+	pixel_x = 1;
+	pixel_y = 10
+	},
+/turf/open/floor/almayer/test_floor4,
+/area/golden_arrow/supply)
+"akD" = (
+/obj/structure/cable/heavyduty/west_east,
+/obj/structure/machinery/camera/autoname/almayer,
+/obj/structure/pipes/standard/simple/hidden/supply{
+	dir = 4
+	},
+/obj/structure/machinery/light/double/blue/golden_arrow{
+	dir = 1
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/prep_hallway)
+"akH" = (
+/obj/effect/landmark/supply_elevator,
+/turf/open/floor/almayer/empty/requisitions,
+/area/supply/station)
+"akI" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/machinery/door/poddoor/railing{
+	id = "supply_elevator_railing"
+	},
+/obj/structure/roof/cargocrane_tracks/vertical{
+	pixel_x = 0;
+	pixel_y = -18
+	},
+/obj/structure/roof/cargocrane_tracks/vertical/endcap1,
+/turf/open/floor/almayer/orange/north,
+/area/golden_arrow/supply)
+"akP" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/roof/cargocrane_tracks/vertical{
+	pixel_x = 0;
+	pixel_y = -18
+	},
+/turf/open/floor/almayer/cargo_arrow/north,
+/area/golden_arrow/supply)
+"akQ" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/roof/cargocrane_tracks/vertical{
+	pixel_x = 0;
+	pixel_y = -18
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/supply)
+"akS" = (
+/obj/structure/roof/cargocrane_tracks/vertical{
+	pixel_x = 0;
+	pixel_y = -18
+	},
+/obj/structure/cable/heavyduty/west_east,
+/turf/open/floor/almayer,
+/area/golden_arrow/supply)
+"akU" = (
+/obj/structure/roof/cargocrane_tracks/tjoint3{
+	pixel_x = 0;
+	pixel_y = 14
+	},
+/obj/structure/pipes/standard/simple/hidden/supply{
+	dir = 4
+	},
+/obj/structure/disposalpipe/segment{
+	dir = 8
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/supply)
+"akW" = (
+/obj/structure/roof/cargocrane_tracks/vertical{
+	pixel_x = 0;
+	pixel_y = 14
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/supply)
+"akX" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/roof/cargocrane_tracks/vertical{
+	pixel_x = 0;
+	pixel_y = 14
+	},
+/obj/structure/roof/cargocrane_tracks/vertical/endcap2,
+/turf/open/floor/almayer,
+/area/golden_arrow/supply)
+"ald" = (
+/turf/open/floor/almayer/test_floor4,
+/area/golden_arrow/supply)
+"ale" = (
+/obj/structure/surface/rack,
+/turf/open/floor/almayer/cargo,
+/area/golden_arrow/supply)
+"alg" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "S"
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/supply)
+"alh" = (
+/obj/structure/closet/crate/secure/ammo,
+/obj/item/ammo_box/magazine/mk1,
+/turf/open/floor/almayer,
+/area/golden_arrow/supply)
+"alj" = (
+/obj/structure/pipes/standard/simple/hidden/supply,
+/obj/structure/cable/heavyduty{
+	icon_state = "1-2"
+	},
+/obj/structure/disposalpipe/segment,
+/obj/structure/bed/chair/comfy{
+	dir = 4
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/cryo_cells)
+"alk" = (
+/obj/structure/machinery/light/double/blue/golden_arrow,
+/turf/open/floor/almayer,
+/area/golden_arrow/prep_hallway)
+"alo" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/pipes/standard/simple/hidden/supply{
+	dir = 6
+	},
+/turf/open/floor/almayer/cargo_arrow/north,
+/area/golden_arrow/supply)
+"alq" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/cable/heavyduty/north_south,
+/obj/structure/pipes/standard/simple/hidden/supply,
+/obj/structure/disposalpipe/segment{
+	dir = 4;
+	icon_state = "pipe-c"
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/supply)
+"alv" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/cable/heavyduty/north_south,
+/obj/structure/pipes/standard/simple/hidden/supply,
+/obj/structure/disposalpipe/segment{
+	dir = 1
+	},
+/turf/open/floor/plating/plating_catwalk,
+/area/golden_arrow/supply)
+"aly" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/cable/heavyduty/north_west_south,
+/obj/structure/pipes/standard/simple/hidden/supply,
+/obj/structure/disposalpipe/segment{
+	dir = 1
+	},
+/turf/open/floor/plating/plating_catwalk,
+/area/golden_arrow/supply)
+"alB" = (
+/obj/structure/cable/heavyduty/north_south,
+/obj/structure/pipes/standard/simple/hidden/supply,
+/obj/structure/disposalpipe/segment{
+	dir = 1
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/supply)
+"alF" = (
+/obj/structure/roof/cargocrane_tracks/horizontal{
+	pixel_y = 14
+	},
+/obj/structure/cable/heavyduty/north_east_west,
+/obj/structure/pipes/standard/manifold/hidden/supply,
+/obj/structure/disposalpipe/junction{
+	dir = 8
+	},
+/turf/open/floor/plating/plating_catwalk,
+/area/golden_arrow/supply)
+"alH" = (
+/obj/structure/largecrate/empty,
+/turf/open/floor/almayer,
+/area/golden_arrow/supply)
+"alJ" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/machinery/door/poddoor/railing{
+	id = "supply_elevator_railing"
+	},
+/obj/structure/machinery/light/double/blue/golden_arrow{
+	dir = 4
+	},
+/turf/open/floor/almayer/orange/north,
+/area/golden_arrow/supply)
+"alM" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/pipes/standard/simple/hidden/supply{
+	dir = 4
+	},
+/turf/open/floor/almayer/cargo_arrow/north,
+/area/golden_arrow/supply)
+"alO" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/supply)
+"alQ" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/roof/cargocrane_tracks/horizontal{
+	pixel_y = 14
+	},
+/obj/structure/cable/heavyduty/west_east,
+/obj/structure/pipes/standard/simple/hidden/supply{
+	dir = 4
+	},
+/obj/structure/disposalpipe/segment{
+	dir = 8
+	},
+/turf/open/floor/plating/plating_catwalk,
+/area/golden_arrow/supply)
+"alU" = (
+/obj/structure/largecrate/empty/case/double,
+/turf/open/floor/almayer,
+/area/golden_arrow/supply)
+"alZ" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/bed/chair/comfy{
+	buckling_y = 2;
+	dir = 8;
+	pixel_y = 2
+	},
+/turf/open/floor/almayer/mono,
+/area/golden_arrow/cryo_cells)
+"amc" = (
+/obj/structure/window/framed/almayer/hull,
+/turf/open/space/basic,
+/area/golden_arrow/supply)
+"amg" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/pipes/standard/simple/hidden/supply{
+	dir = 4
+	},
+/obj/structure/barricade/handrail{
+	dir = 8;
+	pixel_x = -1
+	},
+/obj/structure/machinery/vending/coffee{
+	pixel_x = 0;
+	pixel_y = 16
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/supply)
+"amj" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/obj/structure/barricade/handrail{
+	dir = 8;
+	pixel_x = -1
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/supply)
+"amk" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/barricade/handrail{
+	dir = 8;
+	pixel_x = -1
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/supply)
+"aml" = (
+/obj/structure/barricade/handrail{
+	dir = 8;
+	pixel_x = -1
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/supply)
+"amp" = (
+/obj/structure/roof/cargocrane_tracks/horizontal{
+	pixel_y = 14
+	},
+/obj/structure/cable/heavyduty/west_east,
+/obj/structure/pipes/standard/simple/hidden/supply{
+	dir = 4
+	},
+/obj/structure/disposalpipe/segment{
+	dir = 8
+	},
+/turf/open/floor/plating/plating_catwalk,
+/area/golden_arrow/supply)
+"amr" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/turf/open/floor/almayer/test_floor5,
+/area/golden_arrow/supply)
+"amt" = (
+/obj/structure/largecrate/random/mini/chest{
+	pixel_x = 4
+	},
+/obj/effect/decal/warning_stripes{
+	icon_state = "E";
+	pixel_x = 1
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/supply)
+"amv" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "E";
+	pixel_x = 1
+	},
+/turf/open/floor/plating/plating_catwalk,
+/area/golden_arrow/supply)
+"amx" = (
+/obj/effect/decal/cleanable/blood/oil,
+/obj/effect/decal/warning_stripes{
+	icon_state = "S"
+	},
+/obj/effect/decal/warning_stripes{
+	icon_state = "E";
+	pixel_x = 1
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/supply)
+"amz" = (
+/obj/structure/closet/coffin/woodencrate,
+/obj/structure/largecrate/random/mini/wooden{
+	pixel_x = 4;
+	pixel_y = 6
+	},
+/obj/item/storage/box/mre,
+/obj/item/storage/box/mre,
+/turf/open/floor/almayer/test_floor4,
+/area/golden_arrow/supply)
+"amD" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/surface/rack,
+/obj/item/storage/toolbox/mechanical,
+/turf/open/floor/almayer,
+/area/golden_arrow/supply)
+"amE" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/surface/table/almayer,
+/obj/structure/machinery/prop/almayer/computer/PC{
+	dir = 4;
+	pixel_y = 3
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/supply)
+"amH" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/bed/chair/comfy,
+/turf/open/floor/almayer,
+/area/golden_arrow/supply)
+"amK" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/surface/table/reinforced/almayer_B,
+/obj/structure/machinery/door/window/southleft,
+/obj/item/tool/stamp/denied{
+	pixel_x = 3;
+	pixel_y = 8
+	},
+/obj/item/tool/stamp/ro{
+	pixel_x = -7;
+	pixel_y = 8
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/supply)
+"amN" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/pipes/standard/simple/hidden/supply{
+	dir = 4
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/supply)
+"amO" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/roof/cargocrane_tracks/horizontal{
+	pixel_y = 14
+	},
+/obj/structure/cable/heavyduty/west_east,
+/obj/structure/pipes/standard/simple/hidden/supply{
+	dir = 4
+	},
+/obj/structure/disposalpipe/segment{
+	dir = 8
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/supply)
+"amR" = (
+/obj/structure/largecrate,
+/obj/item/folded_tent/reqs{
+	pixel_x = -3;
+	pixel_y = 10
+	},
+/obj/structure/machinery/light/double/blue/golden_arrow{
+	dir = 1;
+	light_power = 0.7
+	},
+/turf/open/floor/almayer/test_floor4,
+/area/golden_arrow/supply)
+"amV" = (
+/obj/structure/largecrate/random/mini/small_case/b{
+	pixel_x = 8;
+	pixel_y = -1
+	},
+/obj/structure/largecrate/random/mini/small_case/c{
+	pixel_x = -7;
+	pixel_y = -1
+	},
+/obj/structure/largecrate/random/mini/small_case{
+	pixel_x = -1;
+	pixel_y = 9
+	},
+/obj/item/trash/crushed_cup{
+	pixel_y = 12
+	},
+/turf/open/floor/almayer/test_floor4,
+/area/golden_arrow/supply)
+"amX" = (
+/obj/structure/closet/crate/trashcart,
+/obj/item/trash/boonie,
+/obj/item/trash/chunk/hunk,
+/obj/item/trash/crushed_cup,
+/obj/item/trash/uscm_mre,
+/turf/open/floor/almayer/test_floor4,
+/area/golden_arrow/supply)
+"amY" = (
+/obj/structure/prop/cash_register/broken,
+/obj/structure/machinery/light/double/blue/golden_arrow,
+/turf/open/floor/almayer/test_floor5,
+/area/golden_arrow/supply)
+"amZ" = (
+/obj/structure/cable/heavyduty/west_east,
+/obj/structure/machinery/camera/autoname/almayer,
+/obj/structure/machinery/light/double/blue/golden_arrow{
+	dir = 1
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/prep_hallway)
+"anb" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/machinery/light/double/blue/golden_arrow{
+	dir = 1
+	},
+/obj/structure/surface/rack,
+/obj/item/storage/toolbox/electrical,
+/turf/open/floor/almayer,
+/area/golden_arrow/supply)
+"ane" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/cable/heavyduty/east_south,
+/obj/structure/pipes/standard/simple/hidden/supply{
+	dir = 6
+	},
+/turf/open/floor/plating/plating_catwalk,
+/area/golden_arrow/supply)
+"ang" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/pipes/standard/simple/hidden/supply,
+/turf/open/floor/almayer,
+/area/golden_arrow/supply)
+"anh" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/pipes/standard/simple/hidden/supply,
+/obj/structure/disposalpipe/segment{
+	dir = 4;
+	icon_state = "pipe-c"
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/supply)
+"anj" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/machinery/door/airlock/almayer/marine/requisitions{
+	dir = 2
+	},
+/obj/structure/pipes/standard/simple/hidden/supply,
+/obj/structure/disposalpipe/segment{
+	dir = 1
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/supply)
+"anl" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/pipes/standard/simple/hidden/supply{
+	dir = 9
+	},
+/obj/structure/disposalpipe/segment{
+	dir = 1
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/supply)
+"ann" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/machinery/light/double/blue/golden_arrow{
+	dir = 4
+	},
+/obj/structure/disposalpipe/segment{
+	dir = 8;
+	icon_state = "pipe-c"
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/supply)
+"anq" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/machinery/computer/supplycomp,
+/turf/open/floor/almayer,
+/area/golden_arrow/supply)
+"ant" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/machinery/disposal,
+/obj/structure/disposalpipe/trunk,
+/turf/open/floor/almayer,
+/area/golden_arrow/supply)
+"any" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "W";
+	layer = 3.3
+	},
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/effect/decal/warning_stripes{
+	icon_state = "cargo_arrow";
+	dir = 4
+	},
+/obj/structure/disposalpipe/segment,
+/turf/open/floor/almayer/edge/east,
+/area/golden_arrow/supply)
+"anA" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "W";
+	layer = 3.3
+	},
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/roof/cargocrane_tracks/horizontal{
+	pixel_y = 14
+	},
+/obj/effect/decal/warning_stripes{
+	icon_state = "cargo_arrow";
+	dir = 4
+	},
+/obj/structure/cable/heavyduty{
+	icon_state = "4-8"
+	},
+/obj/structure/pipes/vents/pump{
+	dir = 4
+	},
+/obj/structure/disposalpipe/segment{
+	dir = 8
+	},
+/obj/structure/disposalpipe/segment{
+	dir = 8;
+	icon_state = "pipe-c"
+	},
+/turf/open/floor/almayer/edge/east,
+/area/golden_arrow/supply)
+"anB" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "W";
+	layer = 3.3
+	},
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/effect/decal/warning_stripes{
+	icon_state = "cargo_arrow";
+	dir = 4
+	},
+/obj/structure/machinery/light/double/blue/golden_arrow,
+/turf/open/floor/almayer/edge/east,
+/area/golden_arrow/supply)
+"anD" = (
+/obj/structure/surface/table/reinforced/black,
+/obj/item/ammo_box/magazine/misc/mre/emergency,
+/turf/open/floor/almayer,
+/area/golden_arrow/prep_hallway)
+"anF" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/surface/rack,
+/obj/item/ammo_box/magazine/misc/power_cell,
+/turf/open/floor/almayer,
+/area/golden_arrow/supply)
+"anH" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/pipes/vents/pump,
+/turf/open/floor/almayer,
+/area/golden_arrow/supply)
+"anI" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/disposalpipe/segment{
+	dir = 8
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/supply)
+"anK" = (
+/obj/structure/machinery/door/poddoor/almayer/locked{
+	name = "\improper Cargo Bay Blast Door";
+	id = "cargo 3";
+	dir = 8
+	},
+/turf/open/floor/almayer/test_floor4,
+/area/golden_arrow/supply)
+"anO" = (
+/obj/structure/roof/cargocrane_tracks/horizontal{
+	pixel_y = 14
+	},
+/obj/structure/cable/heavyduty{
+	icon_state = "4-8"
+	},
+/obj/structure/pipes/standard/simple/hidden/supply{
+	dir = 8
+	},
+/obj/structure/disposalpipe/segment{
+	dir = 8
+	},
+/obj/structure/machinery/door/poddoor/almayer/locked{
+	name = "\improper Cargo Bay Blast Door";
+	id = "cargo 3";
+	dir = 8
+	},
+/turf/open/floor/almayer/test_floor4,
+/area/golden_arrow/supply)
+"anP" = (
+/obj/structure/cable/heavyduty/west_east,
+/obj/structure/machinery/light/double/blue/golden_arrow{
+	dir = 1
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/prep_hallway)
+"anR" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/closet/secure_closet/cargotech,
+/turf/open/floor/almayer,
+/area/golden_arrow/supply)
+"anS" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/machinery/computer/supplycomp,
+/obj/structure/disposalpipe/segment{
+	dir = 8;
+	icon_state = "pipe-c"
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/supply)
+"anT" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "E";
+	pixel_x = 1
+	},
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/effect/decal/warning_stripes{
+	icon_state = "cargo_arrow";
+	dir = 8
+	},
+/obj/structure/machinery/light/double/blue/golden_arrow{
+	dir = 1;
+	light_power = 0.7
+	},
+/turf/open/floor/almayer/edge/smooth/west,
+/area/golden_arrow/supply)
+"anX" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "E";
+	pixel_x = 1
+	},
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/effect/decal/warning_stripes{
+	icon_state = "cargo_arrow";
+	dir = 8
+	},
+/obj/structure/machinery/light/double/blue/golden_arrow,
+/turf/open/floor/almayer/edge/smooth/west,
+/area/golden_arrow/supply)
+"anZ" = (
+/obj/structure/closet/secure_closet/smartgunner{
+	req_access_txt = "14;39";
+	req_one_access = list();
+	name = "squad one smartgunner locker"
+	},
+/turf/open/floor/almayer/plate,
+/area/golden_arrow/platoonprep)
+"aod" = (
+/obj/structure/machinery/light/double/blue/golden_arrow{
+	dir = 8
+	},
+/turf/open/floor/almayer/plate,
+/area/golden_arrow/platoonprep)
+"aof" = (
+/obj/structure/cargo_container/kelland/left{
+	layer = 3;
+	opacity = 0;
+	pixel_y = 8
+	},
+/obj/structure/cargo_container/kelland/left{
+	pixel_y = 31;
+	opacity = 0
+	},
+/obj/structure/machinery/camera/autoname/golden_arrow{
+	dir = 4
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/supply)
+"aoh" = (
+/turf/open/floor/almayer/plate,
+/area/golden_arrow/platoonprep)
+"aoi" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/closet/secure_closet/smartgunner{
+	req_access_txt = "14;40";
+	req_one_access = list();
+	name = "squad two smartgunner locker"
+	},
+/turf/open/floor/almayer/plate,
+/area/golden_arrow/platoonprep)
+"aol" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/machinery/door/poddoor/shutters/almayer{
+	dir = 4;
+	id = "squadarmory";
+	name = "\improper Gear Lockers"
+	},
+/obj/structure/closet/secure_closet/smartgunner{
+	req_access_txt = "14;39";
+	req_one_access = list();
+	name = "squad one smartgunner locker"
+	},
+/turf/open/floor/almayer/test_floor4,
+/area/golden_arrow/platoonprep)
+"aoo" = (
+/obj/structure/machinery/door/poddoor/shutters/almayer{
+	dir = 4;
+	id = "squadarmory";
+	name = "\improper Gear Lockers"
+	},
+/obj/structure/closet/secure_closet/platoon_sergeant,
+/turf/open/floor/almayer/test_floor4,
+/area/golden_arrow/platoonprep)
+"aov" = (
+/obj/structure/bed/chair/comfy/bench/north/east{
+	dir = 2
+	},
+/obj/structure/prop/almayer/sadar_decoration{
+	pixel_y = 29
+	},
+/obj/item/stack/sheet/metal/large_stack,
+/obj/item/stack/sheet/metal/large_stack,
+/obj/item/stack/sheet/metal/large_stack,
+/obj/item/stack/sheet/metal/large_stack,
+/obj/item/stack/sheet/metal/large_stack,
+/obj/item/stack/sheet/metal/large_stack,
+/obj/item/stack/sheet/metal/large_stack,
+/obj/item/stack/sheet/metal/large_stack,
+/obj/item/stack/sheet/metal/large_stack,
+/obj/item/stack/sheet/metal/large_stack,
+/obj/item/stack/sheet/metal/large_stack,
+/obj/item/stack/sheet/metal/large_stack,
+/obj/item/stack/sheet/metal/large_stack,
+/obj/item/stack/sheet/metal/large_stack,
+/obj/item/stack/sheet/metal/large_stack,
+/obj/item/stack/sheet/metal/large_stack,
+/obj/item/stack/sheet/metal/large_stack,
+/obj/item/stack/sheet/metal/large_stack,
+/obj/item/stack/sheet/metal/large_stack,
+/obj/item/stack/sheet/metal/large_stack,
+/obj/item/stack/sheet/metal/large_stack,
+/obj/item/stack/sheet/metal/large_stack,
+/obj/item/stack/sheet/metal/large_stack,
+/obj/item/stack/sheet/metal/large_stack,
+/obj/item/stack/sheet/metal/large_stack,
+/obj/item/stack/sheet/metal/large_stack,
+/obj/item/stack/sheet/metal/large_stack,
+/obj/item/stack/sheet/metal/large_stack,
+/obj/item/stack/sheet/metal/large_stack,
+/obj/item/stack/sheet/metal/large_stack,
+/turf/open/floor/almayer/plate,
+/area/golden_arrow/platoonprep)
+"aoy" = (
+/obj/structure/bed/chair/comfy/bench/mid/east,
+/obj/item/stack/sheet/plasteel/large_stack,
+/obj/item/stack/sheet/plasteel/large_stack,
+/obj/item/stack/sheet/plasteel/large_stack,
+/obj/item/stack/sheet/plasteel/large_stack,
+/obj/item/stack/sheet/plasteel/large_stack,
+/obj/item/stack/sheet/plasteel/large_stack,
+/obj/item/stack/sheet/plasteel/large_stack,
+/obj/item/stack/sheet/plasteel/large_stack,
+/obj/item/stack/sheet/plasteel/large_stack,
+/obj/item/stack/sheet/plasteel/large_stack,
+/obj/item/stack/sheet/plasteel/large_stack,
+/obj/item/stack/sheet/plasteel/large_stack,
+/obj/item/stack/sheet/plasteel/large_stack,
+/obj/item/stack/sheet/plasteel/large_stack,
+/obj/item/stack/sheet/plasteel/large_stack,
+/obj/item/stack/sheet/plasteel/large_stack,
+/obj/item/stack/sheet/plasteel/large_stack,
+/obj/item/stack/sheet/plasteel/large_stack,
+/obj/item/stack/sheet/plasteel/large_stack,
+/obj/item/stack/sheet/plasteel/large_stack,
+/turf/open/floor/almayer/plate,
+/area/golden_arrow/platoonprep)
+"aoB" = (
+/obj/structure/bed/chair/comfy/bench/mid/east,
+/obj/item/stack/sandbags/large_stack,
+/obj/item/stack/sandbags/large_stack,
+/obj/item/stack/sandbags/large_stack,
+/obj/item/stack/sandbags/large_stack,
+/obj/item/stack/sandbags/large_stack,
+/obj/item/stack/sandbags/large_stack,
+/obj/item/stack/sandbags/large_stack,
+/obj/item/stack/sandbags/large_stack,
+/obj/item/stack/sandbags/large_stack,
+/obj/item/stack/sandbags/large_stack,
+/obj/item/stack/sandbags/large_stack,
+/obj/item/stack/sandbags/large_stack,
+/obj/item/stack/sandbags/large_stack,
+/obj/item/stack/sandbags/large_stack,
+/obj/item/stack/sandbags/large_stack,
+/obj/item/stack/sandbags/large_stack,
+/obj/item/stack/sandbags/large_stack,
+/obj/item/stack/sandbags/large_stack,
+/obj/item/stack/sandbags/large_stack,
+/obj/item/stack/sandbags/large_stack,
+/obj/item/stack/sandbags/large_stack,
+/obj/item/stack/sandbags/large_stack,
+/obj/item/stack/sandbags/large_stack,
+/obj/item/stack/sandbags/large_stack,
+/obj/item/stack/sandbags/large_stack,
+/obj/item/stack/sandbags/large_stack,
+/obj/item/stack/sandbags/large_stack,
+/obj/item/stack/sandbags/large_stack,
+/obj/item/stack/sandbags/large_stack,
+/obj/item/stack/sandbags/large_stack,
+/obj/item/stack/sandbags/large_stack,
+/obj/item/stack/sandbags/large_stack,
+/obj/item/stack/sandbags/large_stack,
+/obj/item/stack/sandbags/large_stack,
+/obj/item/stack/sandbags/large_stack,
+/obj/item/stack/sandbags/large_stack,
+/obj/item/stack/sandbags/large_stack,
+/obj/item/stack/sandbags/large_stack,
+/obj/item/stack/sandbags/large_stack,
+/obj/item/stack/sandbags/large_stack,
+/obj/item/stack/sandbags/large_stack,
+/obj/item/stack/sandbags/large_stack,
+/obj/item/stack/sandbags/large_stack,
+/obj/item/stack/sandbags/large_stack,
+/obj/item/stack/sandbags/large_stack,
+/obj/item/stack/sandbags/large_stack,
+/obj/item/stack/sandbags/large_stack,
+/obj/item/stack/sandbags/large_stack,
+/obj/item/stack/sandbags/large_stack,
+/obj/item/stack/sandbags/large_stack,
+/obj/item/stack/sandbags/large_stack,
+/obj/item/stack/sandbags/large_stack,
+/obj/item/stack/sandbags/large_stack,
+/obj/item/stack/sandbags/large_stack,
+/obj/item/stack/sandbags/large_stack,
+/obj/item/stack/sandbags/large_stack,
+/turf/open/floor/almayer/plate,
+/area/golden_arrow/platoonprep)
+"aoD" = (
+/obj/structure/bed/chair/comfy/bench/south/east,
+/turf/open/floor/almayer/plate,
+/area/golden_arrow/platoonprep)
+"aoF" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/pipes/standard/simple/hidden/supply,
+/obj/structure/cable/heavyduty{
+	icon_state = "1-2"
+	},
+/obj/structure/disposalpipe/segment,
+/turf/open/floor/plating/plating_catwalk,
+/area/golden_arrow/platoonprep)
+"aoG" = (
+/obj/structure/machinery/cm_vending/sorted/cargo_guns/squad{
+	req_one_access_txt = "8;12;39;40";
+	req_one_access = list()
+	},
+/turf/open/floor/almayer/plate,
+/area/golden_arrow/platoonprep)
+"aoH" = (
+/obj/effect/decal/warning_stripes{
+	icon_state = "N";
+	pixel_y = 1
+	},
+/obj/structure/prop/invuln/overhead_pipe{
+	dir = 4;
+	pixel_y = 19;
+	pixel_x = -15
+	},
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/turf/open/floor/almayer/edge/smooth/north,
+/area/golden_arrow/briefing)
+"aoJ" = (
+/obj/structure/cable/heavyduty/west_east,
+/obj/structure/machinery/light/double/blue/golden_arrow{
+	dir = 4
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/prep_hallway)
+"aoK" = (
+/obj/structure/surface/table/almayer,
+/obj/item/trash/crushed_cup,
+/obj/item/reagent_container/food/drinks/cup{
+	pixel_x = -5;
+	pixel_y = 9
+	},
+/obj/item/spacecash/c10{
+	pixel_x = 5;
+	pixel_y = 10
+	},
+/obj/item/ashtray/plastic{
+	pixel_x = 5;
+	pixel_y = -10
+	},
+/obj/structure/machinery/light/double/blue/golden_arrow{
+	dir = 4
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/prep_hallway)
+"aoM" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/pipes/standard/simple/hidden/supply,
+/obj/structure/cable/heavyduty{
+	icon_state = "1-2"
+	},
+/obj/structure/disposalpipe/segment{
+	dir = 1
+	},
+/turf/open/floor/plating/plating_catwalk,
+/area/golden_arrow/platoonprep)
+"aoO" = (
+/turf/open/floor/almayer/plating/northeast,
+/area/golden_arrow/supplydrop)
+"aoP" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/surface/table/almayer,
+/obj/item/facepaint/sunscreen_stick{
+	pixel_y = 2;
+	pixel_x = -2;
+	layer = 3.2
+	},
+/obj/structure/sign/poster{
+	desc = "YOU ALWAYS KNOW A WORKING JOE. YOU ALWAYS KNOW A WORKING JOE. YOU ALWAYS KNOW A WORKING JOE. YOU ALWAYS KNOW A WORKING JOE. YOU ALWAYS KNOW A WORKING JOE.";
+	icon_state = "poster11";
+	name = "YOU ALWAYS KNOW A WORKING JOE.";
+	pixel_x = 24;
+	serial_number = 11
+	},
+/obj/structure/machinery/power/apc/almayer/north,
+/obj/structure/cable{
+	icon_state = "0-8";
+	layer = 2.36
+	},
+/turf/open/floor/almayer/plate,
+/area/golden_arrow/platoonprep)
+"aoQ" = (
+/obj/structure/surface/table/almayer,
+/obj/item/weapon/straight_razor{
+	pixel_x = -5;
+	pixel_y = -5
+	},
+/obj/item/storage/box/handcuffs{
+	pixel_x = 9;
+	pixel_y = 10
+	},
+/obj/item/reagent_container/spray/pepper{
+	pixel_x = 11;
+	pixel_y = -1
+	},
+/obj/structure/reagent_dispensers/peppertank{
+	pixel_x = -24;
+	pixel_y = 0
+	},
+/turf/open/floor/almayer/edge/smooth/southwest,
+/area/golden_arrow/platoon_commander_rooms)
+"aoS" = (
+/turf/open/space/basic,
+/area/golden_arrow/platoonarmory)
+"aoW" = (
+/obj/structure/surface/table/reinforced/almayer_B,
+/obj/item/storage/box/guncase/heavy/XM99{
+	pixel_x = 0;
+	pixel_y = 16
+	},
+/obj/item/storage/box/guncase/heavy/XM99{
+	pixel_x = 0;
+	pixel_y = 16
+	},
+/obj/item/storage/box/guncase/heavy/hpr,
+/obj/item/storage/box/guncase/heavy/hpr,
+/turf/open/floor/almayer,
+/area/golden_arrow/platoonarmory)
+"aoY" = (
+/obj/structure/surface/table/reinforced/almayer_B,
+/obj/item/ammo_box/magazine/vp70{
+	pixel_y = 12
+	},
+/obj/item/ammo_box/magazine/m4a3{
+	pixel_y = 22;
+	pixel_x = 1;
+	layer = 3.2
+	},
+/obj/item/ammo_box/magazine/nade_box/flare{
+	pixel_x = 1
+	},
+/obj/item/ammo_box/magazine/m41ae2/heap,
+/turf/open/floor/almayer,
+/area/golden_arrow/platoonarmory)
+"apa" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/machinery/light/small/blue/golden_arrow{
+	dir = 4;
+	light_power = 0.5;
+	pixel_y = 10
+	},
+/obj/structure/pipes/vents/scrubber{
+	dir = 8
+	},
+/obj/structure/machinery/cm_vending/sorted/attachments/squad,
+/turf/open/floor/almayer/edge/east,
+/area/golden_arrow/platoonarmory)
+"apb" = (
+/obj/structure/surface/table/reinforced/almayer_B,
+/obj/structure/machinery/light/small/blue/golden_arrow{
+	light_power = 0.5;
+	dir = 8
+	},
+/obj/item/ammo_box/magazine/mk1/large/heap,
+/obj/item/ammo_box/magazine/mk1/large/heap,
+/obj/item/ammo_box/magazine/mk1/large/heap,
+/obj/item/ammo_box/magazine/mk1/large/heap,
+/obj/item/ammo_box/magazine/mk1/large/heap{
+	pixel_x = 0;
+	pixel_y = -7
+	},
+/obj/item/ammo_box/magazine/mk1/large/heap{
+	pixel_x = 0;
+	pixel_y = 9
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/platoonarmory)
+"apc" = (
+/obj/structure/gun_rack/mk221{
+	pixel_x = -11
+	},
+/obj/structure/gun_rack/mk221{
+	pixel_x = 7;
+	pixel_y = 0
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/platoonarmory)
+"apd" = (
+/obj/structure/surface/table/reinforced/almayer_B,
+/obj/item/ammo_box/magazine/shotgun/special_buck{
+	pixel_x = 0;
+	pixel_y = -8
+	},
+/obj/item/ammo_box/magazine/shotgun/special_buck{
+	pixel_x = 0;
+	pixel_y = -7
+	},
+/obj/item/ammo_box/magazine/shotgun/special_slug{
+	pixel_x = 0;
+	pixel_y = 9
+	},
+/obj/item/ammo_box/magazine/shotgun/special_slug{
+	pixel_x = 0;
+	pixel_y = 9
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/platoonarmory)
+"apf" = (
+/obj/structure/machinery/light/double/blue/golden_arrow{
+	dir = 1;
+	light_power = 0.7
+	},
+/obj/structure/gun_rack/flamer/unloaded{
+	pixel_x = 7
+	},
+/obj/structure/gun_rack/flamer/unloaded{
+	pixel_x = -11;
+	pixel_y = 0
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/platoonarmory)
+"apg" = (
+/obj/structure/surface/table/reinforced/almayer_B,
+/obj/item/ammo_box/magazine/m4a3{
+	pixel_x = 4;
+	pixel_y = -4
+	},
+/obj/item/ammo_box/magazine/m4a3{
+	pixel_x = 5;
+	pixel_y = -4
+	},
+/obj/item/ammo_box/magazine/m4a3{
+	pixel_x = 5;
+	pixel_y = -4
+	},
+/obj/item/ammo_box/magazine/m4a3{
+	pixel_x = 5;
+	pixel_y = -3
+	},
+/obj/item/ammo_box/magazine/m4a3{
+	pixel_x = 5;
+	pixel_y = -3
+	},
+/obj/item/ammo_box/magazine/m4a3{
+	pixel_x = 5;
+	pixel_y = -3
+	},
+/obj/item/ammo_box/magazine/m4a3{
+	pixel_x = 5;
+	pixel_y = -3
+	},
+/obj/item/ammo_box/magazine/m4a3{
+	pixel_x = 5;
+	pixel_y = -3
+	},
+/obj/item/ammo_box/magazine/vp70/extended{
+	pixel_x = 5;
+	pixel_y = 9
+	},
+/obj/item/ammo_box/magazine/vp70/extended{
+	pixel_x = 5;
+	pixel_y = 9
+	},
+/obj/item/ammo_box/magazine/vp70/extended{
+	pixel_x = 5;
+	pixel_y = 9
+	},
+/obj/item/ammo_box/magazine/vp70/extended{
+	pixel_x = 5;
+	pixel_y = 9
+	},
+/obj/item/ammo_box/magazine/vp70/extended{
+	pixel_x = 5;
+	pixel_y = 8
+	},
+/obj/item/ammo_box/magazine/vp70/extended{
+	pixel_x = 5;
+	pixel_y = 8
+	},
+/obj/item/ammo_box/magazine/vp70/extended{
+	pixel_x = 5;
+	pixel_y = 9
+	},
+/obj/item/ammo_box/magazine/vp70/extended{
+	pixel_x = 5;
+	pixel_y = 9
+	},
+/obj/item/ammo_box/magazine/m56b/dirty{
+	pixel_x = -3;
+	pixel_y = -4
+	},
+/obj/item/ammo_box/magazine/m56b/dirty{
+	pixel_x = -3;
+	pixel_y = -4
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/platoonarmory)
+"apl" = (
+/obj/structure/surface/table/reinforced/almayer_B,
+/obj/item/storage/box/guncase/heavy/motiondetectors{
+	pixel_y = 15;
+	pixel_x = -3
+	},
+/obj/item/storage/box/guncase/heavy/motiondetectors{
+	pixel_x = -3;
+	pixel_y = 15
+	},
+/obj/item/storage/backpack/marine/engineerpack/flamethrower/kit,
+/obj/item/storage/backpack/marine/engineerpack/flamethrower/kit,
+/turf/open/floor/almayer,
+/area/golden_arrow/platoonarmory)
+"apo" = (
+/obj/item/reagent_container/food/drinks/coffeecup/wy{
+	desc = "A matte gray coffee mug bearing the Weyland-Yutani logo on its front. Looks like someone spat in it.";
+	name = "dip cup";
+	pixel_x = -5;
+	pixel_y = 18
+	},
+/obj/structure/gun_rack/m41/unloaded,
+/turf/open/floor/almayer/edge/north,
+/area/golden_arrow/platoonarmory)
+"apq" = (
+/obj/structure/surface/table/reinforced/almayer_B,
+/obj/item/attachable/stock/vp70,
+/obj/item/attachable/stock/vp70,
+/obj/item/attachable/stock/vp70,
+/obj/item/attachable/stock/vp70,
+/obj/item/attachable/stock/vp70,
+/obj/item/attachable/stock/vp70,
+/turf/open/floor/almayer/mono,
+/area/golden_arrow/platoonarmory)
+"apt" = (
+/turf/open/floor/almayer,
+/area/golden_arrow/platoonarmory)
+"apu" = (
+/obj/structure/surface/table/reinforced/almayer_B,
+/obj/structure/machinery/light/small/blue/golden_arrow{
+	pixel_y = -1
+	},
+/obj/item/storage/box/guncase/heavy/fuel{
+	pixel_y = 14
+	},
+/obj/item/storage/box/guncase/heavy/fuel{
+	pixel_y = 0;
+	pixel_x = 0
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/platoonarmory)
+"apz" = (
+/obj/structure/surface/table/reinforced/almayer_B,
+/obj/item/weapon/gun/minigun{
+	pixel_x = 0;
+	pixel_y = 0
+	},
+/obj/item/weapon/gun/minigun{
+	pixel_x = 0;
+	pixel_y = -8
+	},
+/obj/item/ammo_magazine/minigun{
+	pixel_x = -4;
+	pixel_y = 9
+	},
+/obj/item/ammo_magazine/minigun{
+	pixel_x = -4;
+	pixel_y = 10
+	},
+/obj/item/ammo_magazine/minigun{
+	pixel_x = -5;
+	pixel_y = 10
+	},
+/obj/item/ammo_magazine/minigun{
+	pixel_x = -5;
+	pixel_y = 10
+	},
+/turf/open/floor/almayer/edge/west,
+/area/golden_arrow/platoonarmory)
+"apB" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/pipes/vents/pump{
+	dir = 4
+	},
+/obj/structure/surface/table/reinforced/almayer_B,
+/obj/effect/landmark/personal_weapon,
+/turf/open/floor/almayer/edge/west,
+/area/golden_arrow/platoonarmory)
+"apC" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/surface/table/reinforced/almayer_B,
+/turf/open/floor/almayer/edge/west,
+/area/golden_arrow/platoonarmory)
+"apE" = (
+/obj/structure/surface/table/reinforced/almayer_B,
+/obj/item/storage/box/guncase/heavy/sentry{
+	pixel_y = 15;
+	pixel_x = 0
+	},
+/obj/item/storage/box/guncase/heavy/sentry{
+	pixel_x = 0;
+	pixel_y = -4
+	},
+/obj/structure/machinery/power/apc/almayer/east,
+/obj/structure/machinery/light/small/blue/golden_arrow{
+	dir = 4;
+	light_power = 0.5;
+	pixel_y = 10
+	},
+/obj/item/storage/box/guncase/heavy/sentry{
+	pixel_x = 1;
+	pixel_y = 7
+	},
+/turf/open/floor/almayer,
+/area/golden_arrow/platoonarmory)
+"apF" = (
+/obj/structure/surface/table/reinforced/almayer_B,
+/obj/item/ammo_box/magazine/nade_box/m15,
+/obj/item/ammo_box/magazine/nade_box/m15,
+/obj/item/ammo_box/magazine/nade_box/m15,
+/obj/item/ammo_box/magazine/nade_box/m15,
+/obj/item/ammo_box/magazine/nade_box/heap,
+/obj/item/ammo_box/magazine/nade_box/heap,
+/obj/item/ammo_box/magazine/nade_box/heap,
+/obj/item/ammo_box/magazine/nade_box/heap,
+/turf/open/floor/almayer,
+/area/golden_arrow/platoonarmory)
+"apK" = (
+/obj/structure/machinery/landinglight/ds1/delaythree{
+	dir = 4
+	},
+/turf/open/floor/hangar_airlock/inner/frame25,
+/area/golden_arrow/hangar)
+"apL" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/machinery/landinglight/ds1{
+	dir = 4
+	},
+/turf/open/floor/hangar_airlock/inner/frame17,
+/area/golden_arrow/hangar)
+"apN" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/machinery/landinglight/ds1/delayone{
+	dir = 4
+	},
+/turf/open/floor/hangar_airlock/inner/frame9,
+/area/golden_arrow/hangar)
+"apR" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/machinery/landinglight/ds1/delaytwo{
+	dir = 4
+	},
+/turf/open/floor/hangar_airlock/inner/frame49,
+/area/golden_arrow/hangar)
+"apT" = (
+/obj/structure/machinery/landinglight/ds1/delaythree{
+	dir = 4
+	},
+/obj/structure/machinery/floodlight/landing/floor{
+	color = "#dae2ff";
+	light_color = "#dae2ff"
+	},
+/turf/open/floor/hangar_airlock/inner/frame49,
+/area/golden_arrow/hangar)
+"apU" = (
+/obj/structure/machinery/landinglight/ds1{
+	dir = 4
+	},
+/turf/open/floor/hangar_airlock/inner/frame49,
+/area/golden_arrow/hangar)
+"apW" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/machinery/landinglight/ds1/delayone{
+	dir = 4
+	},
+/turf/open/floor/hangar_airlock/inner/frame49,
+/area/golden_arrow/hangar)
+"apX" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/machinery/landinglight/ds1/delaythree{
+	dir = 4
+	},
+/turf/open/floor/hangar_airlock/inner/frame49,
+/area/golden_arrow/hangar)
+"aqc" = (
+/obj/structure/machinery/landinglight/ds1{
+	dir = 4
+	},
+/obj/structure/machinery/floodlight/landing/floor{
+	color = "#dae2ff";
+	light_color = "#dae2ff"
+	},
+/turf/open/floor/hangar_airlock/inner/frame49,
+/area/golden_arrow/hangar)
+"aqh" = (
+/obj/structure/machinery/landinglight/ds1/delayone{
+	dir = 4
+	},
+/turf/open/floor/hangar_airlock/inner/frame49,
+/area/golden_arrow/hangar)
+"aqm" = (
+/obj/structure/machinery/landinglight/ds1/delaythree{
+	dir = 4
+	},
+/turf/open/floor/hangar_airlock/inner/frame49,
+/area/golden_arrow/hangar)
+"aqn" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/machinery/landinglight/ds1/delayone{
+	dir = 4
+	},
+/obj/structure/machinery/floodlight/landing/floor{
+	color = "#dae2ff";
+	light_color = "#dae2ff"
+	},
+/turf/open/floor/hangar_airlock/inner/frame49,
+/area/golden_arrow/hangar)
+"aqo" = (
+/obj/structure/machinery/landinglight/ds1/delaytwo{
+	dir = 4
+	},
+/turf/open/floor/hangar_airlock/inner/frame49,
+/area/golden_arrow/hangar)
+"aqq" = (
+/obj/structure/machinery/landinglight/ds1/delaythree{
+	dir = 4
+	},
+/turf/open/floor/hangar_airlock/inner/frame9,
+/area/golden_arrow/hangar)
+"aqr" = (
+/obj/structure/machinery/landinglight/ds1{
+	dir = 4
+	},
+/turf/open/floor/hangar_airlock/inner/frame17,
+/area/golden_arrow/hangar)
+"aqt" = (
+/obj/structure/machinery/landinglight/ds1/delayone{
+	dir = 4
+	},
+/turf/open/floor/hangar_airlock/inner/frame25,
+/area/golden_arrow/hangar)
+"aqv" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/turf/open/floor/hangar_airlock/inner/frame25,
+/area/golden_arrow/hangar)
+"aqw" = (
+/turf/open/floor/hangar_airlock/inner/frame17,
+/area/golden_arrow/hangar)
+"aqx" = (
+/turf/open/floor/hangar_airlock/inner/frame9,
+/area/golden_arrow/hangar)
+"aqE" = (
+/turf/open/floor/hangar_airlock/inner/frame49,
+/area/golden_arrow/hangar)
+"aqH" = (
+/obj/structure/machinery/floodlight/landing/floor{
+	color = "#dae2ff";
+	light_color = "#dae2ff"
+	},
+/turf/open/floor/hangar_airlock/inner/frame49,
+/area/golden_arrow/hangar)
+"aqJ" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/turf/open/floor/hangar_airlock/inner/frame49,
+/area/golden_arrow/hangar)
+"aqK" = (
+/turf/open/floor/hangar_airlock/inner/frame35,
+/area/golden_arrow/hangar)
+"aqM" = (
+/turf/open/floor/hangar_airlock/inner/frame25,
+/area/golden_arrow/hangar)
+"aqQ" = (
+/turf/open/floor/hangar_airlock/inner/frame40,
+/area/golden_arrow/hangar)
+"aqV" = (
+/obj/effect/decal/siding{
+	icon_state = "siding9"
+	},
+/turf/open/floor/hangar_airlock/inner/frame35,
+/area/golden_arrow/hangar)
+"aqW" = (
+/obj/effect/decal/siding{
+	icon_state = "siding8"
+	},
+/turf/open/floor/hangar_airlock/inner/frame25,
+/area/golden_arrow/hangar)
+"aqZ" = (
+/obj/effect/decal/siding{
+	icon_state = "siding8"
+	},
+/turf/open/floor/hangar_airlock/inner/frame17,
+/area/golden_arrow/hangar)
+"ara" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/effect/decal/siding{
+	icon_state = "siding8"
+	},
+/turf/open/floor/hangar_airlock/inner/frame9,
+/area/golden_arrow/hangar)
+"arb" = (
+/obj/effect/decal/siding{
+	icon_state = "siding8"
+	},
+/turf/open/floor/hangar_airlock/inner/frame40,
+/area/golden_arrow/hangar)
+"arg" = (
+/obj/effect/decal/siding{
+	icon_state = "siding8"
+	},
+/turf/open/floor/hangar_airlock/inner/frame9,
+/area/golden_arrow/hangar)
+"ark" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/effect/decal/siding{
+	icon_state = "siding8"
+	},
+/turf/open/floor/hangar_airlock/inner/frame25,
+/area/golden_arrow/hangar)
+"arm" = (
+/obj/effect/decal/siding{
+	icon_state = "siding10"
+	},
+/turf/open/floor/hangar_airlock/inner/frame35,
+/area/golden_arrow/hangar)
+"aro" = (
+/obj/structure/machinery/landinglight/ds1,
+/turf/open/floor/hangar_airlock/inner/frame49,
+/area/golden_arrow/hangar)
+"arv" = (
+/turf/open/floor/hangar_airlock/inner/frame30,
+/area/golden_arrow/hangar)
+"arx" = (
+/turf/open/floor/hangar_airlock/inner/frame21,
+/area/golden_arrow/hangar)
+"ary" = (
+/turf/open/floor/hangar_airlock/inner/frame13,
+/area/golden_arrow/hangar)
+"arA" = (
+/turf/open/floor/hangar_airlock/inner/frame33,
+/area/golden_arrow/hangar)
+"arF" = (
+/obj/structure/machinery/landinglight/ds1/delayone{
+	dir = 1
+	},
+/turf/open/floor/hangar_airlock/inner/frame49,
+/area/golden_arrow/hangar)
+"arH" = (
+/obj/effect/decal/siding,
+/turf/open/floor/hangar_airlock/inner/frame40,
+/area/golden_arrow/hangar)
+"arI" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/effect/decal/siding{
+	icon_state = "siding2"
+	},
+/turf/open/floor/hangar_airlock/inner/frame40,
+/area/golden_arrow/hangar)
+"arS" = (
+/obj/structure/surface/table/almayer,
+/obj/item/prop/almayer/flight_recorder{
+	pixel_y = 3
+	},
+/turf/open/floor/hangar_airlock/inner/frame49,
+/area/golden_arrow/hangar)
+"arT" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/machinery/landinglight/ds1/delaythree,
+/turf/open/floor/hangar_airlock/inner/frame49,
+/area/golden_arrow/hangar)
+"arU" = (
+/obj/structure/machinery/landinglight/ds1/delaytwo{
+	dir = 1
+	},
+/turf/open/floor/hangar_airlock/inner/frame49,
+/area/golden_arrow/hangar)
+"arV" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/machinery/prop{
+	density = 1;
+	icon_state = "pipe_d";
+	name = "refueling pump";
+	desc = "A pump used for refueling the dropship.";
+	pixel_x = -4;
+	pixel_y = -5;
+	layer = 2.7
+	},
+/obj/effect/decal/siding{
+	icon_state = "siding2"
+	},
+/turf/open/floor/hangar_airlock/inner/frame40,
+/area/golden_arrow/hangar)
+"arZ" = (
+/obj/structure/surface/table/almayer,
+/obj/item/prop/almayer/comp_open{
+	pixel_y = 9;
+	pixel_x = -12
+	},
+/obj/item/reagent_container/food/drinks/cans/souto/diet{
+	pixel_x = 8;
+	pixel_y = 11
+	},
+/obj/item/trash/chips{
+	layer = 2.7;
+	pixel_y = -9
+	},
+/turf/open/floor/hangar_airlock/inner/frame49,
+/area/golden_arrow/hangar)
+"asa" = (
+/obj/structure/machinery/landinglight/ds1/delaytwo,
+/turf/open/floor/hangar_airlock/inner/frame49,
+/area/golden_arrow/hangar)
+"asb" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/machinery/landinglight/ds1/delaythree{
+	dir = 1
+	},
+/turf/open/floor/hangar_airlock/inner/frame49,
+/area/golden_arrow/hangar)
+"asc" = (
+/obj/effect/decal/siding{
+	icon_state = "siding2"
+	},
+/turf/open/floor/hangar_airlock/inner/frame40,
+/area/golden_arrow/hangar)
+"asg" = (
+/obj/structure/machinery/landinglight/ds1/delayone,
+/turf/open/floor/hangar_airlock/inner/frame49,
+/area/golden_arrow/hangar)
+"ash" = (
+/turf/open/floor/hangar_airlock/inner/frame11,
+/area/golden_arrow/hangar)
+"ask" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/machinery/landinglight/ds1{
+	dir = 1
+	},
+/turf/open/floor/hangar_airlock/inner/frame49,
+/area/golden_arrow/hangar)
+"asl" = (
+/obj/structure/machinery/landinglight/ds1,
+/obj/structure/machinery/floodlight/landing/floor{
+	color = "#dae2ff";
+	light_color = "#dae2ff"
+	},
+/turf/open/floor/hangar_airlock/inner/frame49,
+/area/golden_arrow/hangar)
+"asn" = (
+/turf/open/floor/hangar_airlock/inner/frame5,
+/area/golden_arrow/hangar)
+"aso" = (
+/obj/docking_port/stationary/marine_dropship/airlock/inner{
+	name = "Hangar Bay";
+	id = "golden arrow lz";
+	roundstart_template = /datum/map_template/shuttle/midway;
+	dropship_airlock_id = "ship-golden_arrow-81-63"
+	},
+/turf/open/floor/hangar_airlock/inner/frame5,
+/area/golden_arrow/hangar)
+"asp" = (
+/obj/structure/machinery/landinglight/ds1/delayone{
+	dir = 1
+	},
+/obj/structure/machinery/floodlight/landing/floor{
+	color = "#dae2ff";
+	light_color = "#dae2ff"
+	},
+/turf/open/floor/hangar_airlock/inner/frame49,
+/area/golden_arrow/hangar)
+"asq" = (
+/obj/docking_port/stationary/marine_dropship/airlock/inner{
+	name = "Hangar Bay Aft";
+	id = "golden arrow lz2";
+	roundstart_template = null;
+	dropship_airlock_id = "ship-golden_arrow-81-33"
+	},
+/turf/open/floor/hangar_airlock/inner/frame5,
+/area/golden_arrow/hangar)
+"asr" = (
+/obj/structure/machinery/landinglight/ds1/delaythree,
+/turf/open/floor/hangar_airlock/inner/frame49,
+/area/golden_arrow/hangar)
+"asu" = (
+/obj/structure/machinery/landinglight/ds1/delaythree{
+	dir = 1
+	},
+/turf/open/floor/hangar_airlock/inner/frame49,
+/area/golden_arrow/hangar)
+"asv" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/machinery/landinglight/ds1/delayone,
+/turf/open/floor/hangar_airlock/inner/frame49,
+/area/golden_arrow/hangar)
+"asz" = (
+/obj/structure/machinery/landinglight/ds1{
+	dir = 1
+	},
+/turf/open/floor/hangar_airlock/inner/frame49,
+/area/golden_arrow/hangar)
+"asA" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/machinery/landinglight/ds1,
+/turf/open/floor/hangar_airlock/inner/frame49,
+/area/golden_arrow/hangar)
+"asD" = (
+/obj/effect/decal/siding{
+	icon_state = "siding5"
+	},
+/turf/open/floor/hangar_airlock/inner/frame35,
+/area/golden_arrow/hangar)
+"asF" = (
+/obj/effect/decal/siding{
+	icon_state = "siding4"
+	},
+/turf/open/floor/hangar_airlock/inner/frame25,
+/area/golden_arrow/hangar)
+"asG" = (
+/obj/effect/decal/siding{
+	icon_state = "siding4"
+	},
+/turf/open/floor/hangar_airlock/inner/frame17,
+/area/golden_arrow/hangar)
+"asH" = (
+/obj/effect/decal/siding{
+	icon_state = "siding4"
+	},
+/turf/open/floor/hangar_airlock/inner/frame9,
+/area/golden_arrow/hangar)
+"asI" = (
+/obj/effect/decal/siding{
+	icon_state = "siding4"
+	},
+/turf/open/floor/hangar_airlock/inner/frame40,
+/area/golden_arrow/hangar)
+"asM" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/effect/decal/siding{
+	icon_state = "siding6"
+	},
+/turf/open/floor/hangar_airlock/inner/frame35,
+/area/golden_arrow/hangar)
+"asN" = (
+/obj/structure/machinery/landinglight/ds1/delayone{
+	dir = 8
+	},
+/turf/open/floor/hangar_airlock/inner/frame25,
+/area/golden_arrow/hangar)
+"asO" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/machinery/landinglight/ds1{
+	dir = 8
+	},
+/turf/open/floor/hangar_airlock/inner/frame17,
+/area/golden_arrow/hangar)
+"asQ" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/machinery/landinglight/ds1/delaythree{
+	dir = 8
+	},
+/turf/open/floor/hangar_airlock/inner/frame9,
+/area/golden_arrow/hangar)
+"asR" = (
+/obj/structure/machinery/landinglight/ds1/delaytwo{
+	dir = 8
+	},
+/turf/open/floor/hangar_airlock/inner/frame49,
+/area/golden_arrow/hangar)
+"asT" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/item/stack/catwalk{
+	pixel_x = 2;
+	pixel_y = -9
+	},
+/obj/structure/machinery/landinglight/ds1/delayone{
+	dir = 8
+	},
+/obj/structure/machinery/floodlight/landing/floor{
+	color = "#dae2ff";
+	light_color = "#dae2ff"
+	},
+/turf/open/floor/hangar_airlock/inner/frame49,
+/area/golden_arrow/hangar)
+"asW" = (
+/obj/item/stack/catwalk{
+	pixel_x = 4
+	},
+/obj/item/stack/catwalk{
+	pixel_x = -3;
+	pixel_y = 6
+	},
+/obj/structure/machinery/landinglight/ds1{
+	dir = 8
+	},
+/turf/open/floor/hangar_airlock/inner/frame49,
+/area/golden_arrow/hangar)
+"asX" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/machinery/landinglight/ds1/delaythree{
+	dir = 8
+	},
+/turf/open/floor/hangar_airlock/inner/frame49,
+/area/golden_arrow/hangar)
+"asZ" = (
+/obj/structure/machinery/landinglight/ds1/delayone{
+	dir = 8
+	},
+/turf/open/floor/hangar_airlock/inner/frame49,
+/area/golden_arrow/hangar)
+"ata" = (
+/obj/structure/machinery/landinglight/ds1{
+	dir = 8
+	},
+/obj/structure/machinery/floodlight/landing/floor{
+	color = "#dae2ff";
+	light_color = "#dae2ff"
+	},
+/turf/open/floor/hangar_airlock/inner/frame49,
+/area/golden_arrow/hangar)
+"atd" = (
+/obj/structure/machinery/landinglight/ds1/delaythree{
+	dir = 8
+	},
+/turf/open/floor/hangar_airlock/inner/frame49,
+/area/golden_arrow/hangar)
+"atg" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/machinery/landinglight/ds1/delaytwo{
+	dir = 8
+	},
+/turf/open/floor/hangar_airlock/inner/frame49,
+/area/golden_arrow/hangar)
+"ath" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/obj/structure/machinery/landinglight/ds1/delayone{
+	dir = 8
+	},
+/turf/open/floor/hangar_airlock/inner/frame49,
+/area/golden_arrow/hangar)
+"atl" = (
+/obj/structure/machinery/landinglight/ds1{
+	dir = 8
+	},
+/turf/open/floor/hangar_airlock/inner/frame49,
+/area/golden_arrow/hangar)
+"atn" = (
+/obj/structure/machinery/landinglight/ds1/delaythree{
+	dir = 8
+	},
+/obj/structure/machinery/floodlight/landing/floor{
+	color = "#dae2ff";
+	light_color = "#dae2ff"
+	},
+/turf/open/floor/hangar_airlock/inner/frame49,
+/area/golden_arrow/hangar)
+"atp" = (
+/obj/structure/machinery/landinglight/ds1/delayone{
+	dir = 8
+	},
+/turf/open/floor/hangar_airlock/inner/frame9,
+/area/golden_arrow/hangar)
+"atr" = (
+/obj/structure/machinery/landinglight/ds1{
+	dir = 8
+	},
+/turf/open/floor/hangar_airlock/inner/frame17,
+/area/golden_arrow/hangar)
+"ats" = (
+/obj/structure/machinery/landinglight/ds1/delaythree{
+	dir = 8
+	},
+/turf/open/floor/hangar_airlock/inner/frame25,
+/area/golden_arrow/hangar)
+"att" = (
+/obj/effect/decal/cleanable/dirt{
+	layer = 2.52
+	},
+/turf/open/floor/hangar_airlock/inner/frame17,
+/area/golden_arrow/hangar)
+"atu" = (
+/obj/item/device/flashlight/lamp/tripod/grey,
+/turf/open/floor/hangar_airlock/inner/frame9,
+/area/golden_arrow/hangar)
 
 (1,1,1) = {"
 aEG
@@ -23837,6 +25531,25 @@ aEG
 aEG
 aEG
 aEG
+aet
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aew
 aEG
 aEG
 aEG
@@ -23890,44 +25603,25 @@ aEG
 aEG
 aEG
 aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
+aet
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aew
 aEG
 aEG
 aEG
@@ -24013,6 +25707,27 @@ aEG
 aEG
 aEG
 aEG
+aex
+aeB
+aeB
+aeB
+aeB
+aeB
+aeB
+aeB
+aeB
+aeB
+aeB
+aeB
+aeB
+aeB
+aeB
+aeB
+aeB
+aeB
+aeB
+aeB
+aeD
 aEG
 aEG
 aEG
@@ -24064,48 +25779,27 @@ aEG
 aEG
 aEG
 aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
+aex
+aeB
+aeB
+aeB
+aeB
+aeB
+aeB
+aeB
+aeB
+aeB
+aeB
+aeB
+aeB
+aeB
+aeB
+aeB
+aeB
+aeB
+aeB
+aeB
+aeD
 aEG
 aEG
 "}
@@ -24189,6 +25883,29 @@ aEG
 aEG
 aEG
 aEG
+aeI
+aeJ
+aeJ
+aeJ
+aeJ
+aeJ
+aeJ
+aeJ
+aeJ
+aeJ
+aeJ
+aeJ
+aeJ
+aeJ
+aeJ
+aeJ
+aeJ
+aeJ
+aeJ
+aeJ
+aeJ
+aeJ
+aeN
 aEG
 aEG
 aEG
@@ -24238,52 +25955,29 @@ aEG
 aEG
 aEG
 aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
+aeI
+aeJ
+aeJ
+aeJ
+aeJ
+aeJ
+aeJ
+aeJ
+aeJ
+aeJ
+aeJ
+aeJ
+aeJ
+aeJ
+aeJ
+aeJ
+aeJ
+aeJ
+aeJ
+aeJ
+aeJ
+aeJ
+aeN
 aEG
 "}
 (12,1,1) = {"
@@ -24366,6 +26060,29 @@ aEG
 aEG
 aEG
 aEG
+aeP
+aeP
+aeP
+aeP
+aeP
+aeP
+aeP
+aeP
+aeP
+aeP
+aeP
+aeP
+aeP
+aeP
+aeP
+aeP
+aeP
+aeP
+aeP
+aeP
+aeP
+aeP
+aeP
 aEG
 aEG
 aEG
@@ -24415,52 +26132,29 @@ aEG
 aEG
 aEG
 aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
+aeP
+aeP
+aeP
+aeP
+aeP
+aeP
+aeP
+aeP
+aeP
+aeP
+aeP
+aeP
+aeP
+aeP
+aeP
+aeP
+aeP
+aeP
+aeP
+aeP
+aeP
+aeP
+aeP
 aEG
 "}
 (13,1,1) = {"
@@ -24543,6 +26237,29 @@ aEG
 aEG
 aEG
 aEG
+aeS
+aeS
+aeS
+aeS
+aeS
+aeS
+aeS
+aeS
+aeS
+aeS
+aeS
+aeS
+aeS
+aeS
+aeS
+aeS
+aeS
+aeS
+aeS
+aeS
+aeS
+aeS
+aeS
 aEG
 aEG
 aEG
@@ -24592,52 +26309,29 @@ aEG
 aEG
 aEG
 aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
+aeS
+aeS
+aeS
+aeS
+aeS
+aeS
+aeS
+aeS
+aeS
+aeS
+aeS
+aeS
+aeS
+aeS
+aeS
+aeS
+aeS
+aeS
+aeS
+aeS
+aeS
+aeS
+aeS
 aEG
 "}
 (14,1,1) = {"
@@ -24720,6 +26414,29 @@ aEG
 aEG
 aEG
 aEG
+aeY
+aeY
+aeY
+aeY
+aeY
+aeY
+aeY
+aeY
+aeY
+aeY
+aeY
+aeY
+aeY
+aeY
+aeY
+aeY
+aeY
+aeY
+aeY
+aeY
+aeY
+aeY
+aeY
 aEG
 aEG
 aEG
@@ -24769,52 +26486,29 @@ aEG
 aEG
 aEG
 aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
+aeY
+aeY
+aeY
+aeY
+aeY
+aeY
+aeY
+aeY
+aeY
+aeY
+aeY
+aeY
+aeY
+aeY
+aeY
+aeY
+aeY
+aeY
+aeY
+aeY
+aeY
+aeY
+aeY
 aEG
 "}
 (15,1,1) = {"
@@ -24897,6 +26591,29 @@ aEG
 aEG
 aEG
 aEG
+afa
+afa
+afa
+afa
+afa
+afa
+afa
+afa
+afa
+afa
+afa
+afb
+afa
+afa
+afa
+afa
+afa
+afa
+afa
+afa
+afa
+afa
+afa
 aEG
 aEG
 aEG
@@ -24946,52 +26663,29 @@ aEG
 aEG
 aEG
 aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
+afa
+afa
+afa
+afa
+afa
+afa
+afa
+afa
+afa
+afa
+afa
+afc
+afa
+afa
+afa
+afa
+afa
+afa
+afa
+afa
+afa
+afa
+afa
 aEG
 "}
 (16,1,1) = {"
@@ -25074,6 +26768,29 @@ aEG
 aEG
 aEG
 aEG
+aeY
+aeY
+aeY
+aeY
+aeY
+aeY
+aeY
+aeY
+aeY
+aeY
+aeY
+aeY
+aeY
+aeY
+aeY
+aeY
+aeY
+aeY
+aeY
+aeY
+aeY
+aeY
+aeY
 aEG
 aEG
 aEG
@@ -25123,52 +26840,29 @@ aEG
 aEG
 aEG
 aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
+aeY
+aeY
+aeY
+aeY
+aeY
+aeY
+aeY
+aeY
+aeY
+aeY
+aeY
+aeY
+aeY
+aeY
+aeY
+aeY
+aeY
+aeY
+aeY
+aeY
+aeY
+aeY
+aeY
 aEG
 "}
 (17,1,1) = {"
@@ -25251,29 +26945,29 @@ aEG
 aEG
 aEG
 aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
+aeS
+aeS
+aeS
+aeS
+aeS
+aeS
+aeS
+aeS
+aeS
+aeS
+aeS
+aeS
+aeS
+aeS
+aeS
+aeS
+aeS
+aeS
+aeS
+aeS
+aeS
+aeS
+aeS
 aEG
 aWh
 aWh
@@ -25323,29 +27017,29 @@ aEG
 aEG
 aEG
 aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
+aeS
+aeS
+aeS
+aeS
+aeS
+aeS
+aeS
+aeS
+aeS
+aeS
+aeS
+aeS
+aeS
+aeS
+aeS
+aeS
+aeS
+aeS
+aeS
+aeS
+aeS
+aeS
+aeS
 aEG
 "}
 (18,1,1) = {"
@@ -25428,29 +27122,29 @@ aEG
 aEG
 aEG
 aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
+aeP
+aeP
+aeP
+aeP
+aeP
+aeP
+aeP
+aeP
+aeP
+aeP
+aeP
+aeP
+aeP
+aeP
+aeP
+aeP
+aeP
+aeP
+aeP
+aeP
+aeP
+aeP
+aeP
 aEG
 aWh
 auV
@@ -25500,29 +27194,29 @@ aEG
 aEG
 aEG
 aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
+aeP
+aeP
+aeP
+aeP
+aeP
+aeP
+aeP
+aeP
+aeP
+aeP
+aeP
+aeP
+aeP
+aeP
+aeP
+aeP
+aeP
+aeP
+aeP
+aeP
+aeP
+aeP
+aeP
 aEG
 "}
 (19,1,1) = {"
@@ -25605,29 +27299,29 @@ aEG
 aEG
 aEG
 aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
+afe
+aeJ
+aeJ
+aeJ
+aeJ
+aeJ
+aeJ
+aeJ
+aeJ
+aeJ
+aeJ
+aeJ
+aeJ
+aeJ
+aeJ
+aeJ
+aeJ
+aeJ
+aeJ
+aeJ
+aeJ
+aeJ
+afg
 aEG
 aWh
 aEZ
@@ -25677,29 +27371,29 @@ aEG
 aEG
 aEG
 aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
+afe
+aeJ
+aeJ
+aeJ
+aeJ
+aeJ
+aeJ
+aeJ
+aeJ
+aeJ
+aeJ
+aeJ
+aeJ
+aeJ
+aeJ
+aeJ
+aeJ
+aeJ
+aeJ
+aeJ
+aeJ
+aeJ
+afg
 aEG
 "}
 (20,1,1) = {"
@@ -25783,27 +27477,27 @@ aEG
 aEG
 aEG
 aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
+afi
+aeB
+aeB
+aeB
+aeB
+aeB
+aeB
+aeB
+aeB
+aeB
+aeB
+aeB
+aeB
+aeB
+aeB
+aeB
+aeB
+aeB
+aeB
+aeB
+afj
 aEG
 aEG
 aWh
@@ -25830,52 +27524,52 @@ aOs
 aOE
 aWh
 aEG
+auh
+auh
+auh
+auh
+auh
+auh
+auh
+auh
+auh
+auh
+auh
+auh
+auh
+auh
+auh
+auh
+auh
+auh
+auh
+auh
+auh
+auh
 aEG
 aEG
 aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
+afi
+aeB
+aeB
+aeB
+aeB
+aeB
+aeB
+aeB
+aeB
+aeB
+aeB
+aeB
+aeB
+aeB
+aeB
+aeB
+aeB
+aeB
+aeB
+aeB
+afj
 aEG
 aEG
 "}
@@ -25961,25 +27655,25 @@ aEG
 aEG
 aEG
 aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
+afp
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+afr
 aEG
 aEG
 aEG
@@ -26007,51 +27701,51 @@ abx
 abx
 avb
 aEG
+auh
+aft
+afw
+afC
+afE
+afC
+afw
+afF
+auh
+afG
+afH
+afK
+afM
+afK
+afK
+afH
+aCm
+aCm
+afH
+aCm
+aCm
+auh
 aEG
 aEG
 aEG
 aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
+afp
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+aeu
+afr
 aEG
 aEG
 aEG
@@ -26184,28 +27878,28 @@ aJU
 acv
 avb
 aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
+auh
+afS
+afV
+afY
+agg
+afY
+agi
+agk
+auh
+agl
+agm
+agn
+agn
+agn
+agn
+aCm
+agp
+agr
+agr
+agr
+ags
+auh
 aEG
 aEG
 aEG
@@ -26361,28 +28055,28 @@ aWx
 aNr
 avb
 aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
+auh
+agg
+afV
+agt
+agg
+agt
+agt
+agu
+agw
+agl
+aCm
+agx
+agm
+agm
+aCm
+aCm
+agz
+agA
+agF
+agJ
+agK
+auh
 aEG
 aEG
 aEG
@@ -26515,17 +28209,17 @@ aEG
 aEG
 aEG
 aWh
-aog
+agL
 abj
 anC
-aQr
+agQ
 aog
 aog
 aog
-amC
+agU
 ayv
 aDi
-aog
+agW
 abx
 aqX
 aFO
@@ -26538,28 +28232,28 @@ aya
 acL
 avb
 aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
+auh
+agt
+agi
+agt
+agt
+agt
+agt
+agt
+auh
+agZ
+aCm
+ahd
+ahe
+ahf
+aCm
+aCm
+agz
+agF
+agF
+ahh
+agK
+auh
 aEG
 aEG
 aEG
@@ -26692,17 +28386,17 @@ aEG
 aEG
 aEG
 aWh
-aEe
+agL
 adM
 aKo
-apA
+aBq
 aoU
 aog
 aoU
 adM
 aax
 acY
-aEe
+agW
 abx
 aDs
 aFt
@@ -26715,28 +28409,28 @@ aHk
 aWM
 aaS
 aaP
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
+auh
+ahn
+afV
+agt
+agg
+agt
+agi
+ahq
+ahr
+ahs
+ahu
+ahv
+aCm
+aCm
+aCm
+aCm
+agz
+ahx
+agF
+agF
+ahy
+auh
 aEG
 aEG
 aEG
@@ -26869,17 +28563,17 @@ aEG
 aEG
 aEG
 aWh
-aog
+ahC
 awW
 apm
-asd
+alD
+ahD
 aog
-aog
-aog
-afy
+ahE
+ahG
 aAv
 aTn
-aog
+agW
 abx
 aPp
 aMD
@@ -26892,28 +28586,28 @@ aCu
 apG
 avb
 aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
+auh
+ahL
+rPa
+ahL
+rPa
+ahL
+rPa
+ahM
+auh
+ahO
+aCm
+ahP
+aCm
+agm
+aCm
+aCm
+agz
+agF
+agF
+agF
+agK
+auh
 aEG
 aEG
 aEG
@@ -27046,17 +28740,17 @@ aEG
 aEG
 aEG
 aWh
-aFo
+ahC
 awW
 apm
-alD
-aam
+ahQ
+ahD
 aog
-alc
+aoU
 awW
 aAv
 aTn
-aFo
+ahS
 abx
 agI
 abp
@@ -27069,28 +28763,28 @@ aOV
 ahY
 avb
 aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
+auh
+aCm
+ahU
+aCm
+ahU
+agx
+rPa
+aCm
+auh
+ahW
+aCm
+ahX
+aCm
+ahd
+aCm
+aCm
+agz
+aie
+agF
+aif
+agK
+auh
 aEG
 aEG
 aEG
@@ -27223,17 +28917,17 @@ aEG
 aEG
 aEG
 aWh
-aog
+aik
 awW
 apm
-aPo
+agW
+aim
 aog
-aog
-aog
-aYb
+ahD
+awW
 aAv
 aTn
-aog
+ahD
 abx
 ayp
 aeo
@@ -27246,28 +28940,28 @@ aeo
 aIK
 avb
 aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
+auh
+ain
+aCm
+aio
+aip
+aiw
+aCm
+agx
+auh
+aiA
+aCm
+aiC
+aCm
+agx
+aCm
+aCm
+aiE
+aiF
+aiF
+aiF
+aiI
+auh
 aEG
 aEG
 aEG
@@ -27400,17 +29094,17 @@ aWh
 aWh
 aWh
 aWh
-aar
+aiJ
 azT
 amS
 aBq
-aoU
+ahS
 aog
 aoU
 azT
 aRP
 aRE
-aAI
+aoU
 abx
 alX
 aGx
@@ -27423,28 +29117,28 @@ aBU
 agf
 avb
 aEG
-aEG
-aRI
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
+aiR
+aiS
+aCm
+aiW
+aiZ
+aja
+ajf
+ajg
+auh
+ajh
+ajj
+ajl
+aCm
+aCm
+aCm
+aiZ
+ajn
+aCm
+aiZ
+aCm
+aCm
+auh
 aEG
 aEG
 aEG
@@ -27580,11 +29274,11 @@ aog
 aog
 aog
 aWy
-ajR
+ajo
 aog
 aog
 aog
-aGl
+ajp
 ayz
 aog
 aog
@@ -27601,6 +29295,18 @@ abx
 avb
 auh
 auh
+ajv
+aCm
+ajw
+auh
+auh
+auh
+auh
+auh
+auh
+auh
+ajx
+cyU
 auh
 auh
 auh
@@ -27610,18 +29316,6 @@ auh
 auh
 auh
 auh
-auh
-auh
-auh
-auh
-auh
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
 aEG
 aEG
 aEG
@@ -27758,9 +29452,9 @@ aFW
 awD
 aqN
 adW
-aay
-aLb
-adW
+ajz
+ajC
+ajD
 avj
 agG
 adt
@@ -27780,15 +29474,15 @@ aTc
 aer
 aWi
 aCm
-aWi
+aiW
 auE
-sqd
+aYu
 aYu
 unq
-qtd
+aYu
 vrH
 aYu
-auE
+ajE
 aCm
 qPd
 auh
@@ -27957,15 +29651,15 @@ avO
 aYk
 aGT
 aYk
-aGT
+ajJ
 agR
-aBN
+aYk
 pgO
 gQW
-tJw
 xxb
-vtI
-iUm
+xxb
+ajK
+ajL
 iMp
 iIw
 auh
@@ -28318,7 +30012,7 @@ gfM
 gfM
 mTo
 rPa
-sFP
+qiA
 aCm
 aCm
 fli
@@ -28442,26 +30136,26 @@ aEG
 aEG
 aEG
 aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aWh
-aWh
-aWh
-aWh
+ahl
+ahl
+ahl
+ahl
+ahl
+ahl
+ahl
+ahl
+ahl
+ahl
+ahl
+ahl
+ajN
+ahl
+ahl
+ahl
+ahl
+ahl
+ahl
+ahl
 aWh
 aIQ
 asS
@@ -28495,7 +30189,7 @@ gfM
 gfM
 gfM
 rPa
-qiP
+ajP
 aCm
 aCm
 daU
@@ -28619,26 +30313,26 @@ aEG
 aEG
 aEG
 aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
+ahl
+ajQ
+ajQ
+ajQ
+ajQ
+ajQ
+ajS
+vve
+aAu
+ajT
+ajW
+ajY
+aka
+aAu
+aAu
+aYm
+ake
+akf
+akh
+aki
 aWh
 arr
 asS
@@ -28675,7 +30369,7 @@ okM
 qiP
 aCm
 aCm
-edr
+akj
 lbv
 vbQ
 vbQ
@@ -28796,26 +30490,26 @@ aEG
 aEG
 aEG
 aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
+ahl
+ajQ
+ajQ
+ajQ
+ajQ
+ajQ
+akl
+vve
+aAu
+aAu
+akn
+aAu
+akq
+afz
+aAu
+akr
+akw
+akz
+akA
+akB
 aWh
 aBD
 asS
@@ -28849,7 +30543,7 @@ gfM
 gfM
 gfM
 rPa
-veS
+akD
 aCm
 aCm
 vpt
@@ -28973,34 +30667,34 @@ aEG
 aEG
 aEG
 aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
+ahl
+ajQ
+ajQ
+akH
+ajQ
+ajQ
+akI
+akP
+akQ
+akQ
+akS
+afz
+akU
+akW
+akX
+ald
+afz
+ale
+alg
+alh
 aWh
 ouD
 aqB
-avE
+alj
 aKd
 aWH
 avW
-avE
+alj
 aBW
 abi
 aBx
@@ -29029,7 +30723,7 @@ rPa
 fJJ
 aCm
 aCm
-cDx
+alk
 auh
 vbQ
 vbQ
@@ -29150,34 +30844,34 @@ aEG
 aEG
 aEG
 aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
+ahl
+ajQ
+ajQ
+ajQ
+ajQ
+ajQ
+akl
+alo
+alq
+alv
+aly
+alB
+alF
+afz
+afz
+ald
+afz
+ale
+alg
+alH
 aWh
 arr
 alD
-aBk
+ahK
 aaf
 aZr
 arj
-aBk
+ahK
 aBk
 ama
 aJB
@@ -29203,7 +30897,7 @@ rPa
 rPa
 rPa
 rPa
-qxw
+qiA
 aYu
 cHC
 kaQ
@@ -29327,34 +31021,34 @@ aEG
 aEG
 aEG
 aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
+ahl
+ajQ
+ajQ
+ajQ
+ajQ
+ajQ
+alJ
+alM
+alO
+aAu
+aAu
+afz
+alQ
+afz
+afz
+ald
+afz
+ale
+alg
+alU
 aWh
 aai
 alD
-ave
+alZ
 anG
 atc
 aUc
-aBk
+aUc
 aBk
 aDS
 azx
@@ -29504,26 +31198,26 @@ aEG
 aEG
 aEG
 aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
+ahl
+amc
+amc
+amc
+amc
+amc
+ahl
+amg
+amj
+amk
+aml
+aml
+amp
+afz
+afz
+amr
+amt
+amv
+amx
+amz
 aWh
 aaj
 aHQ
@@ -29681,26 +31375,26 @@ aEG
 aEG
 aEG
 aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
+ahl
+amD
+aAu
+amE
+aAu
+amH
+amK
+amN
+alO
+aAu
+aAu
+aAu
+amO
+aAu
+afz
+ahl
+amR
+amV
+amX
+amY
 aWh
 aak
 aBk
@@ -29734,7 +31428,7 @@ gfM
 gfM
 gfM
 rPa
-bDh
+amZ
 aCm
 aCm
 xYT
@@ -29858,26 +31552,26 @@ aEG
 aEG
 aEG
 aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
 ahl
+anb
+aAu
+ane
+ang
+anh
+anj
+anl
+ann
+anq
+ant
+any
+anA
 ana
-iKm
-ana
-ana
+anB
 ahl
-aEG
-aEG
-aEG
-aEG
+ahl
+ahl
+ahl
+ahl
 aWh
 aWh
 aWh
@@ -29914,7 +31608,7 @@ okM
 qiA
 aCm
 oBA
-rcj
+anD
 auh
 gYl
 gYl
@@ -30035,27 +31729,27 @@ aEG
 aEG
 aEG
 aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
 ahl
-akg
-mSK
-akg
-akg
+anF
+aAu
+anH
+aAu
+anI
 ahl
-aEG
-aEG
-aEG
-aEG
-aEG
+ahl
+ahl
+ahl
+ahl
+anK
+anO
+anK
+anK
+ahl
+ahl
+ahl
+ahl
+ahl
+aDQ
 aEG
 aWh
 aeG
@@ -30088,7 +31782,7 @@ gfM
 gfM
 gfM
 rPa
-qiA
+anP
 aCm
 aCm
 sIB
@@ -30212,27 +31906,27 @@ aEG
 aEG
 aEG
 aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
-aEG
+ahl
+anR
+aAu
+aAu
+ant
+anS
 ahl
 ahl
-ayn
+ahl
+ahl
+ahl
+anT
 vLe
 ayn
-ayn
+anX
 ahl
 ahl
 ahl
-aEG
-aEG
-aEG
+anZ
+aod
+aDQ
 aEG
 aWh
 afl
@@ -30265,10 +31959,10 @@ gfM
 gfM
 gfM
 rPa
-rOa
+qiA
 aCm
-xlN
-xAS
+aCm
+aCm
 auh
 aEG
 aEG
@@ -30399,7 +32093,7 @@ bBB
 bBB
 ahl
 ahl
-rBG
+aof
 aAu
 dbK
 afz
@@ -30407,9 +32101,9 @@ aum
 aAu
 euH
 ahl
-aEG
-aEG
-aEG
+anZ
+aoh
+aDQ
 aEG
 aWh
 azG
@@ -30435,7 +32129,7 @@ aXH
 abz
 ayo
 awL
-aeb
+auh
 auh
 auh
 auh
@@ -30584,8 +32278,8 @@ mAs
 aqf
 aXN
 aDQ
-aDQ
-aDQ
+ayi
+aoh
 aDQ
 aDQ
 aWh
@@ -30761,11 +32455,11 @@ afz
 afz
 aAu
 aDQ
-adC
-ayi
+aoi
+aoh
 aIr
 aVO
-awM
+aVO
 aIr
 aIr
 aIr
@@ -30938,17 +32632,17 @@ ahl
 ahl
 ahl
 aDQ
-aYG
+aol
 ard
 aIr
 ard
-ard
+aoo
 aIr
 aIr
-fBD
-aoj
-aoj
-aWI
+aov
+aoy
+aoB
+aoD
 aIr
 aIr
 aOO
@@ -30973,7 +32667,7 @@ gfM
 gfM
 gfM
 rPa
-qiA
+anP
 aCm
 aCm
 oqs
@@ -31292,17 +32986,17 @@ ahl
 ahl
 ahl
 aia
-akv
 ahZ
 aoE
+aoF
 awz
 aqD
 aaW
 aqD
 aqD
+aqD
 adB
 aqO
-aVC
 auU
 aiq
 ayw
@@ -31327,7 +33021,7 @@ gfM
 gfM
 gfM
 rPa
-qvL
+anP
 aCm
 aCm
 cUI
@@ -31469,17 +33163,17 @@ gry
 bfK
 azW
 aXt
-abL
 aYp
 aDQ
+avU
 avU
 aSk
 aSk
 aSk
 aAr
+aAr
 aDQ
 ayE
-aTX
 aLE
 aFY
 ahz
@@ -31504,7 +33198,7 @@ gfM
 gfM
 gfM
 rPa
-iST
+qiA
 aCm
 aCm
 aCm
@@ -31646,17 +33340,17 @@ kiG
 pRQ
 tNo
 aHV
-aPv
 aYI
 aDQ
+aoG
 aQF
 afO
 aQF
 afO
 aQF
+aoG
 aDQ
 ace
-aOe
 act
 azw
 anu
@@ -31816,24 +33510,24 @@ ife
 aDj
 bsE
 qQp
-aiz
+aAu
 dbK
 afz
 gry
 bfK
 azW
 aXt
-abn
 aoq
 aDQ
+aiD
 aiD
 aRC
 aRC
 aRC
 aqC
+aqC
 aDQ
 amL
-aww
 aLE
 ail
 ahz
@@ -31853,14 +33547,14 @@ azc
 azc
 awL
 aIB
-fsm
+aoH
 oCT
 azn
 auh
 auh
-tXf
+aoJ
 aCm
-eBG
+aoK
 unO
 auh
 aEG
@@ -32000,17 +33694,17 @@ ahl
 ahl
 ahl
 aRt
-aXM
 acx
 awR
+aXj
 aXj
 aBP
 ank
 aXj
 aRA
+aoM
 aVQ
 acx
-aac
 ayI
 aFY
 aKY
@@ -32103,7 +33797,7 @@ aEG
 aEG
 aEG
 kQO
-kiT
+aoO
 vFy
 nBF
 cxa
@@ -32358,7 +34052,7 @@ aRD
 aQU
 aVZ
 aDQ
-aJw
+aoP
 aha
 axO
 aCY
@@ -32374,7 +34068,7 @@ aBp
 aeH
 aeW
 aAZ
-alI
+aoQ
 aEo
 aEo
 azc
@@ -32560,7 +34254,7 @@ ayZ
 aCS
 aFb
 awL
-aEG
+aoS
 aEG
 aEG
 aEG
@@ -32704,7 +34398,7 @@ oWU
 mKI
 tBI
 aHZ
-aGm
+aoW
 aTE
 apI
 aOt
@@ -32881,15 +34575,15 @@ aes
 afz
 nOf
 aHZ
-dzT
+aoY
 aSv
 gjM
 aJX
-aqb
+apa
 aJX
 aqk
 aGY
-uwt
+apb
 arP
 aQh
 aJk
@@ -33058,7 +34752,7 @@ cZM
 bGL
 kYQ
 aHZ
-rZR
+apc
 aSv
 aZV
 adl
@@ -33066,7 +34760,7 @@ abk
 arh
 aRQ
 aGY
-aSr
+apd
 arP
 arP
 arP
@@ -33235,7 +34929,7 @@ pDT
 syi
 kYQ
 aHZ
-moW
+apf
 aSv
 aRQ
 adl
@@ -33243,8 +34937,8 @@ eZR
 arh
 aRQ
 aGY
-gSr
-adz
+apg
+apl
 acu
 aee
 adO
@@ -33412,16 +35106,16 @@ mtK
 aAu
 nOf
 aHZ
-aJY
+apo
 aKj
 aQJ
 aDg
-aga
+apq
 arh
 aoI
 aDW
-vNW
-adz
+apt
+apu
 acu
 aeh
 adR
@@ -33592,13 +35286,13 @@ aHZ
 afk
 agS
 wDL
-awQ
-aLp
-aLk
+apz
+apB
+apC
 uoJ
 aDW
-kBG
-adz
+apE
+apF
 acu
 aei
 adS
@@ -33775,7 +35469,7 @@ aOt
 amI
 aHZ
 aHZ
-adz
+aHZ
 acu
 aem
 adX
@@ -33943,16 +35637,16 @@ fAo
 eGR
 hjV
 aHZ
-aHZ
-aUv
-aKw
+afk
+aSv
+aur
 aur
 arl
 aIX
 aRq
 afZ
 abk
-akb
+abk
 acu
 aSB
 adY
@@ -35541,25 +37235,25 @@ aCt
 aOQ
 abs
 aPA
-aGF
-azl
-axD
-axb
-ftY
-ahb
-axD
-axb
-azO
-avL
-aSj
-axb
-aGF
-ahb
-aBK
-aPA
-aGF
-ahb
-aSj
+apK
+apL
+apN
+apR
+apT
+apU
+apW
+apR
+apX
+aqc
+aqh
+apR
+aqm
+apU
+aqn
+aqo
+aqq
+aqr
+aqt
 aPA
 axn
 acB
@@ -35571,25 +37265,25 @@ aHu
 aFG
 aJe
 alu
-aKa
-alu
-alu
-alu
-aJe
-aKa
-alu
-alu
-alu
-aJe
-alu
-aKa
-aKa
-aKa
-aJe
-alu
-alu
-alu
-aKa
+aqv
+aqw
+aqx
+aqE
+aqH
+aqJ
+aqE
+aqE
+aqE
+aqH
+aqE
+aqJ
+aqJ
+aqJ
+aqH
+aqE
+aqx
+aqw
+aqv
 alu
 aJe
 acB
@@ -35717,27 +37411,27 @@ aTA
 aCt
 aOQ
 ayA
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
+aqK
+aqM
+aqw
+aqx
+aqQ
+aqQ
+aqQ
+aqQ
+aqQ
+aqQ
+aqQ
+aqQ
+aqQ
+aqQ
+aqQ
+aqQ
+aqQ
+aqx
+aqw
+aqM
+aqK
 ahc
 aiG
 aWa
@@ -35747,27 +37441,27 @@ aWa
 aMz
 aos
 alu
-abX
-aSq
-aSq
-awb
-aSq
-aSq
-aSq
-aSq
-aSq
-aSq
-aSq
-aSq
-aSq
-aSq
-aSq
-aSq
-aSq
-aSq
-aSq
-awb
-aEp
+aqV
+aqW
+aqZ
+ara
+arb
+arb
+arb
+arb
+arb
+arb
+arb
+arb
+arb
+arb
+arb
+arb
+arb
+arg
+aqZ
+ark
+arm
 alu
 acB
 aRe
@@ -35893,29 +37587,29 @@ aWa
 aWa
 aFf
 aOQ
-aMi
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-aDy
+aro
+aqQ
+arv
+arx
+ary
+arA
+arA
+arA
+arA
+arA
+arA
+arA
+arA
+arA
+arA
+arA
+arA
+arA
+ary
+arx
+arv
+aqQ
+arF
 aiG
 aHu
 axg
@@ -35923,29 +37617,29 @@ asw
 aWa
 aHu
 aos
-aKa
-aRR
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ahp
-azz
+aqJ
+arH
+arv
+arx
+ary
+arA
+arA
+arA
+arA
+arA
+arA
+arA
+arA
+arA
+arA
+arA
+arA
+arA
+ary
+arx
+arv
+arI
+arS
 acB
 aSK
 axk
@@ -36070,29 +37764,29 @@ aWa
 aoR
 atZ
 aOQ
-aox
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-anx
+arT
+aqQ
+arv
+arx
+ary
+aqM
+aqM
+aqM
+aqM
+aqM
+aqM
+aqM
+aqM
+aqM
+aqM
+aqM
+aqM
+aqM
+ary
+arx
+arv
+aqQ
+arU
 ahH
 aMO
 aUD
@@ -36100,29 +37794,29 @@ aSJ
 aUD
 aUD
 abv
-aKa
-aRR
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-anN
-als
+aqJ
+arH
+arv
+arx
+ary
+aqM
+aqM
+aqM
+aqM
+aqM
+aqM
+aqM
+aqM
+aqM
+aqM
+aqM
+aqM
+aqM
+ary
+arx
+arv
+arV
+arZ
 aHP
 aPw
 aMl
@@ -36247,29 +37941,29 @@ aUD
 abJ
 aFf
 aOQ
-abT
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-aUR
+asa
+aqQ
+arv
+arx
+ary
+aqw
+aqw
+aqw
+aqw
+aqw
+aqw
+aqw
+aqw
+aqw
+aqw
+aqw
+aqw
+aqw
+ary
+arx
+arv
+aqQ
+asb
 aAn
 aWl
 abR
@@ -36277,29 +37971,29 @@ abR
 abR
 aVD
 aOY
-aKa
-aRR
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-aLm
-aKa
+aqJ
+arH
+arv
+arx
+ary
+aqw
+aqw
+aqw
+aqw
+aqw
+aqw
+aqw
+aqw
+aqw
+aqw
+aqw
+aqw
+aqw
+ary
+arx
+arv
+asc
+aqJ
 acB
 abf
 adr
@@ -36424,29 +38118,29 @@ aEu
 aNL
 aKG
 alE
-ayA
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-aOC
+asg
+aqQ
+arv
+arx
+ary
+ash
+ash
+ash
+ash
+ash
+ash
+ash
+ash
+ash
+ash
+ash
+ash
+ash
+ary
+arx
+arv
+aqQ
+ask
 aOd
 abR
 aUb
@@ -36454,29 +38148,29 @@ axs
 awT
 abR
 aJj
-alu
-aRR
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-aLm
-alu
+aqE
+arH
+arv
+arx
+ary
+ash
+ash
+ash
+ash
+ash
+ash
+ash
+ash
+ash
+ash
+ash
+ash
+ash
+ary
+arx
+arv
+asc
+aqE
 aiG
 aRe
 afA
@@ -36601,29 +38295,29 @@ aMz
 ajZ
 aFf
 aOQ
-aBi
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-aED
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-amQ
+asl
+aqQ
+arv
+arx
+ary
+asn
+asn
+asn
+asn
+asn
+asn
+aso
+asn
+asn
+asn
+asn
+asn
+asn
+ary
+arx
+arv
+aqQ
+asp
 aUM
 abR
 aFz
@@ -36631,29 +38325,29 @@ ala
 aHb
 abR
 aJj
-aJe
-aRR
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-aQa
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-aLm
-aJe
+aqH
+arH
+arv
+arx
+ary
+asn
+asn
+asn
+asn
+asn
+asn
+asq
+asn
+asn
+asn
+asn
+asn
+asn
+ary
+arx
+arv
+asc
+aqH
 aiG
 aRe
 agv
@@ -36778,29 +38472,29 @@ aEu
 aNL
 aKG
 alE
-aae
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-anx
+asr
+aqQ
+arv
+arx
+ary
+ash
+ash
+ash
+ash
+ash
+ash
+ash
+ash
+ash
+ash
+ash
+ash
+ash
+ary
+arx
+arv
+aqQ
+arU
 aUM
 abR
 abV
@@ -36808,29 +38502,29 @@ aom
 alx
 abR
 aOY
-alu
-aRR
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-aLm
-alu
+aqE
+arH
+arv
+arx
+ary
+ash
+ash
+ash
+ash
+ash
+ash
+ash
+ash
+ash
+ash
+ash
+ash
+ash
+ary
+arx
+arv
+asc
+aqE
 acB
 aRe
 arX
@@ -36955,29 +38649,29 @@ aHI
 aTA
 aFf
 aOQ
-abT
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-aZL
+asa
+aqQ
+arv
+arx
+ary
+aqw
+aqw
+aqw
+aqw
+aqw
+aqw
+aqw
+aqw
+aqw
+aqw
+aqw
+aqw
+aqw
+ary
+arx
+arv
+aqQ
+asu
 aOd
 aVD
 abR
@@ -36985,29 +38679,29 @@ abR
 abR
 aVD
 aJj
-alu
-aRR
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-aLm
-alu
+aqE
+arH
+arv
+arx
+ary
+aqw
+aqw
+aqw
+aqw
+aqw
+aqw
+aqw
+aqw
+aqw
+aqw
+aqw
+aqw
+aqw
+ary
+arx
+arv
+asc
+aqE
 acB
 aSK
 axk
@@ -37132,29 +38826,29 @@ aHu
 axY
 anY
 aOQ
-ame
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ahc
+asv
+aqQ
+arv
+arx
+ary
+aqM
+aqM
+aqM
+aqM
+aqM
+aqM
+aqM
+aqM
+aqM
+aqM
+aqM
+aqM
+aqM
+ary
+arx
+arv
+aqQ
+asz
 abF
 aHI
 aHI
@@ -37162,29 +38856,29 @@ aqF
 aHI
 aHI
 apJ
-alu
-aRR
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-aLm
-aKa
+aqE
+arH
+arv
+arx
+ary
+aqM
+aqM
+aqM
+aqM
+aqM
+aqM
+aqM
+aqM
+aqM
+aqM
+aqM
+aqM
+aqM
+ary
+arx
+arv
+asc
+aqJ
 aGU
 azD
 aMl
@@ -37309,29 +39003,29 @@ aMz
 aWa
 aFf
 aOQ
-aNV
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ahc
+asA
+aqQ
+arv
+arx
+ary
+arA
+arA
+arA
+arA
+arA
+arA
+arA
+arA
+arA
+arA
+arA
+arA
+arA
+ary
+arx
+arv
+aqQ
+asz
 acB
 aWa
 aWa
@@ -37339,29 +39033,29 @@ azR
 aWa
 aWa
 aos
-alu
-aRR
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ahp
-alu
+aqE
+arH
+arv
+arx
+ary
+arA
+arA
+arA
+arA
+arA
+arA
+arA
+arA
+arA
+arA
+arA
+arA
+arA
+ary
+arx
+arv
+arI
+aqE
 acB
 abf
 adr
@@ -37487,27 +39181,27 @@ abJ
 aFf
 aOQ
 aae
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
-ayX
+aqK
+aqM
+aqw
+aqx
+aqQ
+aqQ
+aqQ
+aqQ
+aqQ
+aqQ
+aqQ
+aqQ
+aqQ
+aqQ
+aqQ
+aqQ
+aqQ
+aqx
+aqw
+aqM
+aqK
 aDy
 aiG
 aMz
@@ -37517,27 +39211,27 @@ aWa
 aHu
 aos
 alu
-amU
-aCh
-aCh
-aCh
-aCh
-aCh
-aCh
-aCh
-aCh
-aCh
-aCh
-aCh
-aCh
-aCh
-aCh
-aCh
-aCh
-aCh
-aCh
-aCh
-aZY
+asD
+asF
+asG
+asH
+asI
+asI
+asI
+asI
+asI
+asI
+asI
+asI
+asI
+asI
+asI
+asI
+asI
+asH
+asG
+asF
+asM
 alu
 acB
 aRe
@@ -37665,25 +39359,25 @@ aFf
 aOQ
 aJN
 air
-aPl
-aaa
-abo
-air
-aVx
-aCr
-abo
-air
-aPl
-aiY
-aWm
-aNN
-aqT
-aAJ
-dGg
-aNN
-aPl
-aAJ
-aWm
+asN
+asO
+asQ
+asR
+asT
+asW
+asX
+asR
+asZ
+ata
+atd
+atg
+ath
+atl
+atn
+atg
+atp
+atr
+ats
 air
 aEc
 acB
@@ -37695,25 +39389,25 @@ aWa
 aos
 aJe
 alu
-aKa
-aKa
-alu
-aKa
-aJe
-alu
-alu
-alu
-alu
-aJe
-alu
-alu
-aKa
-alu
-aJe
-alu
-aVj
-alu
-aKa
+aqv
+att
+aqx
+aqJ
+aqH
+aqE
+aqE
+aqE
+aqE
+aqH
+aqE
+aqE
+aqJ
+aqE
+aqH
+aqE
+atu
+aqw
+aqv
 alu
 aJe
 acB

@@ -159,3 +159,6 @@
 #define MOBILE_SHUTTLE_SHIPMAP_ELEVATOR_ONE "garrow_vehicle_elevator_one"
 #define MOBILE_SHUTTLE_SHIPMAP_ELEVATOR_TWO "garrow_vehicle_elevator_two"
 #define MOBILE_SHUTTLE_SHIPMAP_ELEVATOR_CARGO "garrow_cargo_elevator"
+#define DROPSHIP_RASPUTIN "dropship_rasputin"
+
+#define MOBILE_SHUTTLE_ID_ERT5 "ert_mcaste_shuttle" // SS220 EDIT: Military Caste shuttle

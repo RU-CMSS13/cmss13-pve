@@ -824,6 +824,10 @@ GLOBAL_LIST_INIT(apc_wire_descriptions, flatten_numeric_alist(alist(
 
 		if(grabber.a_intent == INTENT_GRAB)
 
+			var/obj/item/clothing/gloves/synth/wrist_computer = grabber.gloves
+			if(istype(wrist_computer) && wrist_computer.handle_apc_charge(grabber, src))
+				return
+
 			//Synthpack recharge
 			if((grabber.species.flags & IS_SYNTHETIC) && istype(grabber.back, /obj/item/storage/backpack/marine/smartpack))
 				var/obj/item/storage/backpack/marine/smartpack/s_pack = grabber.back

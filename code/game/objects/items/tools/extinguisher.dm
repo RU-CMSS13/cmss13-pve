@@ -176,6 +176,9 @@
 		else if (!W.reagents || get_turf(W) == T)
 			break
 		W.reagents.reaction(get_turf(W))
+		var/turf/open/surface = get_turf(W)
+		if(istype(surface))
+			surface.cool_colony_fire(power)
 		for(var/atom/atm in get_turf(W))
 			if(!W)
 				return

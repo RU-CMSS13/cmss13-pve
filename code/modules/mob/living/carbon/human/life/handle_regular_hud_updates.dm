@@ -58,7 +58,7 @@
 				clear_fullscreen("brute")
 
 
-		if(blinded)
+		if(blinded || eyelids_status == EYELID_CLOSED_VOLUNTARILY) // SS220 EDIT: voluntary eye closure
 			overlay_fullscreen("blind", /atom/movable/screen/fullscreen/blind)
 		else
 			clear_fullscreen("blind")

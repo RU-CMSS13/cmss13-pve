@@ -144,6 +144,7 @@ There are several things that need to be remembered:
 	apply_overlay(BODYPARTS_LAYER)
 
 	update_undergarments()
+	update_eyes() // SS220 EDIT: independent eye overlay
 
 /// Recalculates and reapplies damage overlays to every limb
 /mob/living/carbon/human/proc/update_damage_overlays()
@@ -319,6 +320,7 @@ Applied by gun suicide and high impact bullet executions, removed by rejuvenate,
 	update_inv_shoes()
 	update_inv_s_store()
 	update_inv_wear_mask()
+	update_mouth() // SS220 EDIT: PR13148 mouth overlay.
 	update_inv_head()
 	update_inv_belt()
 	update_inv_back()
@@ -467,6 +469,7 @@ Applied by gun suicide and high impact bullet executions, removed by rejuvenate,
 #define MAX_HEAD_GARB_ITEMS 5
 
 /mob/living/carbon/human/update_inv_head()
+	update_mouth() // SS220 EDIT: PR13148 helmet mouth visibility.
 	remove_overlay(HEAD_LAYER)
 	remove_overlay(HEAD_SQUAD_LAYER)
 	for(var/i in HEAD_GARB_LAYER to (HEAD_GARB_LAYER + MAX_HEAD_GARB_ITEMS - 1))
@@ -501,7 +504,7 @@ Applied by gun suicide and high impact bullet executions, removed by rejuvenate,
 			for(var/i in 1 to length(marine_helmet.helmet_overlays))
 				// Add small numbers to the head garb layer so we don't have a layer conflict
 				// the i-1 bit is to make it 0-based, not 1-based like BYOND wants
-				overlays_standing[HEAD_GARB_LAYER + (i-1)] = image('icons/mob/humans/onmob/helmet_garb.dmi', src, marine_helmet.helmet_overlays[i])
+				overlays_standing[HEAD_GARB_LAYER + (i-1)] = image(marine_helmet.smoking_port_garb_icon(marine_helmet.helmet_overlays[i]), src, marine_helmet.helmet_overlays[i])
 				num_helmet_overlays++
 
 			// null out the rest of the space allocated for helmet overlays
@@ -518,7 +521,7 @@ Applied by gun suicide and high impact bullet executions, removed by rejuvenate,
 			for(var/i in 1 to length(upp_helmet.helmet_overlays))
 				// Add small numbers to the head garb layer so we don't have a layer conflict
 				// the i-1 bit is to make it 0-based, not 1-based like BYOND wants
-				overlays_standing[HEAD_GARB_LAYER + (i-1)] = image('icons/mob/humans/onmob/helmet_garb.dmi', src, upp_helmet.helmet_overlays[i])
+				overlays_standing[HEAD_GARB_LAYER + (i-1)] = image(upp_helmet.smoking_port_garb_icon(upp_helmet.helmet_overlays[i]), src, upp_helmet.helmet_overlays[i])
 				num_helmet_overlays++
 
 			// null out the rest of the space allocated for helmet overlays
@@ -642,8 +645,10 @@ Applied by gun suicide and high impact bullet executions, removed by rejuvenate,
 
 
 /mob/living/carbon/human/update_inv_wear_mask()
+	refresh_gas_mask_condensation()
 	remove_overlay(FACEMASK_LAYER)
 	if(!wear_mask)
+		update_mouth()
 		return
 	if(client && hud_used && hud_used.hud_shown && hud_used.inventory_shown && hud_used.ui_datum)
 		client.add_to_screen(wear_mask)
@@ -654,6 +659,7 @@ Applied by gun suicide and high impact bullet executions, removed by rejuvenate,
 		I.layer = -FACEMASK_LAYER
 		overlays_standing[FACEMASK_LAYER] = I
 		apply_overlay(FACEMASK_LAYER)
+	update_mouth() // SS220 EDIT: PR13148 mask visibility.
 
 /mob/living/carbon/human/update_inv_back()
 	remove_overlay(BACK_LAYER)
@@ -813,6 +819,15 @@ Applied by gun suicide and high impact bullet executions, removed by rejuvenate,
 	overlays_standing[EFFECTS_LAYER] = I
 	apply_overlay(EFFECTS_LAYER)
 
+
+/mob/living/carbon/human/proc/get_daylight_shadow_art()
+	var/static/list/equipment_layers = list(BODYPARTS_LAYER, UNIFORM_LAYER, SHOES_LAYER, GLOVES_LAYER, SUIT_LAYER, SUIT_STORE_LAYER, BELT_LAYER, BACK_LAYER, BACK_FRONT_LAYER, HAIR_LAYER, FACEMASK_LAYER, HEAD_LAYER, L_HAND_LAYER, R_HAND_LAYER)
+	var/list/silhouette = list()
+	for(var/index in equipment_layers)
+		var/part = overlays_standing?[index]
+		if(part)
+			silhouette += part
+	return silhouette
 
 //Human Overlays Indexes/////////
 #undef MUTANTRACE_LAYER

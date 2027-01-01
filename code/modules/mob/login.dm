@@ -45,6 +45,8 @@
 
 	//updating atom HUD
 	refresh_huds()
+	if(client?.prefs && !client.prefs.show_mouths)
+		client.execute_moving_mouth_setting(FALSE) // SS220 EDIT: PR13148 viewer preference.
 
 	if(isnewplayer(src))
 		check_event_info()
@@ -66,3 +68,4 @@
 	SEND_GLOBAL_SIGNAL(COMSIG_GLOB_MOB_LOGGED_IN, src)
 	SEND_SIGNAL(client, COMSIG_CLIENT_MOB_LOGGED_IN, src)
 	SEND_SIGNAL(src, COMSIG_MOB_LOGGED_IN)
+	client.sync_blast_concussion()

@@ -185,6 +185,7 @@
 	if(!evolution_menu_images)
 		evolution_menu_images = list()
 		generate_evo_menu_images()
+		register_pathogen_radials()
 
 	RegisterSignal(SSdcs, COMSIG_GLOB_POST_SETUP, PROC_REF(post_setup))
 

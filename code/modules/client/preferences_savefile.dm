@@ -332,6 +332,12 @@
 	S["pred_cape_type"] >> predator_cape_type
 	S["pred_cape_color"] >> predator_cape_color
 	S["pred_h_style"] >> predator_h_style
+	S["pred_mouth_enabled"] >> predator_mouth_enabled // SS220 EDIT: PR13148.
+	S["pred_mandible_ur"] >> predator_mandible_ur // SS220 EDIT: PR13148.
+	S["pred_mandible_ul"] >> predator_mandible_ul
+	S["pred_mandible_lr"] >> predator_mandible_lr
+	S["pred_mandible_ll"] >> predator_mandible_ll
+	S["show_mouths"] >> show_mouths
 	S["pred_skin_color"] >> predator_skin_color
 	S["pred_flavor_text"] >> predator_flavor_text
 
@@ -417,6 +423,12 @@
 	predator_cape_type = sanitize_inlist(predator_cape_type, GLOB.all_yautja_capes + "None", initial(predator_cape_type))
 	predator_cape_color = sanitize_hexcolor(predator_cape_color, initial(predator_cape_color))
 	predator_h_style = sanitize_inlist(predator_h_style, GLOB.yautja_hair_styles_list, initial(predator_h_style))
+	predator_mouth_enabled = sanitize_integer(predator_mouth_enabled, FALSE, TRUE, TRUE) // SS220 EDIT: PR13148.
+	predator_mandible_ur = sanitize_integer(predator_mandible_ur, FALSE, TRUE, TRUE) // SS220 EDIT: PR13148.
+	predator_mandible_ul = sanitize_integer(predator_mandible_ul, FALSE, TRUE, TRUE)
+	predator_mandible_lr = sanitize_integer(predator_mandible_lr, FALSE, TRUE, TRUE)
+	predator_mandible_ll = sanitize_integer(predator_mandible_ll, FALSE, TRUE, TRUE)
+	show_mouths = sanitize_integer(show_mouths, FALSE, TRUE, TRUE)
 	predator_skin_color = sanitize_inlist(predator_skin_color, PRED_SKIN_COLOR, initial(predator_skin_color))
 	predator_flavor_text = predator_flavor_text ? sanitize_text(predator_flavor_text, initial(predator_flavor_text)) : initial(predator_flavor_text)
 	commander_status = sanitize_inlist(commander_status, GLOB.whitelist_hierarchy, initial(commander_status))
@@ -542,6 +554,12 @@
 	S["pred_cape_type"] << predator_cape_type
 	S["pred_cape_color"] << predator_cape_color
 	S["pred_h_style"] << predator_h_style
+	S["pred_mouth_enabled"] << predator_mouth_enabled // SS220 EDIT: PR13148.
+	S["pred_mandible_ur"] << predator_mandible_ur // SS220 EDIT: PR13148.
+	S["pred_mandible_ul"] << predator_mandible_ul
+	S["pred_mandible_lr"] << predator_mandible_lr
+	S["pred_mandible_ll"] << predator_mandible_ll
+	S["show_mouths"] << show_mouths
 	S["pred_skin_color"] << predator_skin_color
 	S["pred_flavor_text"] << predator_flavor_text
 
@@ -631,6 +649,7 @@
 	S["skin_green"] >> g_skin
 	S["skin_blue"] >> b_skin
 	S["hair_style_name"] >> h_style
+	S["mouth_style_name"] >> m_style // SS220 EDIT: PR13148.
 	S["hair_gradient_name"] >> grad_style
 	S["facial_style_name"] >> f_style
 	S["eyes_red"] >> r_eyes
@@ -718,6 +737,7 @@
 	g_skin = sanitize_integer(g_skin, 0, 255, initial(g_skin))
 	b_skin = sanitize_integer(b_skin, 0, 255, initial(b_skin))
 	h_style = sanitize_inlist(h_style, GLOB.hair_styles_list, initial(h_style))
+	m_style = sanitize_inlist(m_style, GLOB.mouth_styles_list, initial(m_style)) // SS220 EDIT: PR13148.
 	r_gradient = sanitize_integer(r_gradient, 0, 255, initial(r_gradient))
 	g_gradient = sanitize_integer(g_gradient, 0, 255, initial(g_gradient))
 	b_gradient = sanitize_integer(b_gradient, 0, 255, initial(b_gradient))
@@ -812,6 +832,7 @@
 	S["skin_green"] << g_skin
 	S["skin_blue"] << b_skin
 	S["hair_style_name"] << h_style
+	S["mouth_style_name"] << m_style // SS220 EDIT: PR13148.
 	S["hair_gradient_name"] << grad_style
 	S["facial_style_name"] << f_style
 	S["eyes_red"] << r_eyes

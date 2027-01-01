@@ -264,12 +264,6 @@
 	icon_state = "y_naspacket"
 	item_state = "y_naspacket"
 
-/obj/item/storage/fancy/cigarettes/laika
-	name = "\improper Laika packet"
-	desc = "A Russian brand of cigarettes maintaining and honoring the legacy of the dog Laika, a space pioneer."
-	icon_state = "laikapacket"
-	item_state = "laikapacket"
-
 /obj/item/storage/fancy/cigarettes/trading_card
 	name = "\improper WeyYu Gold Military Trading Card packet"
 	desc = "Gotta collect 'em all, and smoke 'em all! This fancy military trading card version of Weyland Yutani Gold cigarette packs has one card that is apart of the 3 available 5-card sets."

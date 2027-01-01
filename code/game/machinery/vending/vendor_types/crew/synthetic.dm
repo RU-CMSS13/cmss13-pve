@@ -18,6 +18,7 @@
 		list("Sandbags x25", 5, /obj/item/stack/sandbags_empty/half, null, VENDOR_ITEM_REGULAR),
 		list("Plastic Explosive", 3, /obj/item/explosive/plastic, null, VENDOR_ITEM_REGULAR),
 		list("ES-11 Mobile Fuel Canister", 4, /obj/item/tool/weldpack/minitank, null, VENDOR_ITEM_REGULAR),
+		list("W-Y Synthetic Reset Key", 2, /obj/item/device/defibrillator/synthetic, null, VENDOR_ITEM_REGULAR),
 		list("Engineer Kit", 1, /obj/item/storage/toolkit/empty, null, VENDOR_ITEM_REGULAR),
 		list("Tactical Prybar", 5, /obj/item/tool/crowbar/tactical, null, VENDOR_ITEM_REGULAR),
 
@@ -33,9 +34,20 @@
 		list("Burn Kit", 2, /obj/item/stack/medical/advanced/ointment, null, VENDOR_ITEM_REGULAR),
 		list("Trauma Kit", 2, /obj/item/stack/medical/advanced/bruise_pack, null, VENDOR_ITEM_REGULAR),
 		list("Medical Splints", 1, /obj/item/stack/medical/splint, null, VENDOR_ITEM_REGULAR),
+		// SS220 EDIT - START: upgraded medical supplies in full stacks.
+		list("Upgraded Burn Kit", 10, /obj/item/stack/medical/advanced/ointment/upgraded, null, VENDOR_ITEM_REGULAR),
+		list("Upgraded Trauma Kit", 10, /obj/item/stack/medical/advanced/bruise_pack/upgraded, null, VENDOR_ITEM_REGULAR),
+		list("Nano Splints", 10, /obj/item/stack/medical/splint/nano, null, VENDOR_ITEM_REGULAR),
+		// SS220 EDIT - END
 		list("Roller Bed", 3, /obj/item/roller, null, VENDOR_ITEM_REGULAR),
 		list("MS-11 Smart Refill Tank", 4, /obj/item/reagent_container/glass/minitank, null, VENDOR_ITEM_REGULAR),
 
+		// SS220 EDIT - START: additional medical pill bottles.
+		list("Pillbottle (Meralyne-Bicaridine)", 15, /obj/item/storage/pill_bottle/merabica, null, VENDOR_ITEM_REGULAR),
+		list("Pillbottle (Kelotane-Dermaline)", 15, /obj/item/storage/pill_bottle/keloderm, null, VENDOR_ITEM_REGULAR),
+		list("Pillbottle (Iron)", 10, /obj/item/storage/pill_bottle/iron, null, VENDOR_ITEM_REGULAR),
+		list("Pillbottle (Dexalin+)", 10, /obj/item/storage/pill_bottle/dexalinplus, null, VENDOR_ITEM_REGULAR),
+		// SS220 EDIT - END
 		list("Pillbottle (Bicaridine)", 5, /obj/item/storage/pill_bottle/bicaridine, null, VENDOR_ITEM_REGULAR),
 		list("Pillbottle (Dexalin)", 5, /obj/item/storage/pill_bottle/dexalin, null, VENDOR_ITEM_REGULAR),
 		list("Pillbottle (Dylovene)", 5, /obj/item/storage/pill_bottle/antitox, null, VENDOR_ITEM_REGULAR),
@@ -71,14 +83,20 @@
 
 //------------CLOTHING VENDOR---------------
 
+#define SYNTH_EXPERIMENTAL_VEND_CATEGORY "synth_experimental" // SS220 EDIT: two selections per synthetic
+
 GLOBAL_LIST_INIT(cm_vending_clothing_synth, list(
-		list("EXPERIMENTAL EQUIPMENT (CHOOSE 1)", 0, null, null, null),
-		list("Breaching Hammer", 0, /obj/item/weapon/twohanded/breacher/synth, MARINE_CAN_BUY_ESSENTIALS, VENDOR_ITEM_REGULAR),
-		list("Compact Nailgun kit", 0, /obj/effect/essentials_set/cnailgun, MARINE_CAN_BUY_ESSENTIALS, VENDOR_ITEM_REGULAR),
-		list("Crew Monitor", 0, /obj/item/tool/crew_monitor, MARINE_CAN_BUY_ESSENTIALS, VENDOR_ITEM_REGULAR),
-		list("Maintenance Jack", 0, /obj/item/maintenance_jack, MARINE_CAN_BUY_ESSENTIALS, VENDOR_ITEM_RECOMMENDED),
-		list("Portable Dialysis Machine", 0, /obj/item/tool/portadialysis, MARINE_CAN_BUY_ESSENTIALS, VENDOR_ITEM_REGULAR),
-		list("Telescopic Baton", 0, /obj/item/weapon/telebaton, MARINE_CAN_BUY_ESSENTIALS, VENDOR_ITEM_REGULAR),
+		list("EXPERIMENTAL EQUIPMENT (CHOOSE 2)", 0, null, null, null),
+		// SS220 EDIT - START: fully equipped SIMI and experimental mesons.
+		list("PK-130 SIMI (All Five Chips)", 0, /obj/item/clothing/gloves/synth/fully_loaded, SYNTH_EXPERIMENTAL_VEND_CATEGORY, VENDOR_ITEM_REGULAR),
+		list("Experimental Meson Goggles", 0, /obj/item/clothing/glasses/night/experimental_mesons, SYNTH_EXPERIMENTAL_VEND_CATEGORY, VENDOR_ITEM_REGULAR),
+		// SS220 EDIT - END
+		list("Breaching Hammer", 0, /obj/item/weapon/twohanded/breacher/synth, SYNTH_EXPERIMENTAL_VEND_CATEGORY, VENDOR_ITEM_REGULAR),
+		list("Compact Nailgun kit", 0, /obj/effect/essentials_set/cnailgun, SYNTH_EXPERIMENTAL_VEND_CATEGORY, VENDOR_ITEM_REGULAR),
+		list("Crew Monitor", 0, /obj/item/tool/crew_monitor, SYNTH_EXPERIMENTAL_VEND_CATEGORY, VENDOR_ITEM_REGULAR),
+		list("Maintenance Jack", 0, /obj/item/maintenance_jack, SYNTH_EXPERIMENTAL_VEND_CATEGORY, VENDOR_ITEM_RECOMMENDED),
+		list("Portable Dialysis Machine", 0, /obj/item/tool/portadialysis, SYNTH_EXPERIMENTAL_VEND_CATEGORY, VENDOR_ITEM_REGULAR),
+		list("Telescopic Baton", 0, /obj/item/weapon/telebaton, SYNTH_EXPERIMENTAL_VEND_CATEGORY, VENDOR_ITEM_REGULAR),
 
 		list("RADIO (TAKE ALL)", 0, null, null, null),
 		list("Headset", 0, /obj/item/device/radio/headset/almayer/mcom/synth, MARINE_CAN_BUY_EAR, VENDOR_ITEM_MANDATORY),
@@ -124,6 +142,12 @@ GLOBAL_LIST_INIT(cm_vending_clothing_synth, list(
 		list("BACKPACK (CHOOSE 1)", 0, null, null, null),
 		list("Tactical IMP Rucksack", 0, /obj/item/storage/backpack/marine/marsoc, MARINE_CAN_BUY_BACKPACK, VENDOR_ITEM_REGULAR),
 		list("Logistics IMP Backpack", 0, /obj/item/storage/backpack/marine/satchel/big, MARINE_CAN_BUY_BACKPACK, VENDOR_ITEM_REGULAR),
+		// SS220 EDIT - START: issue smartpacks in the backpack category.
+		list("Smartpack, Green", 0, /obj/item/storage/backpack/marine/smartpack/green, MARINE_CAN_BUY_BACKPACK, VENDOR_ITEM_REGULAR),
+		list("Smartpack, Tan", 0, /obj/item/storage/backpack/marine/smartpack/tan, MARINE_CAN_BUY_BACKPACK, VENDOR_ITEM_REGULAR),
+		list("Smartpack, Black", 0, /obj/item/storage/backpack/marine/smartpack/black, MARINE_CAN_BUY_BACKPACK, VENDOR_ITEM_REGULAR),
+		list("Smartpack, White", 0, /obj/item/storage/backpack/marine/smartpack/white, MARINE_CAN_BUY_BACKPACK, VENDOR_ITEM_REGULAR),
+		// SS220 EDIT - END
 		list("Expedition Chestrig", 0, /obj/item/storage/backpack/marine/satchel/intel/chestrig, MARINE_CAN_BUY_BACKPACK, VENDOR_ITEM_REGULAR),
 
 		list("BELT (CHOOSE 1)", 0, null, null, null),
@@ -162,7 +186,14 @@ GLOBAL_LIST_INIT(cm_vending_clothing_synth, list(
 	vendor_role = list(JOB_SYNTH, JOB_SYNTH_SURVIVOR, JOB_UPP_SUPPORT_SYNTH, JOB_CMB_SYN, JOB_PMC_SYNTH)
 
 /obj/structure/machinery/cm_vending/clothing/synth/get_listed_products(mob/user)
+	// SS220 EDIT - START: keep the experimental allowance per character across racks.
+	var/mob/living/carbon/human/synthetic = user
+	if(istype(synthetic) && !(SYNTH_EXPERIMENTAL_VEND_CATEGORY in synthetic.marine_buyable_categories))
+		synthetic.marine_buyable_categories[SYNTH_EXPERIMENTAL_VEND_CATEGORY] = 2
+	// SS220 EDIT - END
 	return GLOB.cm_vending_clothing_synth
+
+#undef SYNTH_EXPERIMENTAL_VEND_CATEGORY
 
 //------------SNOWFLAKE VENDOR---------------
 
@@ -393,6 +424,14 @@ GLOBAL_LIST_INIT(cm_vending_synth_tools, list(
 	list("Experimental Meson Goggles", 15, /obj/item/clothing/glasses/night/experimental_mesons, null, VENDOR_ITEM_REGULAR),
 	list("Maintenance Jack", 15, /obj/item/maintenance_jack, null, VENDOR_ITEM_REGULAR),
 	list("Portable Dialysis Machine", 15, /obj/item/tool/portadialysis, null, VENDOR_ITEM_REGULAR),
+	// SS220 EDIT - START: SIMI expansion chips.
+	list("PK-130 CHIPS", 0, null, null, null),
+	list("PK-130 Repair Mode", 10, /obj/item/device/simi_chip/repair, null, VENDOR_ITEM_RECOMMENDED),
+	list("PK-130 Protection Mode", 10, /obj/item/device/simi_chip/protect, null, VENDOR_ITEM_REGULAR),
+	list("PK-130 Rescue Hook", 15, /obj/item/device/simi_chip/rescue_hook, null, VENDOR_ITEM_REGULAR),
+	list("PK-130 Anchor Mode", 5, /obj/item/device/simi_chip/anchor, null, VENDOR_ITEM_REGULAR),
+	list("PK-130 Motion Detector", 5, /obj/item/device/simi_chip/motion_detector, null, VENDOR_ITEM_REGULAR),
+	// SS220 EDIT - END
 	list("Telescopic Baton", 15, /obj/item/weapon/telebaton, null, VENDOR_ITEM_REGULAR),
 ))
 

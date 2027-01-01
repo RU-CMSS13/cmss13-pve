@@ -75,7 +75,7 @@
 
 /obj/structure/bed/chair/comfy/vehicle/driver/do_buckle(mob/target, mob/user)
 	required_skill = vehicle.required_skill
-	if(!skillcheck(target, SKILL_VEHICLE, required_skill))
+	if(!can_drive_vehicle(target))
 		if(target == user)
 			to_chat(user, SPAN_WARNING("You have no idea how to drive this thing!"))
 		return FALSE

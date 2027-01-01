@@ -1,4 +1,4 @@
-#define isdeaf(A) (ismob(A) && ((A?:sdisabilities & DISABILITY_DEAF) || A?:ear_deaf))
+#define isdeaf(A) (ismob(A) && ((A?:sdisabilities & DISABILITY_DEAF) || A?:ear_deaf || A?:has_blast_deafness()))
 #define xeno_hivenumber(A) (isxeno(A) ? A?:hivenumber : FALSE)
 
 /proc/random_skin_color()

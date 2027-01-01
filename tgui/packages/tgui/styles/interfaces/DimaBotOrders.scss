@@ -1,0 +1,19 @@
+.DimaSquad {
+  color: #a7bd85;
+  font-family: monospace;
+  background: linear-gradient(110deg, rgba(91, 83, 39, 0.13), transparent 16%, transparent 84%, rgba(91, 83, 39, 0.12)), repeating-linear-gradient(0deg, transparent, transparent 3px, rgba(121, 165, 92, 0.045) 4px);
+  border: 1px solid #536445;
+  .Button {
+    white-space: normal;
+    line-height: 1.35;
+    padding: 6px 8px;
+    background: rgba(15, 29, 15, 0.65);
+    color: #a7bd85;
+    border: 1px solid #536445;
+    outline: none;
+    text-shadow: 0 0 2px #526f35;
+  }
+  .Button--selected { background: #617c4a; color: #080e06; }
+  .Button:hover { border-color: #bfce9b; background: #354a29; }
+  &__header { border-bottom: 1px solid #536445; padding: 4px 0 8px; margin-bottom: 8px; font-size: 11px; letter-spacing: 1px; }
+}

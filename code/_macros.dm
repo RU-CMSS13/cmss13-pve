@@ -3,7 +3,7 @@
 /// A message define designed to be easily found and deleted
 #define debug_msg(message)   to_world(message)
 #define debug_log(message)   to_world_log(message)
-#define sound_to(target, sound)  target << (sound)
+#define sound_to(target, sound)  send_game_sound(target, sound)
 #define to_file(file_entry, source_var)  file_entry << (source_var)
 #define from_file(file_entry, target_var)    file_entry >> (target_var)
 #define close_browser(target, browser_name)  target << browse(null, "window=[browser_name]")

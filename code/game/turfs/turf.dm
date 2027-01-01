@@ -538,6 +538,7 @@
 	if(thisarea.lighting_effect)
 		W.overlays += thisarea.lighting_effect
 
+	SSdima_daylight?.refresh_facade_at(W)
 	W.levelupdate()
 	return W
 

@@ -242,6 +242,9 @@
 		SSminimaps.add_marker(owner, wearer_turf.z, MINIMAP_FLAG_YAUTJA, minimap_icon)
 
 /obj/item/clothing/gloves/yautja/hunter
+	var/caster_enabled = TRUE
+	var/cloak_enabled = TRUE
+	var/smartdisc_enabled = TRUE
 	name = "clan bracers"
 	desc = "An extremely complex, yet simple-to-operate set of armored bracers worn by the Yautja. It has many functions, activate them to use some."
 
@@ -557,6 +560,8 @@
 	. = cloaker_internal(usr, FALSE)
 
 /obj/item/clothing/gloves/yautja/hunter/proc/cloaker_internal(mob/user, forced = FALSE, silent = FALSE, instant = FALSE)
+	if(!cloak_enabled)
+		return FALSE
 	. = check_random_function(user, forced)
 	if(.)
 		return
@@ -676,6 +681,8 @@
 	. = caster_internal(usr, FALSE)
 
 /obj/item/clothing/gloves/yautja/hunter/proc/caster_internal(mob/living/carbon/human/user, forced = FALSE)
+	if(!caster_enabled)
+		return FALSE
 	if(!user.loc || user.is_mob_incapacitated() || !ishuman(user))
 		return
 
@@ -951,6 +958,8 @@
 
 
 /obj/item/clothing/gloves/yautja/hunter/proc/call_disc_internal(mob/user, forced = FALSE)
+	if(!smartdisc_enabled)
+		return FALSE
 	if(user.is_mob_incapacitated())
 		return FALSE
 

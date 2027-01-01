@@ -151,6 +151,7 @@
 
 	CHECK_EXISTS("map_name")
 	map_name = json["map_name"]
+	varadero_read_metadata(json)
 
 	webmap_url = json["webmap_url"]
 	short_name = json["short_name"]
@@ -266,6 +267,8 @@
 					monkey_types += /mob/living/carbon/human/monkey
 				if("neaera")
 					monkey_types += /mob/living/carbon/human/neaera
+				if("neaera_alt")
+					monkey_types += /mob/living/carbon/human/neaera_alt
 				if("stok")
 					monkey_types += /mob/living/carbon/human/stok
 				if("yiren")

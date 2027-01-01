@@ -52,6 +52,11 @@
 	icon_state = "snack"
 	products = list(
 		/obj/item/reagent_container/food/snacks/microwavable/donkpocket = 12,
+		/obj/item/storage/gum/wridleys/spearmint/wrigleys = 6,
+		/obj/item/reagent_container/food/snacks/wrapped/imported_snack/kinder = 10,
+		/obj/item/reagent_container/food/snacks/wrapped/imported_snack/smarties = 10,
+		/obj/item/reagent_container/food/snacks/wrapped/imported_snack/chocolong = 8,
+		/obj/item/reagent_container/food/snacks/mre_food/uscm/dessert/chocolate_dragees = 10,
 		/obj/item/reagent_container/food/snacks/microwavable/packaged_burger = 12,
 		/obj/item/reagent_container/food/snacks/microwavable/packaged_burrito = 12,
 		/obj/item/reagent_container/food/snacks/microwavable/packaged_hdogs =12,
@@ -64,8 +69,20 @@
 		/obj/item/reagent_container/food/snacks/wrapped/barcardine = 6,
 	)
 
+	contraband = list(
+		/obj/item/reagent_container/food/drinks/bottle/american_cola = 3,
+		/obj/item/reagent_container/food/drinks/bottle/american_cola/pepsi = 3,
+	)
+
 	prices = list(
+		/obj/item/reagent_container/food/drinks/bottle/american_cola = 6,
+		/obj/item/reagent_container/food/drinks/bottle/american_cola/pepsi = 6,
 		/obj/item/reagent_container/food/snacks/microwavable/donkpocket = 5,
+		/obj/item/storage/gum/wridleys/spearmint/wrigleys = 3,
+		/obj/item/reagent_container/food/snacks/wrapped/imported_snack/kinder = 5,
+		/obj/item/reagent_container/food/snacks/wrapped/imported_snack/smarties = 4,
+		/obj/item/reagent_container/food/snacks/wrapped/imported_snack/chocolong = 5,
+		/obj/item/reagent_container/food/snacks/mre_food/uscm/dessert/chocolate_dragees = 4,
 		/obj/item/reagent_container/food/snacks/microwavable/packaged_burger = 5,
 		/obj/item/reagent_container/food/snacks/microwavable/packaged_burrito = 5,
 		/obj/item/reagent_container/food/snacks/microwavable/packaged_hdogs = 5,
@@ -165,6 +182,10 @@
 	product_slogans = ""
 	product_ads = ""
 	products = list(
+		/obj/item/reagent_container/food/snacks/wrapped/imported_snack/kinder = 10,
+		/obj/item/reagent_container/food/snacks/wrapped/imported_snack/smarties = 10,
+		/obj/item/reagent_container/food/snacks/mre_food/uscm/dessert/chocolate_dragees = 10,
+		/obj/item/storage/gum/wridleys/spearmint/wrigleys = 6,
 		/obj/item/reagent_container/food/snacks/wrapped/barcardine = 10,
 		/obj/item/reagent_container/food/snacks/wrapped/booniebars = 10,
 		/obj/item/reagent_container/food/snacks/wrapped/chunk = 10,
@@ -179,6 +200,10 @@
 	)
 
 	prices = list(
+		/obj/item/reagent_container/food/snacks/wrapped/imported_snack/kinder = 5,
+		/obj/item/reagent_container/food/snacks/wrapped/imported_snack/smarties = 4,
+		/obj/item/reagent_container/food/snacks/mre_food/uscm/dessert/chocolate_dragees = 4,
+		/obj/item/storage/gum/wridleys/spearmint/wrigleys = 3,
 		/obj/item/reagent_container/food/snacks/wrapped/barcardine = 4,
 		/obj/item/reagent_container/food/snacks/wrapped/booniebars = 4,
 		/obj/item/reagent_container/food/snacks/wrapped/chunk = 4,
@@ -480,24 +505,6 @@
 		/obj/item/tool/lighter/zippo/executive = 0,
 	)
 
-
-/obj/structure/machinery/vending/cigarette/upp
-	desc = "A state-owned cigarette vendor. Its drab colour was chosen to discourage purchases, but its existence is an admittance to the necessity for such machines to exist in the first place."
-	product_slogans = ""
-	product_ads = ""
-	icon_state = "china_cig_vending"
-	products = list(
-		/obj/item/storage/fancy/cigarettes/laika = 10,
-		/obj/item/clothing/mask/cigarette/cigar/cohiba = 3,
-		/obj/item/storage/box/matches = 15,
-		/obj/item/tool/lighter/random = 10,
-	)
-	prices = list(
-		/obj/item/storage/fancy/cigarettes/laika = 10,
-		/obj/item/clothing/mask/cigarette/cigar/cohiba = 20,
-		/obj/item/storage/box/matches = 1,
-		/obj/item/tool/lighter/random = 5,
-	)
 
 /obj/structure/machinery/vending/security
 	name = "\improper ColMarTech Military Police Vendor"

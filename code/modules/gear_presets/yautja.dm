@@ -19,6 +19,14 @@
 	if(mob_client?.prefs)
 		new_human.h_style = mob_client.prefs.predator_h_style
 		new_human.skin_color = mob_client.prefs.predator_skin_color
+		new_human.m_style = mob_client.prefs.predator_mouth_enabled ? "pred" : "none" // SS220 EDIT: PR13148 mandibles.
+		var/obj/limb/mouth/mouth_limb = new_human.get_mouth()
+		if(mouth_limb)
+			mouth_limb.mandibles[MANDIBLE_UPPER_RIGHT] = mob_client.prefs.predator_mandible_ur
+			mouth_limb.mandibles[MANDIBLE_UPPER_LEFT] = mob_client.prefs.predator_mandible_ul
+			mouth_limb.mandibles[MANDIBLE_LOWER_RIGHT] = mob_client.prefs.predator_mandible_lr
+			mouth_limb.mandibles[MANDIBLE_LOWER_LEFT] = mob_client.prefs.predator_mandible_ll
+			new_human.update_mouth()
 	if(new_human.get_ai_brain())
 		new_human.get_ai_brain().ignore_looting = TRUE
 

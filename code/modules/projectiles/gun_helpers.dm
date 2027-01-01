@@ -190,10 +190,10 @@ DEFINES in setup.dm, referenced here.
 			return FALSE
 	return TRUE
 
-/obj/item/weapon/gun/proc/retrieve_to_slot(mob/living/carbon/human/user, retrieval_slot)
+/obj/item/weapon/gun/proc/retrieve_to_slot(mob/living/carbon/human/user, retrieval_slot, silent = FALSE, from_hand = FALSE)
 	if (!loc || !user)
 		return FALSE
-	if (!isturf(loc))
+	if(!isturf(loc) && !(from_hand && loc == user))
 		return FALSE
 	if(!retrieval_check(user, retrieval_slot))
 		return FALSE
@@ -211,7 +211,8 @@ DEFINES in setup.dm, referenced here.
 			message = "[src] snaps into place on your waist."
 		if(WEAR_J_STORE)
 			message = "[src] snaps into place on [user.wear_suit]."
-	to_chat(user, SPAN_NOTICE(message))
+	if(!silent)
+		to_chat(user, SPAN_NOTICE(message))
 	return TRUE
 
 /obj/item/weapon/gun/proc/handle_retrieval(mob/living/carbon/human/user, retrieval_slot)
@@ -464,6 +465,10 @@ DEFINES in setup.dm, referenced here.
 /obj/item/weapon/gun/proc/get_active_firearm(mob/user, restrictive = TRUE)
 	if(user.is_mob_incapacitated() || !isturf(usr.loc))
 		return
+	if(isliving(user))
+		var/mob/living/living_user = user
+		if(living_user.body_position == LYING_DOWN && !living_user.can_use_hands_lying())
+			return
 	if(!ishuman(user) && !HAS_TRAIT(user, TRAIT_OPPOSABLE_THUMBS))
 		to_chat(user, SPAN_WARNING("Not right now."))
 		return
@@ -532,12 +537,16 @@ DEFINES in setup.dm, referenced here.
 /mob/living/carbon/human/verb/holster_verb(unholster_number_offset = 1 as num)
 	set name = "holster"
 	set hidden = TRUE
-	if(usr.is_mob_incapacitated(TRUE) || usr.is_mob_restrained() || IsKnockDown() || HAS_TRAIT_FROM(src, TRAIT_UNDENSE, LYING_DOWN_TRAIT))
+	if(usr.is_mob_incapacitated(TRUE) || usr.is_mob_restrained() || IsKnockDown() || (HAS_TRAIT_FROM(src, TRAIT_UNDENSE, LYING_DOWN_TRAIT) && !can_use_hands_lying()))
 		to_chat(src, SPAN_WARNING("You can't draw a weapon in your current state."))
+		return
+	if(!wounded_action_delay())
 		return
 
 	var/obj/item/active_hand = get_active_hand()
 	if(active_hand)
+		if(SEND_SIGNAL(active_hand, COMSIG_ITEM_HOLSTER, src) & COMPONENT_ITEM_HOLSTER_CANCELLED)
+			return
 		if(active_hand.preferred_storage)
 			for(var/storage in active_hand.preferred_storage)
 				var/list/items_in_slot

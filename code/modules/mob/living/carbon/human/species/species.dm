@@ -159,7 +159,15 @@
 	var/obj/limb/leg/r_leg/RL = new(H, G, H)
 	H.limbs += RL
 	H.limbs += new /obj/limb/foot/r_foot(H, RL, H)
-	H.limbs += new /obj/limb/head(H, C, H)
+	var/obj/limb/head/human_head = new(H, C, H) // SS220 EDIT: PR13148 moving mouth parent.
+	H.limbs += human_head
+	if(flags & HAS_MOUTH)
+		var/obj/limb/mouth/old_mouth = H.get_mouth()
+		if(old_mouth)
+			H.vis_contents -= old_mouth
+			old_mouth.forceMove(null)
+			qdel(old_mouth)
+		new /obj/limb/mouth(H, human_head, H)
 
 	for(var/organ in has_organ)
 		var/organ_type = has_organ[organ]

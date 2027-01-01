@@ -161,7 +161,8 @@
 		list("Magazine Pouch", floor(scale * 15), /obj/item/storage/pouch/magazine, VENDOR_ITEM_REGULAR),
 		list("Medium General Pouch", floor(scale * 15), /obj/item/storage/pouch/general/medium, VENDOR_ITEM_REGULAR),
 		list("Pistol Magazine Pouch", floor(scale * 15), /obj/item/storage/pouch/magazine/pistol, VENDOR_ITEM_REGULAR),
-		list("Pistol Pouch", floor(scale * 15), /obj/item/storage/pouch/pistol, VENDOR_ITEM_REGULAR),
+		list("Sidearm Holster", floor(scale * 15), /obj/item/storage/pouch/pistol, VENDOR_ITEM_REGULAR),
+		list("Sidearm Carrier", floor(scale * 15), /obj/item/storage/pouch/pistol/mag_carrier, VENDOR_ITEM_REGULAR),
 
 		list("RESTRICTED POUCHES", -1, null, null, null),
 		list("Construction Pouch", 1.25, /obj/item/storage/pouch/construction, VENDOR_ITEM_REGULAR),
@@ -230,6 +231,7 @@
 
 /obj/structure/machinery/cm_vending/sorted/uniform_supply/squad_prep/upp/populate_product_list(scale)
 	listed_products = list(
+		list("UPP Synthetic Reset Key", 2, /obj/item/device/defibrillator/synthetic/upp, VENDOR_ITEM_REGULAR),
 		list("STANDARD EQUIPMENT", -1, null, null, null),
 		list("Military Combat Boots", round(scale * 15), /obj/item/clothing/shoes/marine/upp, VENDOR_ITEM_REGULAR),
 		list("Naval Infantry Uniform", round(scale * 15), /obj/item/clothing/under/marine/veteran/upp, VENDOR_ITEM_REGULAR),
@@ -276,7 +278,8 @@
 		list("Shotgun Shell Pouch", round(scale * 15), /obj/item/storage/pouch/shotgun, VENDOR_ITEM_REGULAR),
 		list("Medium General Pouch", floor(scale * 15), /obj/item/storage/pouch/general/medium, VENDOR_ITEM_REGULAR),
 		list("Pistol Magazine Pouch", floor(scale * 15), /obj/item/storage/pouch/magazine/pistol, VENDOR_ITEM_REGULAR),
-		list("Pistol Pouch", floor(scale * 15), /obj/item/storage/pouch/pistol, VENDOR_ITEM_REGULAR),
+		list("Sidearm Holster", floor(scale * 15), /obj/item/storage/pouch/pistol, VENDOR_ITEM_REGULAR),
+		list("Sidearm Carrier", floor(scale * 15), /obj/item/storage/pouch/pistol/mag_carrier, VENDOR_ITEM_REGULAR),
 		list("Type 50 E-Tool Pouch", round(scale * 15), /obj/item/storage/pouch/etool, VENDOR_ITEM_REGULAR),
 
 		list("RESTRICTED POUCHES", -1, null, null, null),
@@ -363,7 +366,8 @@
 		list("Shotgun Shell Pouch", round(scale * 15), /obj/item/storage/pouch/shotgun, VENDOR_ITEM_REGULAR),
 		list("Medium General Pouch", floor(scale * 15), /obj/item/storage/pouch/general/medium, VENDOR_ITEM_REGULAR),
 		list("Pistol Magazine Pouch", floor(scale * 15), /obj/item/storage/pouch/magazine/pistol, VENDOR_ITEM_REGULAR),
-		list("Pistol Pouch", floor(scale * 15), /obj/item/storage/pouch/pistol, VENDOR_ITEM_REGULAR),
+		list("Sidearm Holster", floor(scale * 15), /obj/item/storage/pouch/pistol, VENDOR_ITEM_REGULAR),
+		list("Sidearm Carrier", floor(scale * 15), /obj/item/storage/pouch/pistol/mag_carrier, VENDOR_ITEM_REGULAR),
 		list("Type 50 E-Tool Pouch", round(scale * 15), /obj/item/storage/pouch/etool, VENDOR_ITEM_REGULAR),
 
 		list("RESTRICTED POUCHES", -1, null, null, null),
@@ -666,7 +670,8 @@
 		list("Magazine Pouch", floor(scale * 15), /obj/item/storage/pouch/magazine, VENDOR_ITEM_REGULAR),
 		list("Medium General Pouch", floor(scale * 15), /obj/item/storage/pouch/general/medium, VENDOR_ITEM_REGULAR),
 		list("Pistol Magazine Pouch", floor(scale * 15), /obj/item/storage/pouch/magazine/pistol, VENDOR_ITEM_REGULAR),
-		list("Pistol Pouch", floor(scale * 15), /obj/item/storage/pouch/pistol, VENDOR_ITEM_REGULAR),
+		list("Sidearm Holster", floor(scale * 15), /obj/item/storage/pouch/pistol, VENDOR_ITEM_REGULAR),
+		list("Sidearm Carrier", floor(scale * 15), /obj/item/storage/pouch/pistol/mag_carrier, VENDOR_ITEM_REGULAR),
 
 		list("RESTRICTED POUCHES", -1, null, null, null),
 		list("Construction Pouch", 1.25, /obj/item/storage/pouch/construction, VENDOR_ITEM_REGULAR),
@@ -748,7 +753,8 @@
 		list("Large General Pouch", floor(scale * 5), /obj/item/storage/pouch/general/large, VENDOR_ITEM_REGULAR),
 		list("Large Shotgun Shell Pouch", floor(scale * 5), /obj/item/storage/pouch/shotgun/large, VENDOR_ITEM_REGULAR),
 		list("Large Pistol Magazine Pouch", floor(scale * 5), /obj/item/storage/pouch/magazine/pistol/large, VENDOR_ITEM_REGULAR),
-		list("Pistol Pouch", floor(scale * 5), /obj/item/storage/pouch/pistol, VENDOR_ITEM_REGULAR),
+		list("Sidearm Holster", floor(scale * 5), /obj/item/storage/pouch/pistol, VENDOR_ITEM_REGULAR),
+		list("Sidearm Carrier", floor(scale * 5), /obj/item/storage/pouch/pistol/mag_carrier, VENDOR_ITEM_REGULAR),
 		list("Explosive Pouch", floor(scale * 2), /obj/item/storage/pouch/explosive, VENDOR_ITEM_REGULAR),
 		list("Sling Pouch", floor(scale * 2), /obj/item/storage/pouch/sling, VENDOR_ITEM_REGULAR),
 
@@ -1114,6 +1120,17 @@
 
 /obj/structure/machinery/cm_vending/sorted/cargo_guns/squad/pmc/populate_product_list(scale)
 	listed_products = list(
+		list("SECTION WEAPONS", -1, null, null),
+		list("WY-AR9 Spectre", max(1, round(scale * 4)), /obj/item/weapon/gun/smg/spectre, VENDOR_ITEM_REGULAR),
+		list("WY-AR9 Spectre Standard x10", max(1, round(scale * 2)), /obj/item/ammo_box/magazine/spectre, VENDOR_ITEM_REGULAR),
+		list("WY-AR9 Spectre AP x10", max(1, round(scale * 1)), /obj/item/ammo_box/magazine/spectre/ap, VENDOR_ITEM_REGULAR),
+		list("WY-AR9 Spectre Incendiary x10", max(1, round(scale * 1)), /obj/item/ammo_box/magazine/spectre/incen, VENDOR_ITEM_REGULAR),
+		list("WY-AR9 Spectre HEAP x10", max(1, round(scale * 1)), /obj/item/ammo_box/magazine/spectre/heap, VENDOR_ITEM_REGULAR),
+		list("WY-AR9 Spectre Duplex x10", max(1, round(scale * 1)), /obj/item/ammo_box/magazine/spectre/duplex, VENDOR_ITEM_REGULAR),
+		list("WY-SG6 Reaper", max(1, round(scale * 4)), /obj/item/weapon/gun/shotgun/combat/reaper, VENDOR_ITEM_REGULAR),
+		list("K2 M39 folding stock", max(1, round(scale * 4)), /obj/item/attachable/stock/smg/collapsible, VENDOR_ITEM_REGULAR),
+		list("12g buckshot", max(1, round(scale * 6)), /obj/item/ammo_magazine/shotgun/buckshot, VENDOR_ITEM_REGULAR),
+		list("12g slugs", max(1, round(scale * 6)), /obj/item/ammo_magazine/shotgun/slugs, VENDOR_ITEM_REGULAR),
 		list("FOOD", -1, null, null),
 		list("Premium MRE", round(scale * 5), /obj/item/storage/box/mre/pmc, VENDOR_ITEM_REGULAR),
 		list("MRE Box", round(scale * 1), /obj/item/ammo_box/magazine/misc/mre/pmc, VENDOR_ITEM_REGULAR),

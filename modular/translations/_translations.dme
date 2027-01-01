@@ -1,0 +1,3 @@
+#include "_translations.dm"
+#include "code/translate_emotes.dm"
+#include "code/tests_emotes.dm"

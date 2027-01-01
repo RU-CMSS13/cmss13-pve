@@ -44,3 +44,18 @@ endmap
 
 map hms_brynhild
 endmap
+
+map ss_liberty
+endmap
+
+map mi264_pudong_bunker
+endmap
+
+map styx
+endmap
+
+map turing_base
+endmap
+
+map ss_petr
+endmap

@@ -54,6 +54,7 @@
 	new side(src)
 	new snack(src)
 	new dessert(src)
+	add_standard_mre_candy()
 	if(supersized)
 		storage_slots +=4
 		new entree2(src)

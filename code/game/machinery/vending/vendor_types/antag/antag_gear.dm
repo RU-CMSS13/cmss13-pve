@@ -27,13 +27,21 @@
 		return all_equipment
 
 	var/mob/living/carbon/human/human = user
+	var/list/gear
 	if(human.assigned_equipment_preset)
-		return human.assigned_equipment_preset.get_antag_gear_equipment()
+		gear = human.assigned_equipment_preset.get_antag_gear_equipment()
 	else
 		var/datum/equipment_preset/default = new /datum/equipment_preset/clf
-		var/list/gear = default.get_antag_gear_equipment()
+		gear = default.get_antag_gear_equipment()
 		qdel(default)
-		return gear
+
+	if(human.faction == FACTION_CLF)
+		if(gear)
+			gear = gear.Copy()
+		else
+			gear = list()
+		gear += list(list("CLF Synthetic Reset Key", 2, /obj/item/device/defibrillator/synthetic/clf, null, VENDOR_ITEM_REGULAR))
+	return gear
 
 //--------------ESSENTIALS------------------------
 

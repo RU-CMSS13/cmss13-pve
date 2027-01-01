@@ -1,0 +1,28 @@
+{
+    "map_name": "Oil Depot 276",
+    "map_path": "map_files/oil_depot",
+    "map_file": "oil_depot.dmm",
+    "webmap_url": "OilDepot",
+    "defcon_triggers": [
+        3300,
+        2100,
+        1450,
+        580,
+        0.0
+    ],
+    "map_item_type": "/obj/item/map/oil_depot",
+    "announce_text": "Our forces need help on USCM Oil Depot 276 on the planet \"Sorrow.\" The ###SHIPNAME### has been dispatched to assist.",
+    "monkey_types": [
+        "stok"
+    ],
+    "traits": [
+        {
+            "Ground": true
+        }
+    ],
+    "camouflage": "desert",
+    "gamemodes": [
+        "Distress Signal",
+        "Infection"
+    ]
+}

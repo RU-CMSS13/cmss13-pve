@@ -254,6 +254,12 @@
 			highest_priority_job = job
 			highest_priority = job_preference_list[job]
 
+	if(highest_priority_job && GLOB.RoleAuthority && SSmapping?.configs)
+		var/datum/modular_ship_platoon_profile/profile = GLOB.RoleAuthority.get_ship_platoon_profile_datum(MAIN_SHIP_PLATOON)
+		var/list/previews = profile?.get_preview_presets()
+		if(previews?[highest_priority_job])
+			return previews[highest_priority_job]
+
 	switch(highest_priority_job)
 //USCM Section
 		if(JOB_SQUAD_MARINE)
@@ -334,6 +340,10 @@
 			return /datum/equipment_preset/pmc/gunner
 		if(JOB_PMCPLAT_SMALL_STANDARD)
 			return /datum/equipment_preset/pmc/standard
+		if(JOB_PMCPLAT_SMALL_ENGINEER)
+			return /datum/equipment_preset/pmc/technician
+		if(JOB_PMCPLAT_SMALL_DOGCATCHER)
+			return /datum/equipment_preset/pmc/commando/dogcatcher
 		if(JOB_PMCPLAT_SMALL_MEDIC)
 			return /datum/equipment_preset/pmc/medic
 //RMC Troop

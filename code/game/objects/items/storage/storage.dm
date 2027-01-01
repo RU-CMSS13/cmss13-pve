@@ -154,8 +154,22 @@
 			del_from_watchers(M)
 	return lookers
 
+/// Badly wounded mobs can take a backpack off, but not dig through it
+/obj/item/storage/proc/wounded_can_access(mob/user, silent = FALSE)
+	if(!HAS_TRAIT(user, TRAIT_WOUNDED_DOWN))
+		return TRUE
+	for(var/atom/holder = src; isobj(holder); holder = holder.loc)
+		if(istype(holder, /obj/item/storage/backpack))
+			if(!silent)
+				to_chat(user, SPAN_WARNING("You're too weak to dig through [holder], you can only take it off."))
+			return FALSE
+	return TRUE
+
 /obj/item/storage/proc/open(mob/user)
 	if(user.s_active == src) //Spam prevention.
+		return
+
+	if(!wounded_can_access(user))
 		return
 
 	if(istype(loc, /obj/item/storage) && required_skill_for_nest_opening)
@@ -313,6 +327,10 @@ GLOBAL_LIST_EMPTY_TYPED(item_storage_box_cache, /datum/item_storage_box)
 			if(world.time <= user.next_move && !user_carried_master) //Click delay doesn't apply to clicking items in your first-layer inventory.
 				return TRUE
 			user.next_move = world.time
+			if(isliving(user))
+				var/mob/living/living_user = user
+				if(!living_user.wounded_action_delay() || user.get_active_hand() != I)
+					return TRUE
 			if(master.Adjacent(user)) //Throwing a storage item (or, possibly, other people pulling it away) doesn't close its screen.
 				user.click_adjacent(master, I, mods)
 			return TRUE
@@ -334,6 +352,10 @@ GLOBAL_LIST_EMPTY_TYPED(item_storage_box_cache, /datum/item_storage_box)
 					if(world.time <= user.next_move) //Clicking an item in storage respects click delays.
 						return TRUE
 					user.next_move = world.time
+					if(isliving(user))
+						var/mob/living/living_user = user
+						if(!living_user.wounded_action_delay() || QDELETED(I) || !I.Adjacent(user))
+							return TRUE
 					user.click_adjacent(I, null, mods)
 					return TRUE
 	return FALSE
@@ -437,9 +459,14 @@ GLOBAL_LIST_EMPTY_TYPED(item_storage_box_cache, /datum/item_storage_box)
 //Set the stop_messages to stop it from printing messages
 /obj/item/storage/proc/can_be_inserted(obj/item/W, mob/user, stop_messages = FALSE)
 	if(!istype(W) || (W.flags_item & NODROP)) return //Not an item
+	if(!W.can_be_inserted_into_storage() || !tether_storage_can_insert(W, user, stop_messages))
+		return FALSE
 
 	if(src.loc == W)
 		return 0 //Means the item is already in the storage item
+
+	if(user && !wounded_can_access(user, stop_messages))
+		return
 
 	//specific labeler check
 	if(istype(W, /obj/item/tool/hand_labeler))
@@ -504,6 +531,7 @@ and it therefore isn't safe to override it before calling parent. Updates icon w
 Can be called directly but only if the item was spawned inside src - handle_item_insertion is safer.
 W is always an item. stop_warning prevents messaging. user may be null.**/
 /obj/item/storage/proc/_item_insertion(obj/item/W, prevent_warning = FALSE, mob/user)
+	tether_storage_insert(W, prevent_warning, user)
 	W.on_enter_storage(src)
 	if(user)
 		if (user.client && user.s_active != src)
@@ -520,6 +548,7 @@ W is always an item. stop_warning prevents messaging. user may be null.**/
 	if (storage_slots)
 		W.mouse_opacity = MOUSE_OPACITY_OPAQUE //not having to click the item's tiny sprite to take it out of the storage.
 	update_icon()
+	refresh_imp_panel()
 
 ///Call this proc to handle the removal of an item from the storage item. The item will be moved to the atom sent as new_target.
 /obj/item/storage/proc/remove_from_storage(obj/item/W as obj, atom/new_location)
@@ -554,6 +583,7 @@ W is always an item. stop_warning prevents messaging. user may be null.**/
 	W.on_exit_storage(src)
 	update_icon()
 	W.mouse_opacity = initial(W.mouse_opacity)
+	refresh_imp_panel()
 
 //This proc is called when you want to place an item into the storage item.
 /obj/item/storage/attackby(obj/item/W as obj, mob/user as mob)
@@ -579,6 +609,8 @@ W is always an item. stop_warning prevents messaging. user may be null.**/
 
 /obj/item/storage/attack_hand(mob/user, mods)
 	if (loc == user)
+		if(!wounded_can_access(user))
+			return
 		if((mods && mods[ALT_CLICK] || storage_flags & STORAGE_USING_DRAWING_METHOD) && ishuman(user) && length(contents)) //Alt mod can reach attack_hand through the clicked() override.
 			var/obj/item/I
 			if(storage_flags & STORAGE_USING_FIFO_DRAWING)
@@ -853,6 +885,8 @@ W is always an item. stop_warning prevents messaging. user may be null.**/
 	..()
 
 /obj/item/storage/attack_self(mob/user)
+	if(tether_storage_self(user))
+		return TRUE
 	..()
 
 	//Clicking on itself will empty it, if it has contents and the verb to do that. Contents but no verb means nothing happens.

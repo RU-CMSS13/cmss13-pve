@@ -61,7 +61,8 @@
 /// UPP special training
 #define SKILL_SPEC_UPP 8
 /// Can use ALL specialist weapons
-#define SKILL_SPEC_ALL 9
+#define SKILL_SPEC_BREACHER 9
+#define SKILL_SPEC_ALL 10
 
 //construction skill
 #define SKILL_CONSTRUCTION_DEFAULT 2

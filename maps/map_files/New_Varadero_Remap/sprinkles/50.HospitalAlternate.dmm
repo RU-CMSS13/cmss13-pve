@@ -1,0 +1,2824 @@
+//MAP CONVERTED BY dmm2tgm.py THIS HEADER COMMENT PREVENTS RECONVERSION, DO NOT REMOVE
+"aa" = (
+/obj/structure/pipes/standard/simple/hidden/green{
+	dir = 5
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/floor3,
+/area/template_noop)
+"ab" = (
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/snow_mat/east,
+/area/template_noop)
+"ac" = (
+/obj/structure/pipes/standard/simple/hidden/green{
+	dir = 4
+	},
+/obj/structure/machinery/light{
+	dir = 1
+	},
+/obj/effect/decal/cleanable/blood/splatter{
+	icon_state = "mfloor4"
+	},
+/turf/open/floor/shiva/snow_mat/west,
+/area/template_noop)
+"ad" = (
+/obj/structure/pipes/standard/manifold/hidden/green{
+	dir = 1
+	},
+/obj/item/toy/plush/therapy/random_color,
+/obj/structure/surface/table{
+	color = "#8B7B5B"
+	},
+/turf/open/floor/shiva/snow_mat/east,
+/area/template_noop)
+"af" = (
+/obj/structure/machinery/iv_drip,
+/turf/open/floor/shiva/multi_tiles/west,
+/area/template_noop)
+"ag" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/item/trash/used_stasis_bag,
+/turf/open/floor/shiva/floor3,
+/area/template_noop)
+"ah" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/bed/hybrisa/hospital/hospitaldivider{
+	layer = 3.8;
+	pixel_y = 5
+	},
+/turf/open/floor/shiva/red/north,
+/area/template_noop)
+"aj" = (
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/obj/effect/decal/cleanable/blood,
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/bed/roller/hospital_empty/bigrollerbloodempty,
+/obj/effect/landmark/corpsespawner/new_varadero/lacn_marine/burst,
+/turf/open/floor/shiva/multi_tiles,
+/area/template_noop)
+"ak" = (
+/obj/structure/window_frame/colony,
+/obj/structure/machinery/door/poddoor/hybrisa/shutters{
+	dir = 4;
+	name = "\improper quarantine shutters";
+	needs_power = 0
+	},
+/obj/item/shard{
+	icon_state = "large"
+	},
+/turf/open/floor/plating,
+/area/template_noop)
+"al" = (
+/obj/structure/flora/pottedplant{
+	icon_state = "pottedplant_22"
+	},
+/turf/open/floor/shiva/wred/west,
+/area/template_noop)
+"am" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/hybrisa/bloodtrail{
+	pixel_x = 4
+	},
+/turf/open/floor/shiva/multi_tiles,
+/area/template_noop)
+"an" = (
+/obj/structure/pipes/standard/manifold/fourway/hidden/green,
+/turf/open/floor/shiva/floor3,
+/area/template_noop)
+"ao" = (
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/obj/structure/pipes/standard/simple/hidden/green{
+	dir = 4
+	},
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/spawner/gibspawner/xeno,
+/obj/effect/decal/cleanable/blood/xeno,
+/turf/open/floor/shiva/floor3,
+/area/template_noop)
+"ap" = (
+/obj/effect/landmark/corpsespawner/new_varadero/doctor/burst,
+/obj/effect/decal/cleanable/blood{
+	icon_state = "csplatter1"
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/snow_mat/east,
+/area/template_noop)
+"aq" = (
+/obj/effect/decal/hybrisa/trash,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/blood{
+	icon_state = "mfloor3"
+	},
+/obj/effect/spawner/gibspawner/human,
+/turf/open/floor/shiva/snow_mat/east,
+/area/template_noop)
+"as" = (
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/obj/structure/pipes/standard/simple/hidden/green,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/floor3,
+/area/template_noop)
+"at" = (
+/obj/structure/disposalpipe/junction{
+	icon_state = "pipe-j2";
+	dir = 1
+	},
+/turf/open/floor/shiva/floor3,
+/area/template_noop)
+"av" = (
+/obj/effect/landmark/nightmare{
+	insert_tag = "HospitalAlternate"
+	},
+/obj/structure/sign/safety/maint,
+/turf/closed/wall,
+/area/template_noop)
+"aw" = (
+/obj/effect/acid_hole,
+/turf/closed/wall,
+/area/template_noop)
+"ax" = (
+/obj/structure/pipes/standard/manifold/hidden/green,
+/turf/open/floor/shiva/red/west,
+/area/template_noop)
+"ay" = (
+/obj/structure/sign/safety/maint,
+/turf/closed/wall,
+/area/template_noop)
+"az" = (
+/obj/structure/pipes/standard/simple/hidden/green{
+	dir = 4
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/wred,
+/area/template_noop)
+"aA" = (
+/obj/structure/pipes/standard/simple/hidden/green{
+	dir = 4
+	},
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/warning_stripes/asteroid{
+	icon_state = "warning_c";
+	dir = 2
+	},
+/turf/open/floor/shiva/wred,
+/area/template_noop)
+"aB" = (
+/obj/structure/window/framed/colony,
+/obj/structure/machinery/door/poddoor/hybrisa/shutters{
+	name = "\improper quarantine shutters";
+	needs_power = 0
+	},
+/turf/open/floor/plating,
+/area/template_noop)
+"aC" = (
+/obj/structure/flora/pottedplant{
+	icon_state = "pottedplant_22"
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/greenfull/west,
+/area/template_noop)
+"aD" = (
+/obj/structure/window/framed/colony,
+/obj/structure/machinery/door/poddoor/hybrisa/shutters{
+	dir = 4;
+	name = "\improper quarantine shutters";
+	needs_power = 0
+	},
+/turf/open/floor/plating,
+/area/template_noop)
+"aE" = (
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/redfull,
+/area/template_noop)
+"aF" = (
+/obj/structure/surface/table/reinforced/prison,
+/obj/item/stack/sheet/mineral/phoron,
+/obj/item/stack/sheet/mineral/phoron,
+/obj/item/stack/sheet/mineral/phoron,
+/obj/item/stack/sheet/mineral/phoron,
+/obj/structure/machinery/reagentgrinder{
+	pixel_y = 7
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/redfull,
+/area/template_noop)
+"aG" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/bed/chair{
+	dir = 8
+	},
+/turf/open/floor/shiva/floor3,
+/area/template_noop)
+"aH" = (
+/obj/structure/pipes/standard/manifold/hidden/green,
+/obj/effect/landmark/corpsespawner/new_varadero/doctor,
+/obj/effect/decal/cleanable/blood,
+/obj/item/spacecash/c1{
+	pixel_x = 6;
+	pixel_y = -9
+	},
+/turf/open/floor/shiva/red/west,
+/area/template_noop)
+"aI" = (
+/obj/structure/pipes/standard/simple/hidden/green{
+	dir = 4
+	},
+/obj/structure/bed/chair{
+	dir = 8;
+	pixel_y = 7
+	},
+/obj/structure/reagent_dispensers/water_cooler{
+	pixel_x = -7;
+	pixel_y = 22;
+	layer = 3.3;
+	density = 0
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/snow_mat/east,
+/area/template_noop)
+"aJ" = (
+/obj/structure/bed/chair{
+	dir = 8
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/floor3,
+/area/template_noop)
+"aK" = (
+/obj/structure/sign/safety/biohazard{
+	pixel_x = 15;
+	pixel_y = 0
+	},
+/turf/closed/wall,
+/area/template_noop)
+"aL" = (
+/obj/structure/sign/safety/reception,
+/turf/closed/wall,
+/area/template_noop)
+"aM" = (
+/obj/structure/machinery/iv_drip,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/redfull/west,
+/area/template_noop)
+"aN" = (
+/obj/effect/acid_hole,
+/turf/closed/wall/r_wall,
+/area/template_noop)
+"aO" = (
+/obj/structure/sign/poster/safety{
+	icon_state = "poster31"
+	},
+/turf/closed/wall,
+/area/template_noop)
+"aP" = (
+/obj/structure/prop/hybrisa/misc/buildinggreebliessmall/smallvent3,
+/turf/closed/wall/r_wall/unmeltable,
+/area/template_noop)
+"aQ" = (
+/obj/effect/decal/hybrisa/trash{
+	icon_state = "trash_13"
+	},
+/obj/structure/bed/chair{
+	dir = 8
+	},
+/turf/open/floor/shiva/floor3,
+/area/template_noop)
+"aR" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/machinery/iv_drip,
+/turf/open/floor/shiva/multi_tiles/west,
+/area/template_noop)
+"aS" = (
+/obj/item/device/flashlight/lamp/green{
+	pixel_y = 7
+	},
+/obj/structure/surface/table/reinforced/prison,
+/obj/item/stock_parts/matter_bin/super{
+	pixel_x = -8;
+	pixel_y = 3
+	},
+/turf/open/floor/shiva/floor3,
+/area/template_noop)
+"aT" = (
+/obj/structure/bed/sofa/vert/grey/bot,
+/turf/open/floor/shiva/floor3,
+/area/template_noop)
+"aU" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/blood/splatter{
+	icon_state = "mfloor5"
+	},
+/turf/open/floor/shiva/redfull,
+/area/template_noop)
+"aV" = (
+/obj/effect/decal/hybrisa/trash{
+	icon_state = "trash_8"
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/redfull,
+/area/template_noop)
+"aW" = (
+/obj/structure/machinery/light,
+/obj/structure/reagent_dispensers/tank/fuel/oxygentank,
+/turf/open/floor/shiva/red/east,
+/area/template_noop)
+"aX" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/bed/hybrisa/hospital/hospitaldivider{
+	layer = 3.8
+	},
+/turf/open/floor/shiva/red/north,
+/area/template_noop)
+"aY" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/floor3,
+/area/template_noop)
+"aZ" = (
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/floor3,
+/area/template_noop)
+"ba" = (
+/obj/structure/pipes/standard/simple/hidden/green{
+	dir = 4
+	},
+/obj/effect/decal/hybrisa/trash{
+	icon_state = "trash_8"
+	},
+/obj/effect/landmark/objective_landmark/science,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/floor3,
+/area/template_noop)
+"bb" = (
+/obj/structure/bed/roller/hospital_empty/bigrollerempty3,
+/turf/open/floor/shiva/multi_tiles/west,
+/area/template_noop)
+"bc" = (
+/obj/structure/pipes/standard/simple/hidden/green{
+	dir = 4
+	},
+/obj/effect/decal/cleanable/blood{
+	icon_state = "mfloor4"
+	},
+/obj/item/clothing/suit/storage/hazardvest/medical_red,
+/turf/open/floor/shiva/multi_tiles/west,
+/area/template_noop)
+"bd" = (
+/obj/structure/surface/table/reinforced/prison,
+/obj/effect/landmark/objective_landmark/science,
+/obj/item/storage/box/cdeathalarm_kit{
+	pixel_x = -8;
+	pixel_y = 1
+	},
+/turf/open/floor/shiva/floor3,
+/area/template_noop)
+"be" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/bed/sofa/vert/grey,
+/turf/open/floor/shiva/floor3,
+/area/template_noop)
+"bf" = (
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/multi_tiles,
+/area/template_noop)
+"bg" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/flora/pottedplant{
+	icon_state = "pottedplant_22"
+	},
+/turf/open/floor/shiva/greenfull/west,
+/area/template_noop)
+"bh" = (
+/obj/structure/surface/table/reinforced/prison,
+/obj/item/folder/black{
+	pixel_x = -7;
+	pixel_y = 13
+	},
+/obj/item/folder/white{
+	pixel_x = -6;
+	pixel_y = 7
+	},
+/obj/item/folder/yellow{
+	pixel_x = -7
+	},
+/obj/item/facepaint/lipstick/jade{
+	pixel_x = 5
+	},
+/obj/structure/machinery/light{
+	dir = 8
+	},
+/turf/open/floor/shiva/floor3,
+/area/template_noop)
+"bj" = (
+/obj/structure/window/framed/colony,
+/obj/structure/machinery/door/poddoor/hybrisa/shutters{
+	dir = 4;
+	name = "\improper quarantine shutters";
+	needs_power = 0
+	},
+/obj/item/weapon/gun/shotgun/pump,
+/turf/open/floor/plating,
+/area/template_noop)
+"bk" = (
+/obj/structure/pipes/standard/simple/hidden/green,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/spawner/gibspawner/human,
+/turf/open/floor/shiva/wredfull,
+/area/template_noop)
+"bl" = (
+/turf/open/floor/shiva/snow_mat/west,
+/area/template_noop)
+"bm" = (
+/obj/effect/decal/cleanable/blood{
+	icon_state = "mfloor3"
+	},
+/turf/open/floor/shiva/wred/east,
+/area/template_noop)
+"bn" = (
+/obj/structure/bed/hybrisa/hospital/hospitaldivider{
+	layer = 3.8;
+	pixel_y = 5
+	},
+/turf/open/floor/shiva/red/north,
+/area/template_noop)
+"bo" = (
+/obj/structure/surface/table/reinforced/prison,
+/obj/effect/landmark/objective_landmark/science,
+/obj/item/tool/pen/blue{
+	pixel_x = 6;
+	pixel_y = -4
+	},
+/obj/item/paper/janitor{
+	pixel_x = -4;
+	pixel_y = 4
+	},
+/turf/open/floor/shiva/floor3,
+/area/template_noop)
+"bp" = (
+/obj/structure/bed/sofa/vert/grey/top,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/floor3,
+/area/template_noop)
+"bq" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/item/weapon/shield/riot,
+/turf/open/floor/shiva/wredfull,
+/area/template_noop)
+"br" = (
+/obj/structure/pipes/standard/simple/hidden/green,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/hybrisa/trash{
+	icon_state = "trash_7"
+	},
+/turf/open/floor/shiva/wredfull,
+/area/template_noop)
+"bs" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/multi_tiles,
+/area/template_noop)
+"bt" = (
+/obj/structure/sign/safety/biohazard{
+	pixel_x = 8;
+	pixel_y = 0
+	},
+/turf/closed/wall,
+/area/template_noop)
+"bu" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/hybrisa/trash,
+/turf/open/floor/shiva/floor3,
+/area/template_noop)
+"bv" = (
+/obj/structure/flora/pottedplant{
+	icon_state = "pottedplant_22";
+	pixel_y = 8
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/north,
+/area/template_noop)
+"bw" = (
+/obj/structure/bed/chair{
+	icon_state = "chair_alt";
+	dir = 4
+	},
+/turf/open/floor/shiva/wred/west,
+/area/template_noop)
+"bx" = (
+/obj/structure/pipes/standard/simple/hidden/green{
+	dir = 4
+	},
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/warning_stripes/asteroid{
+	icon_state = "warning_s";
+	dir = 4
+	},
+/turf/open/floor/shiva/redfull,
+/area/template_noop)
+"by" = (
+/obj/item/stool{
+	icon_state = "stool_alt"
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/multi_tiles,
+/area/template_noop)
+"bz" = (
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/wred/east,
+/area/template_noop)
+"bA" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/hybrisa/trash{
+	icon_state = "trash_5"
+	},
+/turf/open/floor/shiva/multi_tiles,
+/area/template_noop)
+"bB" = (
+/obj/effect/decal/hybrisa/bloodtrail,
+/turf/open/floor/shiva/snow_mat/east,
+/area/template_noop)
+"bC" = (
+/obj/structure/pipes/standard/simple/hidden/green{
+	dir = 4
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/floor3,
+/area/template_noop)
+"bD" = (
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/obj/structure/pipes/standard/simple/hidden/green{
+	dir = 4
+	},
+/obj/effect/decal/cleanable/dirt,
+/obj/item/shard{
+	icon_state = "medium"
+	},
+/turf/open/floor/shiva/floor3,
+/area/template_noop)
+"bE" = (
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/obj/structure/pipes/standard/simple/hidden/green{
+	dir = 4
+	},
+/obj/structure/machinery/vending/snack,
+/turf/open/floor/shiva/floor3,
+/area/template_noop)
+"bF" = (
+/obj/structure/pipes/standard/simple/hidden/green,
+/obj/structure/machinery/door/airlock/almayer/maint{
+	name = "\improper Underground Maintenance";
+	dir = 1;
+	req_one_access = null;
+	req_access_txt = "100";
+	locked = 1
+	},
+/turf/open/floor/shiva/wred,
+/area/template_noop)
+"bG" = (
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/obj/structure/pipes/standard/simple/hidden/green{
+	dir = 4
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/wredfull,
+/area/template_noop)
+"bH" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/sink{
+	dir = 4;
+	pixel_x = 15;
+	pixel_y = 1
+	},
+/turf/open/floor/shiva/redfull,
+/area/template_noop)
+"bI" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/window/framed/colony,
+/turf/open/floor/plating,
+/area/template_noop)
+"bJ" = (
+/obj/structure/disposalpipe/segment,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/floor3,
+/area/template_noop)
+"bK" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/hybrisa/trash{
+	icon_state = "trash_6"
+	},
+/turf/open/floor/shiva/floor3,
+/area/template_noop)
+"bL" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/blood/xeno{
+	icon_state = "mfloor6"
+	},
+/turf/open/floor/shiva/floor3,
+/area/template_noop)
+"bM" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/machinery/vending/coffee,
+/turf/open/floor/shiva/floor3,
+/area/template_noop)
+"bN" = (
+/obj/structure/machinery/door/poddoor/hybrisa/shutters{
+	dir = 4;
+	name = "\improper quarantine shutters";
+	needs_power = 0
+	},
+/turf/open/floor/shiva/floor3,
+/area/template_noop)
+"bO" = (
+/obj/structure/bed/chair/comfy/teal{
+	dir = 4
+	},
+/obj/effect/decal/hybrisa/trash{
+	icon_state = "trash_5"
+	},
+/mob/living/simple_animal/small/mouse,
+/turf/open/floor/shiva/multi_tiles,
+/area/template_noop)
+"bP" = (
+/obj/effect/decal/hybrisa/trash,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/landmark/objective_landmark/close,
+/turf/open/floor/shiva/multi_tiles,
+/area/template_noop)
+"bQ" = (
+/obj/structure/sign/safety/biohazard,
+/turf/closed/wall,
+/area/template_noop)
+"bR" = (
+/obj/structure/flora/pottedplant{
+	icon_state = "pottedplant_22";
+	pixel_y = 8
+	},
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/prop/hybrisa/misc/machinery/screens/redalert{
+	light_range = 5;
+	light_power = 3;
+	light_color = "#FF0000";
+	light_on = 1;
+	pixel_x = 32;
+	pixel_y = 0
+	},
+/turf/open/floor/shiva/redfull,
+/area/template_noop)
+"bT" = (
+/obj/item/storage/firstaid/o2{
+	layer = 3.1;
+	pixel_x = 2;
+	pixel_y = 10
+	},
+/obj/structure/surface/table/reinforced/prison,
+/obj/item/storage/firstaid/regular{
+	layer = 3.2;
+	pixel_x = -4;
+	pixel_y = 3
+	},
+/turf/open/floor/shiva/greenfull/west,
+/area/template_noop)
+"bV" = (
+/obj/item/storage/pouch/tools/full,
+/obj/structure/closet/secure_closet/personal/patient,
+/obj/structure/barricade/handrail/wire{
+	dir = 8;
+	layer = 2.991
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/floor3,
+/area/template_noop)
+"bY" = (
+/obj/structure/pipes/vents/pump,
+/turf/open/floor/shiva/red,
+/area/template_noop)
+"cq" = (
+/obj/structure/pipes/standard/simple/hidden/green,
+/obj/effect/landmark/hunter_primary,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/floor3,
+/area/template_noop)
+"dt" = (
+/obj/structure/flora/pottedplant{
+	icon_state = "pottedplant_22";
+	pixel_y = 8
+	},
+/obj/structure/machinery/firealarm{
+	dir = 4;
+	pixel_x = 24
+	},
+/obj/effect/decal/cleanable/dirt,
+/obj/item/shard{
+	icon_state = "large"
+	},
+/turf/open/floor/shiva/north,
+/area/template_noop)
+"dB" = (
+/turf/closed/wall/r_wall,
+/area/template_noop)
+"dC" = (
+/obj/structure/machinery/light{
+	dir = 4
+	},
+/obj/structure/bed/roller/hospital_empty/bigrollerempty3,
+/turf/open/floor/shiva/multi_tiles,
+/area/template_noop)
+"dG" = (
+/obj/structure/pipes/portables_connector{
+	dir = 8
+	},
+/obj/structure/machinery/portable_atmospherics/canister/oxygen,
+/turf/open/floor/shiva/multi_tiles,
+/area/template_noop)
+"eo" = (
+/obj/structure/disposalpipe/segment,
+/turf/open/floor/shiva/floor3,
+/area/template_noop)
+"et" = (
+/obj/structure/pipes/standard/simple/hidden/green,
+/obj/effect/decal/cleanable/blood,
+/obj/item/weapon/gun/shotgun/pump{
+	pixel_y = -5
+	},
+/turf/open/floor/shiva/red/north,
+/area/template_noop)
+"eu" = (
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/red/north,
+/area/template_noop)
+"ew" = (
+/obj/structure/surface/table/reinforced/prison,
+/obj/structure/machinery/computer/communications{
+	dir = 4
+	},
+/obj/structure/window/reinforced{
+	dir = 8;
+	health = 80
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/redfull,
+/area/template_noop)
+"eU" = (
+/obj/structure/window/framed/colony,
+/turf/open/floor/plating,
+/area/template_noop)
+"eV" = (
+/obj/structure/machinery/cm_vending/sorted/medical/wall_med/limited,
+/turf/closed/wall,
+/area/template_noop)
+"fz" = (
+/obj/structure/machinery/light{
+	dir = 8
+	},
+/turf/open/floor/shiva/multi_tiles,
+/area/template_noop)
+"fY" = (
+/obj/structure/flora/pottedplant{
+	icon_state = "pottedplant_22";
+	pixel_y = 8
+	},
+/turf/open/floor/shiva/north,
+/area/template_noop)
+"gc" = (
+/obj/structure/closet/medical_wall,
+/turf/closed/wall,
+/area/template_noop)
+"gi" = (
+/obj/item/device/defibrillator,
+/obj/structure/surface/table,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/wred/north,
+/area/template_noop)
+"gv" = (
+/obj/structure/pipes/standard/simple/hidden/green,
+/turf/open/floor/shiva/wredfull,
+/area/template_noop)
+"hg" = (
+/obj/structure/surface/table/reinforced/prison,
+/obj/structure/window/reinforced{
+	dir = 1
+	},
+/obj/structure/window/reinforced{
+	dir = 8;
+	health = 80
+	},
+/obj/effect/landmark/objective_landmark/science,
+/turf/open/floor/shiva/redfull,
+/area/template_noop)
+"hh" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/item/prop/alien/hugger{
+	pixel_x = -8;
+	pixel_y = 5
+	},
+/turf/open/floor/shiva/wredfull,
+/area/template_noop)
+"hG" = (
+/obj/effect/landmark/objective_landmark/science,
+/turf/open/floor/shiva/redfull,
+/area/template_noop)
+"in" = (
+/obj/structure/pipes/standard/simple/hidden/green,
+/obj/structure/machinery/door/airlock/almayer/medical/glass{
+	name = "\improper Underground Medical";
+	dir = 1;
+	req_access = null;
+	req_one_access = null;
+	locked = 1
+	},
+/turf/open/floor/shiva/wredfull,
+/area/template_noop)
+"iy" = (
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/obj/structure/closet/secure_closet/personal/patient,
+/obj/structure/machinery/light/small{
+	dir = 1
+	},
+/obj/structure/barricade/handrail/wire{
+	dir = 4
+	},
+/obj/item/storage/pouch/shotgun,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/floor3,
+/area/template_noop)
+"iB" = (
+/obj/structure/disposalpipe/segment{
+	icon_state = "pipe-c";
+	dir = 1
+	},
+/obj/structure/pipes/standard/simple/hidden/green{
+	dir = 4
+	},
+/turf/open/floor/shiva/floor3,
+/area/template_noop)
+"iX" = (
+/obj/structure/pipes/standard/simple/hidden/green{
+	dir = 4
+	},
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/warning_stripes/asteroid{
+	icon_state = "warning_s";
+	dir = 4
+	},
+/turf/open/floor/shiva/redfull/west,
+/area/template_noop)
+"jc" = (
+/obj/structure/pipes/standard/simple/visible{
+	dir = 5
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/red,
+/area/template_noop)
+"jh" = (
+/obj/structure/machinery/light{
+	dir = 1
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/floor3,
+/area/template_noop)
+"jr" = (
+/obj/structure/closet/secure_closet/freezer/fridge,
+/turf/open/floor/shiva/multi_tiles,
+/area/template_noop)
+"js" = (
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/snow_mat/north,
+/area/template_noop)
+"jx" = (
+/obj/structure/machinery/holosign_switch{
+	pixel_y = -24;
+	id = "otice"
+	},
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/redfull,
+/area/template_noop)
+"jE" = (
+/turf/open/floor/shiva/multi_tiles,
+/area/template_noop)
+"jP" = (
+/obj/effect/decal/cleanable/blood/drip,
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/bed/chair/office/light{
+	dir = 1
+	},
+/turf/open/floor/shiva/redfull,
+/area/template_noop)
+"kb" = (
+/obj/structure/sign/safety/medical,
+/turf/closed/wall,
+/area/template_noop)
+"ke" = (
+/obj/structure/pipes/standard/manifold/hidden/green{
+	dir = 1
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/snow_mat/east,
+/area/template_noop)
+"kh" = (
+/obj/structure/pipes/standard/simple/hidden/green{
+	dir = 4
+	},
+/obj/effect/decal/hybrisa/trash{
+	icon_state = "trash_5";
+	layer = 3.1
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/multi_tiles,
+/area/template_noop)
+"kw" = (
+/obj/structure/surface/table,
+/obj/item/storage/firstaid/o2,
+/obj/item/storage/firstaid/regular{
+	pixel_x = 5;
+	pixel_y = 3
+	},
+/turf/open/floor/shiva/wred/north,
+/area/template_noop)
+"ky" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/bookcase{
+	icon_state = "book-5";
+	density = 0
+	},
+/obj/effect/landmark/objective_landmark/science,
+/turf/open/floor/shiva/redfull,
+/area/template_noop)
+"kX" = (
+/obj/structure/disposalpipe/segment{
+	icon_state = "pipe-c";
+	dir = 2
+	},
+/obj/structure/flora/pottedplant{
+	icon_state = "pottedplant_22"
+	},
+/turf/open/floor/shiva/multi_tiles,
+/area/template_noop)
+"mi" = (
+/obj/structure/surface/table/reinforced/prison,
+/obj/structure/machinery/door/window/brigdoor/westleft,
+/obj/item/tool/stamp{
+	pixel_x = 8;
+	pixel_y = 10
+	},
+/obj/item/paper_bin{
+	pixel_x = -4;
+	pixel_y = 5
+	},
+/obj/item/tool/pen/blue{
+	pixel_x = -6;
+	pixel_y = 6
+	},
+/turf/open/floor/shiva/redfull,
+/area/template_noop)
+"mo" = (
+/obj/structure/pipes/standard/simple/hidden/green{
+	dir = 4
+	},
+/obj/structure/largecrate/random/mini/med{
+	pixel_x = -7;
+	pixel_y = 14;
+	layer = 3.3
+	},
+/obj/structure/largecrate/random/mini/med{
+	pixel_x = 9;
+	pixel_y = 12;
+	layer = 3.3
+	},
+/turf/open/floor/shiva/snow_mat/west,
+/area/template_noop)
+"mu" = (
+/obj/structure/bed/hybrisa/hospital/hospitaldivider,
+/obj/item/shard{
+	icon_state = "medium"
+	},
+/turf/open/floor/shiva/multi_tiles/southeast,
+/area/template_noop)
+"mw" = (
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/obj/structure/pipes/standard/simple/hidden/green{
+	dir = 4
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/floor3,
+/area/template_noop)
+"my" = (
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/obj/structure/pipes/standard/simple/hidden/green{
+	dir = 4
+	},
+/turf/open/floor/shiva/wredfull,
+/area/template_noop)
+"mO" = (
+/obj/structure/pipes/unary/freezer{
+	icon_state = "freezer_1";
+	dir = 8
+	},
+/obj/structure/barricade/handrail/wire{
+	layer = 3.1
+	},
+/turf/open/floor/shiva/red,
+/area/template_noop)
+"mQ" = (
+/obj/structure/pipes/standard/simple/hidden/green,
+/obj/structure/machinery/door/poddoor/hybrisa/shutters{
+	name = "\improper quarantine shutters";
+	needs_power = 0
+	},
+/obj/structure/machinery/door/airlock/almayer/medical/glass{
+	name = "\improper Underground Medical";
+	dir = 1;
+	req_access = null;
+	req_one_access = null;
+	locked = 1
+	},
+/turf/open/floor/shiva/floor3,
+/area/template_noop)
+"nu" = (
+/obj/structure/pipes/standard/simple/hidden/green{
+	dir = 4
+	},
+/obj/effect/decal/cleanable/blood,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/multi_tiles/west,
+/area/template_noop)
+"nM" = (
+/obj/structure/reagent_dispensers/water_cooler,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/redfull,
+/area/template_noop)
+"og" = (
+/obj/structure/filingcabinet,
+/obj/structure/machinery/light{
+	dir = 4
+	},
+/turf/open/floor/shiva/redfull,
+/area/template_noop)
+"oj" = (
+/obj/structure/pipes/standard/manifold/hidden/green{
+	dir = 4
+	},
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/blood/splatter{
+	icon_state = "mfloor4"
+	},
+/turf/open/floor/shiva/multi_tiles/southeast,
+/area/template_noop)
+"ol" = (
+/obj/structure/pipes/standard/simple/hidden/green,
+/turf/open/floor/shiva/redfull/west,
+/area/template_noop)
+"oN" = (
+/obj/structure/surface/table/reinforced/prison,
+/obj/structure/window/reinforced{
+	dir = 8;
+	health = 80
+	},
+/obj/item/tool/stamp{
+	pixel_x = -6;
+	pixel_y = -2
+	},
+/obj/item/storage/box/masks{
+	pixel_x = 6;
+	pixel_y = 3
+	},
+/obj/structure/transmitter/colony_net/rotary{
+	pixel_x = -1;
+	pixel_y = 11;
+	phone_category = "New Varadero Naval Base";
+	phone_id = "Medbay"
+	},
+/turf/open/floor/shiva/redfull,
+/area/template_noop)
+"oU" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/machinery/power/apc/power/east,
+/turf/open/floor/shiva/wred/east,
+/area/template_noop)
+"pd" = (
+/obj/structure/disposalpipe/segment,
+/obj/structure/pipes/standard/simple/hidden/green,
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/bed/hybrisa/hospital/hospitaldivider{
+	dir = 1;
+	layer = 3.8;
+	pixel_y = 5
+	},
+/turf/open/floor/shiva/red/north,
+/area/template_noop)
+"po" = (
+/obj/structure/pipes/standard/simple/visible{
+	dir = 5
+	},
+/turf/open/floor/shiva/multi_tiles,
+/area/template_noop)
+"pp" = (
+/obj/structure/machinery/bioprinter,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/redfull,
+/area/template_noop)
+"ps" = (
+/obj/structure/pipes/standard/simple/hidden/green{
+	dir = 4
+	},
+/obj/effect/decal/cleanable/blood,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/red/east,
+/area/template_noop)
+"pz" = (
+/obj/structure/machinery/disposal,
+/obj/structure/disposalpipe/trunk{
+	dir = 8
+	},
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/warning_stripes/asteroid{
+	icon_state = "warning_c";
+	dir = 8
+	},
+/turf/open/floor/shiva/redfull,
+/area/template_noop)
+"pX" = (
+/obj/structure/pipes/standard/manifold/hidden/green{
+	dir = 4
+	},
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/landmark/corpsespawner/new_varadero/doctor/burst,
+/obj/effect/decal/cleanable/blood,
+/turf/open/floor/shiva/wredfull,
+/area/template_noop)
+"qr" = (
+/obj/effect/landmark/objective_landmark/science,
+/obj/structure/surface/rack,
+/obj/effect/decal/hybrisa/trash{
+	icon_state = "trash_8"
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/red/west,
+/area/template_noop)
+"qR" = (
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/obj/structure/pipes/standard/simple/hidden/green{
+	dir = 4
+	},
+/obj/structure/machinery/door/airlock/almayer/medical/glass{
+	name = "\improper Underground Medical Treatment";
+	req_one_access = null;
+	req_access_txt = "100";
+	locked = 1
+	},
+/turf/open/floor/shiva/snow_mat/east,
+/area/template_noop)
+"qS" = (
+/obj/structure/pipes/standard/simple/hidden/green{
+	dir = 4
+	},
+/obj/structure/surface/table{
+	color = "#8B7B5B"
+	},
+/obj/effect/decal/cleanable/dirt,
+/obj/item/clothing/suit/storage/labcoat/brown,
+/turf/open/floor/shiva/snow_mat/north,
+/area/template_noop)
+"rb" = (
+/obj/structure/bed/chair/wheelchair,
+/turf/open/floor/shiva/wred/northeast,
+/area/template_noop)
+"rA" = (
+/turf/open/floor/shiva/floor3,
+/area/template_noop)
+"rW" = (
+/obj/structure/pipes/standard/simple/hidden/green{
+	dir = 4
+	},
+/turf/open/floor/shiva/snow_mat/east,
+/area/template_noop)
+"sh" = (
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/obj/structure/machinery/sleep_console,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/multi_tiles,
+/area/template_noop)
+"sx" = (
+/obj/structure/machinery/cm_vending/sorted/medical/blood,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/wred/north,
+/area/template_noop)
+"ta" = (
+/obj/structure/flora/pottedplant{
+	icon_state = "pottedplant_22";
+	pixel_y = 8
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/redfull,
+/area/template_noop)
+"tE" = (
+/turf/open/floor/shiva/wred/east,
+/area/template_noop)
+"uh" = (
+/obj/structure/barricade/handrail/wire{
+	layer = 3.1
+	},
+/obj/structure/surface/table/reinforced/almayer_B,
+/obj/item/device/defibrillator{
+	pixel_y = 5
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/red,
+/area/template_noop)
+"ui" = (
+/obj/structure/machinery/light{
+	dir = 4
+	},
+/turf/open/floor/shiva/wred/east,
+/area/template_noop)
+"us" = (
+/obj/structure/disposalpipe/segment{
+	icon_state = "pipe-c";
+	dir = 4
+	},
+/obj/structure/pipes/standard/simple/hidden/green,
+/obj/effect/decal/cleanable/blood/drip,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/snow_mat/east,
+/area/template_noop)
+"uu" = (
+/obj/structure/machinery/chem_master,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/redfull/west,
+/area/template_noop)
+"uQ" = (
+/turf/open/floor/shiva/red/north,
+/area/template_noop)
+"vb" = (
+/obj/structure/machinery/light{
+	dir = 8
+	},
+/obj/structure/flora/pottedplant{
+	icon_state = "pottedplant_22";
+	pixel_y = 8
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/red,
+/area/template_noop)
+"vj" = (
+/obj/structure/surface/table/reinforced/prison,
+/obj/item/reagent_container/spray/cleaner{
+	pixel_x = -5;
+	pixel_y = 3
+	},
+/obj/item/tool/soap{
+	pixel_x = 5
+	},
+/turf/open/floor/shiva/redfull,
+/area/template_noop)
+"vn" = (
+/obj/structure/machinery/light,
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/bed/roller/hospital_empty/bigrollerempty3,
+/turf/open/floor/shiva/floor3,
+/area/template_noop)
+"vu" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/machinery/vending/snack,
+/turf/open/floor/shiva/red/west,
+/area/template_noop)
+"vw" = (
+/obj/structure/machinery/light{
+	dir = 8
+	},
+/obj/structure/flora/pottedplant{
+	icon_state = "pottedplant_22";
+	pixel_y = 8
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/redfull,
+/area/template_noop)
+"vz" = (
+/obj/structure/machinery/holosign/surgery{
+	id = "otice"
+	},
+/obj/structure/disposalpipe/segment,
+/obj/structure/pipes/standard/simple/hidden/green,
+/obj/structure/machinery/door/airlock/almayer/medical{
+	name = "Underground Medical Operating Theatre";
+	dir = 1;
+	req_one_access = null;
+	req_access_txt = "100"
+	},
+/obj/structure/machinery/door/poddoor/hybrisa/shutters{
+	name = "\improper quarantine shutters";
+	needs_power = 0
+	},
+/turf/open/floor/shiva/snow_mat/east,
+/area/template_noop)
+"vS" = (
+/turf/open/floor/shiva/redfull,
+/area/template_noop)
+"wb" = (
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/obj/structure/pipes/standard/simple/hidden/green{
+	dir = 4
+	},
+/obj/structure/machinery/door/airlock/multi_tile/almayer/medidoor{
+	name = "\improper Underground Medical";
+	dir = 1;
+	req_access = null;
+	req_one_access = null;
+	locked = 1
+	},
+/obj/structure/machinery/door/poddoor/hybrisa/shutters{
+	dir = 4;
+	name = "\improper quarantine shutters";
+	needs_power = 0
+	},
+/turf/open/floor/shiva/floor3,
+/area/template_noop)
+"wi" = (
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/wred,
+/area/template_noop)
+"wn" = (
+/obj/structure/bed/chair/office/light{
+	dir = 1
+	},
+/turf/open/floor/shiva/wredfull,
+/area/template_noop)
+"xu" = (
+/obj/structure/machinery/door/airlock/almayer/medical{
+	name = "Underground Medical Operating Theatre";
+	dir = 1;
+	req_one_access = null;
+	req_access_txt = "100"
+	},
+/obj/structure/machinery/door/poddoor/hybrisa/shutters{
+	name = "\improper quarantine shutters";
+	needs_power = 0
+	},
+/turf/open/floor/shiva/snow_mat/east,
+/area/template_noop)
+"yo" = (
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/redfull/west,
+/area/template_noop)
+"yx" = (
+/obj/structure/pipes/standard/simple/hidden/green{
+	dir = 4
+	},
+/obj/structure/closet/hydrant{
+	pixel_y = 32
+	},
+/turf/open/floor/shiva/red/east,
+/area/template_noop)
+"zc" = (
+/obj/structure/pipes/standard/simple/hidden/green{
+	dir = 4
+	},
+/turf/open/floor/shiva/wred,
+/area/template_noop)
+"zj" = (
+/obj/structure/pipes/vents/pump{
+	dir = 4
+	},
+/obj/structure/surface/table/reinforced/prison,
+/obj/item/device/flashlight/lamp/green{
+	pixel_y = 7
+	},
+/turf/open/floor/shiva/redfull/west,
+/area/template_noop)
+"zm" = (
+/obj/structure/pipes/standard/manifold/visible{
+	dir = 1
+	},
+/obj/structure/largecrate/random/barrel/medical,
+/turf/open/floor/shiva/multi_tiles,
+/area/template_noop)
+"zC" = (
+/turf/closed/wall,
+/area/template_noop)
+"zK" = (
+/obj/structure/disposalpipe/segment,
+/obj/structure/pipes/standard/simple/hidden/green,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/wredfull,
+/area/template_noop)
+"zL" = (
+/obj/structure/pipes/standard/simple/hidden/green,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/multi_tiles,
+/area/template_noop)
+"zQ" = (
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/red,
+/area/template_noop)
+"zV" = (
+/obj/effect/decal/cleanable/cobweb{
+	pixel_x = -11;
+	pixel_y = 20
+	},
+/turf/template_noop,
+/area/template_noop)
+"Aa" = (
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/obj/structure/closet/secure_closet/personal/patient,
+/obj/item/prop/alien/hugger,
+/turf/open/floor/shiva/floor3,
+/area/template_noop)
+"Ar" = (
+/obj/structure/machinery/optable,
+/turf/open/floor/shiva/snow_mat/east,
+/area/template_noop)
+"AD" = (
+/obj/structure/pipes/standard/simple/hidden/green,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/floor3,
+/area/template_noop)
+"AU" = (
+/obj/structure/surface/rack,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/warning_stripes/asteroid{
+	icon_state = "warning_c";
+	dir = 8
+	},
+/turf/open/floor/shiva/redfull/west,
+/area/template_noop)
+"BH" = (
+/obj/structure/surface/table/reinforced/prison,
+/turf/open/floor/shiva/redfull,
+/area/template_noop)
+"BS" = (
+/obj/structure/pipes/standard/simple/hidden/green{
+	dir = 4
+	},
+/obj/effect/decal/hybrisa/bloodtrail{
+	pixel_x = 4
+	},
+/obj/effect/spawner/gibspawner/human,
+/obj/effect/decal/cleanable/blood,
+/turf/open/floor/shiva/multi_tiles/southeast,
+/area/template_noop)
+"Cl" = (
+/obj/structure/machinery/light{
+	dir = 8
+	},
+/obj/structure/machinery/disposal,
+/obj/structure/disposalpipe/trunk{
+	dir = 4
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/multi_tiles,
+/area/template_noop)
+"Cp" = (
+/obj/structure/bed/chair{
+	dir = 8
+	},
+/turf/open/floor/shiva/floor3,
+/area/template_noop)
+"CA" = (
+/obj/structure/pipes/standard/simple/hidden/green{
+	dir = 9
+	},
+/obj/structure/bed/chair/office/light{
+	dir = 8
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/redfull,
+/area/template_noop)
+"CY" = (
+/obj/structure/surface/table/reinforced/prison,
+/obj/structure/closet/secure_closet/surgical{
+	pixel_x = -30
+	},
+/obj/item/tool/surgery/scalpel/manager,
+/turf/open/floor/shiva/redfull,
+/area/template_noop)
+"Db" = (
+/obj/structure/filingcabinet,
+/obj/item/paper/research_notes,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/redfull,
+/area/template_noop)
+"DC" = (
+/obj/structure/machinery/light,
+/obj/structure/bed/roller/hospital_empty/bigrollerempty3,
+/turf/open/floor/shiva/multi_tiles/west,
+/area/template_noop)
+"DQ" = (
+/obj/structure/surface/table/reinforced/almayer_B,
+/obj/item/storage/box/donkpockets{
+	pixel_x = -6;
+	pixel_y = 17
+	},
+/obj/structure/machinery/recharger,
+/turf/open/floor/shiva/multi_tiles,
+/area/template_noop)
+"DY" = (
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/greenfull/west,
+/area/template_noop)
+"Em" = (
+/obj/effect/decal/hybrisa/trash{
+	icon_state = "trash_5"
+	},
+/turf/open/floor/shiva/snow_mat/east,
+/area/template_noop)
+"EC" = (
+/obj/structure/machinery/computer/operating{
+	density = 0
+	},
+/obj/structure/surface/table/reinforced/prison,
+/turf/open/floor/shiva/snow_mat/east,
+/area/template_noop)
+"EN" = (
+/obj/structure/closet/secure_closet/medical1{
+	req_access_txt = "100"
+	},
+/obj/effect/landmark/objective_landmark/close,
+/turf/open/floor/shiva/wred/north,
+/area/template_noop)
+"ER" = (
+/obj/structure/bed/roller,
+/obj/structure/machinery/iv_drip,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/wred/north,
+/area/template_noop)
+"Fa" = (
+/obj/structure/pipes/vents/pump{
+	dir = 4
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/snow_mat/east,
+/area/template_noop)
+"FN" = (
+/obj/structure/surface/table/reinforced/prison,
+/obj/structure/machinery/door/window/brigdoor/westleft,
+/obj/item/tool/pen/blue{
+	pixel_x = 4;
+	pixel_y = 3
+	},
+/obj/item/storage/pill_bottle/bicaridine{
+	pixel_x = -5;
+	pixel_y = 11
+	},
+/obj/effect/landmark/objective_landmark/close,
+/obj/item/ammo_magazine/rifle/m41aMK1,
+/turf/open/floor/shiva/redfull,
+/area/template_noop)
+"FP" = (
+/obj/structure/machinery/disposal,
+/obj/structure/disposalpipe/trunk{
+	dir = 4
+	},
+/turf/open/floor/shiva/floor3,
+/area/template_noop)
+"Ga" = (
+/obj/effect/landmark/objective_landmark/medium,
+/obj/structure/closet/secure_closet/medical3{
+	req_access_txt = "100"
+	},
+/obj/structure/machinery/light,
+/obj/effect/decal/warning_stripes/asteroid{
+	icon_state = "warning_c";
+	dir = 1
+	},
+/turf/open/floor/shiva/wred/southeast,
+/area/template_noop)
+"Gx" = (
+/obj/structure/machinery/light{
+	dir = 1
+	},
+/obj/structure/pipes/standard/simple/hidden/green{
+	dir = 4
+	},
+/obj/structure/flora/pottedplant/random,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/redfull/west,
+/area/template_noop)
+"GU" = (
+/obj/effect/spawner/random/gun/pistol/midchance,
+/obj/effect/decal/hybrisa/bloodtrail{
+	dir = 9;
+	layer = 2.5
+	},
+/turf/open/floor/shiva/snow_mat/east,
+/area/template_noop)
+"GV" = (
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/red/east,
+/area/template_noop)
+"He" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/bed/chair,
+/turf/open/floor/shiva/floor3,
+/area/template_noop)
+"Hu" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/bed/chair{
+	icon_state = "chair_alt";
+	dir = 4
+	},
+/turf/open/floor/shiva/wred/west,
+/area/template_noop)
+"HB" = (
+/obj/structure/pipes/vents/pump,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/floor3,
+/area/template_noop)
+"HC" = (
+/obj/structure/pipes/vents/pump{
+	dir = 4;
+	welded = 1
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/redfull,
+/area/template_noop)
+"HT" = (
+/obj/structure/pipes/standard/simple/hidden/green{
+	dir = 10
+	},
+/obj/effect/decal/warning_stripes/asteroid{
+	icon_state = "warning_s"
+	},
+/turf/open/floor/shiva/wredfull,
+/area/template_noop)
+"Ic" = (
+/obj/structure/bed/chair/comfy/teal,
+/turf/open/floor/shiva/multi_tiles,
+/area/template_noop)
+"Id" = (
+/obj/structure/closet/secure_closet/medical2,
+/obj/effect/landmark/objective_landmark/close,
+/turf/open/floor/shiva/redfull,
+/area/template_noop)
+"Io" = (
+/obj/structure/sign/poster/safety,
+/turf/closed/wall,
+/area/template_noop)
+"Is" = (
+/obj/structure/bed/hybrisa/hospital/hospitaldivider,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/red/northeast,
+/area/template_noop)
+"Iz" = (
+/turf/template_noop,
+/area/template_noop)
+"IC" = (
+/obj/structure/disposalpipe/junction{
+	icon_state = "pipe-j2";
+	dir = 8
+	},
+/obj/structure/pipes/standard/simple/hidden/green{
+	dir = 4
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/multi_tiles/southeast,
+/area/template_noop)
+"IF" = (
+/obj/structure/pipes/standard/simple/hidden/green,
+/obj/structure/machinery/door/airlock/multi_tile/almayer/medidoor{
+	name = "\improper Underground Medical";
+	locked = 1;
+	req_access = null;
+	req_one_access = null;
+	welded = 1
+	},
+/turf/open/floor/shiva/floor3,
+/area/template_noop)
+"IR" = (
+/obj/structure/surface/table,
+/obj/item/bodybag/cryobag,
+/obj/item/storage/box/syringes,
+/turf/open/floor/shiva/wred/north,
+/area/template_noop)
+"IV" = (
+/obj/structure/machinery/light,
+/obj/structure/surface/rack,
+/obj/item/roller{
+	pixel_x = 4;
+	pixel_y = 14
+	},
+/obj/item/roller{
+	pixel_x = 2;
+	pixel_y = 7
+	},
+/turf/open/floor/shiva/floor3,
+/area/template_noop)
+"Jf" = (
+/obj/structure/surface/table/reinforced/prison,
+/obj/item/storage/box/beakers,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/redfull,
+/area/template_noop)
+"Jr" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/landmark/crap_item,
+/turf/open/floor/shiva/multi_tiles/west,
+/area/template_noop)
+"JS" = (
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/wredfull,
+/area/template_noop)
+"Ki" = (
+/obj/structure/machinery/door/airlock/multi_tile/almayer/medidoor{
+	name = "\improper Underground Medical";
+	dir = 1;
+	req_access = null;
+	req_one_access = null;
+	locked = 1;
+	welded = 1
+	},
+/turf/open/floor/shiva/floor3,
+/area/template_noop)
+"KQ" = (
+/obj/structure/pipes/standard/simple/hidden/green{
+	dir = 4
+	},
+/obj/structure/machinery/door/airlock/almayer/maint{
+	name = "\improper Underground Maintenance";
+	req_one_access = null;
+	req_access_txt = "100";
+	locked = 1
+	},
+/obj/structure/machinery/door/poddoor/hybrisa/shutters{
+	dir = 4;
+	name = "\improper quarantine shutters";
+	needs_power = 0
+	},
+/turf/open/floor/shiva/snow_mat,
+/area/template_noop)
+"KR" = (
+/obj/structure/machinery/cm_vending/sorted/medical/no_access,
+/obj/structure/medical_supply_link,
+/turf/open/floor/shiva/wred/northwest,
+/area/template_noop)
+"KT" = (
+/obj/structure/disposalpipe/segment{
+	icon_state = "pipe-c";
+	dir = 8
+	},
+/obj/structure/pipes/standard/simple/hidden/green{
+	dir = 4
+	},
+/obj/item/ammo_casing/bullet,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/multi_tiles/southeast,
+/area/template_noop)
+"Lu" = (
+/obj/structure/machinery/vending/coffee,
+/turf/open/floor/shiva/redfull/west,
+/area/template_noop)
+"Lw" = (
+/obj/structure/machinery/photocopier,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/wredfull,
+/area/template_noop)
+"LY" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/bed/chair,
+/turf/open/floor/shiva/greenfull/west,
+/area/template_noop)
+"MM" = (
+/obj/structure/barricade/handrail/wire{
+	layer = 3.1
+	},
+/obj/structure/surface/table/reinforced/almayer_B,
+/obj/item/storage/box/pillbottles{
+	pixel_x = -7;
+	pixel_y = 6
+	},
+/obj/item/storage/pill_bottle/packet/bicaridine{
+	pixel_x = 6;
+	pixel_y = -2
+	},
+/obj/effect/landmark/objective_landmark/science,
+/turf/open/floor/shiva/red,
+/area/template_noop)
+"MZ" = (
+/obj/structure/pipes/vents/pump{
+	dir = 4
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/wred,
+/area/template_noop)
+"Nw" = (
+/obj/structure/disposalpipe/segment{
+	icon_state = "pipe-c";
+	dir = 1
+	},
+/obj/structure/pipes/standard/simple/hidden/green,
+/obj/structure/machinery/medical_pod/sleeper,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/multi_tiles,
+/area/template_noop)
+"NI" = (
+/obj/item/stool{
+	icon_state = "stool_alt"
+	},
+/turf/open/floor/shiva/multi_tiles,
+/area/template_noop)
+"NK" = (
+/obj/structure/bed/roller/hospital_empty/bigrollerempty3,
+/turf/open/floor/shiva/multi_tiles,
+/area/template_noop)
+"NM" = (
+/obj/structure/surface/table/reinforced/almayer_B,
+/obj/structure/machinery/microwave{
+	pixel_y = 9
+	},
+/obj/item/reagent_container/food/snacks/donkpocket{
+	pixel_x = -5;
+	pixel_y = 17
+	},
+/turf/open/floor/shiva/multi_tiles,
+/area/template_noop)
+"Ok" = (
+/obj/structure/machinery/light{
+	dir = 8
+	},
+/obj/effect/landmark/objective_landmark/close,
+/obj/structure/surface/rack,
+/turf/open/floor/shiva/wred/southwest,
+/area/template_noop)
+"OM" = (
+/obj/structure/surface/table,
+/obj/item/storage/firstaid/fire,
+/obj/item/storage/firstaid/toxin{
+	pixel_x = 5;
+	pixel_y = 3
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/wred/north,
+/area/template_noop)
+"OP" = (
+/obj/structure/pipes/standard/simple/hidden/green{
+	dir = 4
+	},
+/obj/effect/decal/cleanable/dirt,
+/obj/item/ammo_magazine/shotgun/buckshot{
+	pixel_x = 6;
+	pixel_y = -4
+	},
+/turf/open/floor/shiva/wredfull,
+/area/template_noop)
+"PL" = (
+/obj/structure/pipes/standard/simple/hidden/green,
+/turf/open/floor/shiva/snow_mat/east,
+/area/template_noop)
+"PQ" = (
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/red/east,
+/area/template_noop)
+"PZ" = (
+/obj/effect/decal/hybrisa/trash,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/redfull,
+/area/template_noop)
+"Qn" = (
+/obj/structure/machinery/vending/coffee,
+/turf/open/floor/shiva/floor3,
+/area/template_noop)
+"Qo" = (
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/obj/structure/closet/secure_closet/personal/patient,
+/obj/structure/machinery/light/small{
+	dir = 1
+	},
+/obj/structure/barricade/handrail/wire{
+	dir = 8;
+	layer = 2.991
+	},
+/obj/effect/decal/cleanable/dirt,
+/obj/item/clothing/under/marine/lacn/medic,
+/turf/open/floor/shiva/floor3,
+/area/template_noop)
+"QD" = (
+/obj/structure/machinery/body_scanconsole,
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/multi_tiles,
+/area/template_noop)
+"QK" = (
+/obj/structure/sign/safety/medical,
+/turf/closed/wall/r_wall/unmeltable,
+/area/template_noop)
+"QV" = (
+/obj/structure/surface/table/reinforced/prison,
+/obj/structure/window/reinforced{
+	dir = 1
+	},
+/obj/structure/machinery/computer/communications,
+/turf/open/floor/shiva/redfull,
+/area/template_noop)
+"QZ" = (
+/obj/structure/machinery/chem_dispenser,
+/obj/item/reagent_container/glass/beaker/bluespace{
+	pixel_x = 4;
+	pixel_y = 17
+	},
+/turf/open/floor/shiva/redfull,
+/area/template_noop)
+"Rs" = (
+/obj/structure/sign/safety/airlock{
+	pixel_x = 8
+	},
+/turf/closed/wall,
+/area/template_noop)
+"RL" = (
+/obj/structure/pipes/standard/simple/hidden/green{
+	dir = 4
+	},
+/obj/structure/machinery/microwave{
+	pixel_y = 18;
+	layer = 3.3
+	},
+/obj/item/reagent_container/food/snacks/packaged_burger{
+	pixel_x = -8
+	},
+/obj/item/reagent_container/food/snacks/packaged_burger{
+	pixel_x = 2;
+	pixel_y = 2
+	},
+/obj/structure/surface/table{
+	color = "#8B7B5B"
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/snow_mat/east,
+/area/template_noop)
+"RU" = (
+/obj/structure/pipes/standard/simple/hidden/green{
+	dir = 4
+	},
+/obj/effect/decal/cleanable/dirt,
+/obj/structure/bed/chair/office/light{
+	dir = 8
+	},
+/turf/open/floor/shiva/redfull,
+/area/template_noop)
+"Se" = (
+/obj/item/storage/pouch/sling,
+/obj/structure/closet/secure_closet/personal/patient,
+/obj/effect/decal/cleanable/dirt,
+/obj/item/clothing/under/marine/lacn/medic,
+/turf/open/floor/shiva/floor3,
+/area/template_noop)
+"Sq" = (
+/obj/structure/machinery/cryo_cell,
+/obj/structure/pipes/standard/cap/hidden,
+/turf/open/floor/shiva/multi_tiles,
+/area/template_noop)
+"Su" = (
+/obj/structure/flora/pottedplant{
+	icon_state = "pottedplant_22"
+	},
+/turf/open/floor/shiva/greenfull/west,
+/area/template_noop)
+"Sy" = (
+/turf/closed/wall/r_wall/unmeltable,
+/area/template_noop)
+"SO" = (
+/obj/structure/surface/table/reinforced/prison,
+/obj/structure/machinery/door/window/brigdoor/northright,
+/obj/item/paper_bin{
+	pixel_x = 6;
+	pixel_y = 6
+	},
+/obj/item/tool/pen/blue,
+/obj/item/tool/stamp{
+	pixel_x = 6;
+	pixel_y = 5
+	},
+/turf/open/floor/shiva/redfull,
+/area/template_noop)
+"SR" = (
+/obj/structure/disposalpipe/segment{
+	icon_state = "pipe-c";
+	dir = 2
+	},
+/obj/structure/pipes/standard/simple/hidden/green,
+/obj/item/restraint/handcuffs{
+	pixel_x = -6;
+	pixel_y = 5
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/multi_tiles,
+/area/template_noop)
+"Tc" = (
+/obj/structure/barricade/handrail/wire{
+	dir = 4
+	},
+/obj/structure/closet/secure_closet/personal/patient,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/floor3,
+/area/template_noop)
+"TP" = (
+/obj/structure/machinery/medical_pod/bodyscanner,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/multi_tiles,
+/area/template_noop)
+"UV" = (
+/obj/structure/disposalpipe/segment{
+	icon_state = "pipe-c";
+	dir = 1
+	},
+/obj/structure/machinery/alarm{
+	dir = 4;
+	pixel_x = -24
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/multi_tiles,
+/area/template_noop)
+"UX" = (
+/obj/structure/pipes/standard/manifold/hidden/green,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/wred,
+/area/template_noop)
+"UZ" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/hybrisa/bloodtrail{
+	dir = 9;
+	pixel_x = 5;
+	pixel_y = 7
+	},
+/turf/open/floor/shiva/red,
+/area/template_noop)
+"VI" = (
+/obj/structure/pipes/vents/pump,
+/turf/open/floor/shiva/wredfull,
+/area/template_noop)
+"VJ" = (
+/obj/structure/disposalpipe/segment{
+	icon_state = "pipe-c";
+	dir = 8
+	},
+/obj/structure/pipes/standard/simple/hidden/green,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/red/west,
+/area/template_noop)
+"VY" = (
+/obj/structure/bed/chair/office/light{
+	dir = 8
+	},
+/obj/effect/decal/cleanable/blood/drip,
+/turf/open/floor/shiva/wredfull,
+/area/template_noop)
+"Wi" = (
+/obj/structure/machinery/light{
+	dir = 4
+	},
+/obj/effect/decal/cleanable/dirt,
+/obj/item/trash/used_stasis_bag,
+/obj/effect/decal/warning_stripes/asteroid{
+	icon_state = "warning_c";
+	dir = 2
+	},
+/turf/open/floor/shiva/redfull/west,
+/area/template_noop)
+"Wp" = (
+/obj/structure/surface/table/reinforced/prison,
+/obj/item/stack/nanopaste,
+/turf/open/floor/shiva/redfull,
+/area/template_noop)
+"WI" = (
+/obj/item/stool{
+	icon_state = "stool_alt"
+	},
+/turf/open/floor/shiva/north,
+/area/template_noop)
+"WO" = (
+/obj/structure/disposalpipe/segment{
+	icon_state = "pipe-c";
+	dir = 2
+	},
+/obj/structure/pipes/standard/manifold/hidden/green{
+	dir = 4
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/wredfull,
+/area/template_noop)
+"WP" = (
+/obj/structure/pipes/standard/simple/hidden/green,
+/obj/effect/landmark/crap_item,
+/turf/open/floor/shiva/red,
+/area/template_noop)
+"Xg" = (
+/obj/structure/pipes/standard/simple/hidden/green{
+	dir = 4
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/redfull,
+/area/template_noop)
+"Xh" = (
+/obj/structure/machinery/light{
+	dir = 4
+	},
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/warning_stripes/asteroid{
+	icon_state = "warning_c";
+	dir = 2
+	},
+/turf/open/floor/shiva/redfull,
+/area/template_noop)
+"Xk" = (
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/multi_tiles,
+/area/template_noop)
+"XT" = (
+/obj/structure/surface/table/reinforced/prison,
+/obj/structure/window/reinforced{
+	dir = 8;
+	health = 80
+	},
+/obj/structure/machinery/computer/communications{
+	dir = 4
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/redfull,
+/area/template_noop)
+"Ya" = (
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/greenfull/west,
+/area/template_noop)
+"Ym" = (
+/obj/effect/decal/cleanable/dirt,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/multi_tiles/southeast,
+/area/template_noop)
+"YM" = (
+/obj/structure/pipes/standard/simple/hidden/green{
+	dir = 4
+	},
+/turf/open/floor/shiva/floor3,
+/area/template_noop)
+"YP" = (
+/obj/structure/surface/table/reinforced/prison,
+/obj/effect/landmark/objective_landmark/close,
+/obj/item/clock{
+	pixel_x = -15;
+	pixel_y = 13
+	},
+/turf/open/floor/shiva/redfull,
+/area/template_noop)
+"Zr" = (
+/obj/structure/pipes/standard/simple/hidden/green{
+	dir = 4
+	},
+/obj/structure/machinery/door/airlock/almayer/medical/glass{
+	name = "\improper Underground Medical Laboratory Lobby";
+	req_one_access = null;
+	req_access_txt = "100";
+	locked = 1
+	},
+/obj/structure/machinery/door/poddoor/hybrisa/shutters{
+	dir = 4;
+	name = "\improper quarantine shutters";
+	needs_power = 0
+	},
+/turf/open/floor/shiva/wredfull,
+/area/template_noop)
+"Zx" = (
+/obj/structure/disposalpipe/segment{
+	icon_state = "pipe-c";
+	dir = 1
+	},
+/obj/structure/pipes/standard/manifold/hidden/green{
+	dir = 8
+	},
+/turf/open/floor/shiva/wredfull,
+/area/template_noop)
+"ZA" = (
+/obj/structure/disposalpipe/segment{
+	dir = 4
+	},
+/obj/structure/pipes/standard/manifold/hidden/green,
+/obj/effect/decal/cleanable/dirt,
+/turf/open/floor/shiva/floor3,
+/area/template_noop)
+"ZI" = (
+/obj/structure/surface/table,
+/obj/item/storage/box/masks,
+/obj/item/storage/box/gloves{
+	pixel_x = 6;
+	pixel_y = 10
+	},
+/turf/open/floor/shiva/wred/north,
+/area/template_noop)
+
+(1,1,1) = {"
+QK
+bI
+bI
+bC
+Ki
+eU
+kb
+bg
+aG
+aJ
+aQ
+aJ
+aG
+aC
+zC
+zC
+zC
+av
+"}
+(2,1,1) = {"
+eU
+FP
+bT
+bC
+aZ
+Su
+Io
+eU
+eU
+eU
+zC
+zC
+aD
+aD
+zC
+KR
+Ok
+zC
+"}
+(3,1,1) = {"
+eU
+Ya
+aZ
+bC
+rA
+bu
+bo
+bh
+bd
+aS
+Qn
+aK
+zj
+Lu
+zC
+EN
+wi
+zC
+"}
+(4,1,1) = {"
+IF
+as
+AD
+an
+AD
+AD
+AD
+AD
+AD
+AD
+cq
+mQ
+aH
+vu
+aB
+sx
+MZ
+zC
+"}
+(5,1,1) = {"
+eo
+at
+bJ
+iB
+aZ
+aZ
+bp
+be
+be
+aT
+rA
+aw
+ac
+ab
+aB
+OM
+zc
+zC
+"}
+(6,1,1) = {"
+eU
+DY
+bK
+mw
+aZ
+bv
+WI
+bf
+bf
+NI
+fY
+aB
+RL
+js
+zC
+ZI
+zc
+Sy
+"}
+(7,1,1) = {"
+eU
+aZ
+aZ
+mw
+fY
+hg
+mi
+ew
+XT
+FN
+oN
+aL
+ad
+PL
+in
+gv
+UX
+Sy
+"}
+(8,1,1) = {"
+kb
+jh
+HB
+ZA
+jE
+QV
+JS
+VY
+JS
+JS
+hh
+aB
+qS
+bl
+zC
+IR
+az
+aw
+"}
+(9,1,1) = {"
+eU
+rA
+bL
+bD
+by
+SO
+wn
+hG
+HC
+aE
+nM
+aB
+aI
+Em
+aB
+kw
+az
+zC
+"}
+(10,1,1) = {"
+eU
+He
+Cp
+ao
+bf
+BH
+bq
+PZ
+Xg
+aV
+Db
+aB
+mo
+ab
+aB
+gi
+aA
+zC
+"}
+(11,1,1) = {"
+zC
+LY
+bM
+bE
+dt
+YP
+Lw
+ky
+RU
+jP
+og
+dB
+yx
+PQ
+gc
+ER
+HT
+bF
+"}
+(12,1,1) = {"
+zC
+bQ
+bN
+wb
+zC
+aD
+aD
+bj
+Zr
+aD
+zC
+dB
+Gx
+yo
+zC
+rb
+Ga
+ay
+"}
+(13,1,1) = {"
+aB
+vw
+JS
+bG
+al
+bw
+Hu
+Hu
+OP
+aX
+vb
+aM
+Xg
+aE
+dB
+zC
+zC
+dB
+"}
+(14,1,1) = {"
+aB
+vS
+VI
+WO
+zK
+Zx
+br
+bk
+pX
+et
+WP
+ol
+CA
+aF
+zC
+zV
+Iz
+Iz
+"}
+(15,1,1) = {"
+aB
+bR
+bz
+oU
+bz
+my
+ui
+bm
+tE
+eu
+zQ
+uu
+QZ
+Jf
+zC
+Iz
+Iz
+Iz
+"}
+(16,1,1) = {"
+Sy
+Sy
+aD
+zC
+Rs
+qR
+zC
+aD
+eV
+aD
+zC
+Sy
+zC
+zC
+dB
+Iz
+Iz
+Iz
+"}
+(17,1,1) = {"
+zC
+NM
+Ic
+uh
+Cl
+IC
+UV
+uQ
+fz
+Jr
+DC
+dB
+zV
+Iz
+Iz
+Iz
+Iz
+Iz
+"}
+(18,1,1) = {"
+aB
+DQ
+bO
+MM
+kX
+KT
+Xk
+ah
+TP
+aY
+aR
+zC
+Iz
+Iz
+Iz
+Iz
+Iz
+Iz
+"}
+(19,1,1) = {"
+aB
+jr
+bP
+UZ
+am
+BS
+aj
+bn
+QD
+aZ
+vn
+aN
+Iz
+Iz
+Iz
+Iz
+Iz
+Iz
+"}
+(20,1,1) = {"
+zC
+Sq
+po
+bY
+zL
+oj
+SR
+pd
+Nw
+aa
+af
+aO
+Iz
+Iz
+Iz
+Iz
+Iz
+Iz
+"}
+(21,1,1) = {"
+zC
+Io
+zm
+jc
+bA
+Ym
+bs
+eu
+sh
+ba
+bb
+dB
+Iz
+Iz
+Iz
+Iz
+Iz
+Iz
+"}
+(22,1,1) = {"
+Iz
+zC
+dG
+mO
+dC
+mu
+NK
+Is
+GV
+ps
+aW
+zC
+Iz
+Iz
+Iz
+Iz
+Iz
+Iz
+"}
+(23,1,1) = {"
+Iz
+zC
+zC
+aD
+zC
+ak
+zC
+zC
+Qo
+nu
+bV
+aP
+Iz
+Iz
+Iz
+Iz
+Iz
+Iz
+"}
+(24,1,1) = {"
+Iz
+aB
+ta
+Wp
+CY
+vj
+ta
+aB
+Aa
+kh
+Se
+aP
+Iz
+Iz
+Iz
+Iz
+Iz
+Iz
+"}
+(25,1,1) = {"
+Iz
+aw
+aU
+GU
+bB
+Fa
+aE
+zC
+iy
+bc
+Tc
+Sy
+Iz
+Iz
+Iz
+Iz
+Iz
+Iz
+"}
+(26,1,1) = {"
+Iz
+xu
+aE
+ap
+Ar
+ke
+us
+vz
+VJ
+ax
+qr
+zC
+Iz
+Iz
+Iz
+Iz
+Iz
+Iz
+"}
+(27,1,1) = {"
+Iz
+aB
+Id
+aq
+EC
+rW
+jx
+aw
+ag
+YM
+IV
+dB
+Iz
+Iz
+Iz
+Iz
+Iz
+Iz
+"}
+(28,1,1) = {"
+Iz
+bQ
+pp
+bH
+Xh
+bx
+pz
+aB
+Wi
+iX
+AU
+zC
+Iz
+Iz
+Iz
+Iz
+Iz
+Iz
+"}
+(29,1,1) = {"
+Iz
+dB
+Io
+zC
+ay
+KQ
+bt
+dB
+ay
+KQ
+zC
+dB
+Iz
+Iz
+Iz
+Iz
+Iz
+Iz
+"}

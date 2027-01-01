@@ -1,8 +1,17 @@
 /obj/item/clothing/proc/can_attach_accessory(obj/item/clothing/accessory/A)
-	if(valid_accessory_slots && istype(A) && (A.slot in valid_accessory_slots))
+	// SS220 EDIT - START: allow selected clothing to accept any accessory slot.
+	if(istype(A) && (allow_unrestricted_accessories || (valid_accessory_slots && (A.slot in valid_accessory_slots))))
 		.=1
 	else
 		return 0
+	// SS220 EDIT - START: preserve explicit limits on imported source accessories.
+	if(!isnull(A.worn_accessory_limit))
+		var/count = 0
+		for(var/obj/item/clothing/accessory/attached as anything in accessories)
+			if(attached.slot == A.slot)
+				count++
+		return count < A.worn_accessory_limit
+	// SS220 EDIT - END
 	if(LAZYLEN(accessories) && restricted_accessory_slots && (A.slot in restricted_accessory_slots))
 		for(var/obj/item/clothing/accessory/AC in accessories)
 			if (AC.slot == A.slot)
@@ -50,9 +59,11 @@
 /obj/item/clothing/attackby(obj/item/I, mob/user)
 	if(istype(I, /obj/item/clothing/accessory))
 
-		if(!LAZYLEN(valid_accessory_slots))
+		// SS220 EDIT - START: allow selected clothing to accept any accessory slot.
+		if(!LAZYLEN(valid_accessory_slots) && !allow_unrestricted_accessories)
 			to_chat(usr, SPAN_WARNING("You cannot attach accessories of any kind to \the [src]."))
 			return
+		// SS220 EDIT - END
 
 		var/obj/item/clothing/accessory/A = I
 		if(can_attach_accessory(A))

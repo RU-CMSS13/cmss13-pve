@@ -44,6 +44,11 @@
 	return FALSE
 
 
+/obj/item/proc/melee_attack_power(mob/living/target, mob/living/user)
+	if(user.skills)
+		return floor(force * (1 + 0.25 * user.skills.get_skill_level(SKILL_MELEE_WEAPONS)))
+	return force
+
 /obj/item/proc/attack(mob/living/target, mob/living/user)
 	if((flags_item & NOBLUDGEON) || (MODE_HAS_TOGGLEABLE_FLAG(MODE_NO_ATTACK_DEAD) && target.stat == DEAD && !user.get_target_lock(target.faction_group)))
 		return FALSE
@@ -187,10 +192,8 @@
 
 	add_fingerprint(user)
 
-	var/power = force
-	if(user.skills)
-		power = floor(power * (1 + 0.25 * user.skills.get_skill_level(SKILL_MELEE_WEAPONS))) //25% bonus per melee level
 	if(!ishuman(target))
+		var/power = melee_attack_power(target, user)
 		var/used_verb = "attacked"
 		if(LAZYLEN(attack_verb))
 			used_verb = pick(attack_verb)

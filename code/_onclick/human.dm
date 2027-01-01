@@ -24,7 +24,10 @@
 			if(mods[RIGHT_CLICK])
 				use_ability = TRUE
 
-	if(selected_ability && use_ability)
+	if(istype(selected_ability, /datum/action/human_action/activable/cqc))
+		if(try_cqc_click(A, mods, use_ability))
+			return TRUE
+	else if(selected_ability && use_ability)
 		selected_ability.use_ability(A)
 		return TRUE
 
@@ -70,7 +73,9 @@
 
 /mob/living/carbon/human/UnarmedAttack(atom/A, proximity, click_parameters)
 
-	if(body_position == LYING_DOWN) //No attacks while laying down
+	if(HAS_TRAIT(src, TRAIT_WOUNDED_DOWN) && ismob(A) && a_intent != INTENT_HELP) // Too weak to fight, but can still reach for things
+		return 0
+	if(body_position == LYING_DOWN && (!can_use_hands_lying() || (ismob(A) && a_intent != INTENT_HELP))) //No attacks while laying down
 		return 0
 
 	var/obj/item/clothing/gloves/G = gloves // not typecast specifically enough in defines
@@ -164,7 +169,7 @@
 	target.Move(user.loc, get_dir(target.loc, user.loc))
 	target.update_transform(TRUE)
 
-/mob/living/carbon/human/RangedAttack(atom/A)
+/mob/living/carbon/human/RangedAttack(atom/A, list/mods)
 	. = ..()
 
 	if(.)
@@ -174,3 +179,4 @@
 
 	if(istype(target_turf, /turf/open_space))
 		return target_turf.attack_hand(src)
+	return try_directional_cqc(A, mods)

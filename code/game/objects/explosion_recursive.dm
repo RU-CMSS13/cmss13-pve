@@ -69,6 +69,7 @@ explosion resistance exactly as much as their health
 	if(!epicenter) return
 
 	falloff = max(falloff0, power/100) //prevent explosions with a range larger than 100 tiles
+	apply_nearby_blast_concussion(epicenter, power, falloff)
 	minimum_spread_power = -power * reflection_amplification_limit
 
 	var/obj/causing_obj = explosion_cause_data?.resolve_cause()

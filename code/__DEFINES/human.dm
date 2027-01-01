@@ -121,8 +121,13 @@
 #define ORDER_FOCUS_MAX_LEVEL   50
 
 //Human Overlays Indexes used in update_icons/////////
-#define BODYPARTS_LAYER 42
-#define DAMAGE_LAYER 41
+// SS220 EDIT - START: independent eye overlay from PR13216.
+//#define BODYPARTS_LAYER 42
+//#define DAMAGE_LAYER 41
+#define BODYPARTS_LAYER 43
+#define DAMAGE_LAYER 42
+#define EYES_LAYER 41
+// SS220 EDIT - END
 
 #define UNDERWEAR_LAYER 40
 #define UNDERSHIRT_LAYER 39
@@ -182,7 +187,8 @@
 /// If you're hit by an acid DoT
 #define EFFECTS_LAYER 1
 
-#define TOTAL_LAYERS 42
+//#define TOTAL_LAYERS 42
+#define TOTAL_LAYERS 43 // SS220 EDIT: eyelid overlay slot
 //////////////////////////////////
 
 //Synthetic Defines
@@ -239,3 +245,17 @@
 #define SKIN_COLOR_PALE2 "Pale 2"
 
 //--- end ---//
+
+// Yautja mandible sprite positions.
+#define MANDIBLE_UPPER_RIGHT "ur"
+#define MANDIBLE_UPPER_LEFT "ul"
+#define MANDIBLE_LOWER_RIGHT "lr"
+#define MANDIBLE_LOWER_LEFT "ll"
+
+#define EYELID_OPEN "open"
+#define EYELID_CLOSED "closed"
+#define EYELID_CLOSED_VOLUNTARILY "closed_voluntarily"
+#define EYELID_SWITCH "switch"
+#define EYELID_FLAYED "flayed"
+#define EYELID_BLINK_CLOSED_TIME (0.15 SECONDS)
+#define EYELID_BLINK_OPEN_BASE 3

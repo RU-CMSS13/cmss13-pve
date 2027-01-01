@@ -173,30 +173,31 @@
 
 /mob/living/carbon/human/GetStunDuration(amount)
 	. = ..()
-	var/skill_resistance = skills ? (skills.get_skill_level(SKILL_ENDURANCE)-1)*0.08 : 0
+	var/skill_resistance = 0.10 * endurance_level()
 	var/final_reduction = (1 - skill_resistance) / species.stun_reduction
 	return . * final_reduction
 
 /mob/living/carbon/human/GetKnockDownDuration(amount)
 	. = ..()
-	var/skill_resistance = skills ? (skills.get_skill_level(SKILL_ENDURANCE)-1)*0.08 : 0
+	var/skill_resistance = 0.10 * endurance_level()
 	var/final_reduction = (1 - skill_resistance) / species.knock_down_reduction
 	return . * final_reduction
 
 /mob/living/carbon/human/GetKnockOutDuration(amount)
 	. = ..()
-	var/skill_resistance = skills ? (skills.get_skill_level(SKILL_ENDURANCE)-1)*0.08 : 0
+	var/skill_resistance = 0.10 * endurance_level()
 	var/final_reduction = (1 - skill_resistance) / species.knock_out_reduction
 	return . * final_reduction
 
 /mob/living/carbon/human/GetDazeDuration(amount)
 	. = ..()
-	var/skill_resistance = skills ? (skills.get_skill_level(SKILL_ENDURANCE)-1)*0.08 : 0
+	var/skill_resistance = 0.10 * endurance_level()
 	var/final_reduction = (1 - skill_resistance)
 	return . * final_reduction
 
 
 /mob/living/carbon/human/proc/handle_revive()
+	reset_blink_after_revive() // SS220 EDIT: revive eyelid timers
 	SEND_SIGNAL(src, COMSIG_HUMAN_REVIVED)
 	track_revive(job)
 	GLOB.alive_mob_list += src

@@ -37,6 +37,7 @@ GLOBAL_LIST_INIT(blacklisted_builds, list(
 
 // This can be replaced with a more sophisticated solution later
 GLOBAL_LIST_INIT(whitelisted_client_procs, list(
+	/client/proc/toggle_moving_mouths, // SS220 EDIT: PR13148 player preference.
 	/client/proc/toggle_ignore_self,
 	/client/proc/toggle_help_intent_safety,
 	/client/proc/toggle_auto_eject,

@@ -676,6 +676,10 @@
 			qdel(src)
 			return
 
+	var/turf/open/surface = loc
+	if(istype(surface))
+		surface.ignite_colony_fire(weapon_cause_data)
+
 	if(fire_spread_amount > 0)
 		var/datum/flameshape/FS = GLOB.flameshapes[flameshape]
 		if(!FS)
@@ -877,6 +881,10 @@
 	if(!firelevel)
 		qdel(src)
 		return
+
+	var/turf/open/surface = T
+	if(istype(surface))
+		surface.add_colony_smoke(26)
 
 	update_flame()
 

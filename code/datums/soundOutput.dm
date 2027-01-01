@@ -202,6 +202,8 @@
 	set name = "Adjust Volume SFX"
 	set category = "Preferences.Sound"
 	adjust_volume_prefs(VOLUME_SFX, "Set the volume for sound effects", 0)
+	if(blast_concussion_audio)
+		update_blast_ringing()
 
 /client/verb/adjust_volume_ambience()
 	set name = "Adjust Volume Ambience"

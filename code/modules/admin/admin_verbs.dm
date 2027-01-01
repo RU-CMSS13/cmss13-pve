@@ -120,6 +120,7 @@ GLOBAL_LIST_INIT(admin_verbs_ban, list(
 ))
 
 GLOBAL_LIST_INIT(admin_verbs_sounds, list(
+	/client/proc/open_admin_music_panel,
 	/client/proc/play_admin_sound,
 	/client/proc/stop_admin_sound,
 	/client/proc/cmd_admin_vox_panel

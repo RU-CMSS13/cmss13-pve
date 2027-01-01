@@ -19,7 +19,7 @@
 #define MINIMAP_FLAG_XENO_RENEGADE (1<<16)
 #define MINIMAP_FLAG_XENO_PATHOGEN (1<<17)
 #define MINIMAP_GLAG_XENO_ZETA (1<<18)
-#define MINIMAP_FLAG_ALL (1<<19) - 1
+#define MINIMAP_FLAG_ALL (1<<20) - 1
 
 ///The minimap zoom scale
 #define MINIMAP_SCALE 2

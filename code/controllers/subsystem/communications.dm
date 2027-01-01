@@ -72,10 +72,16 @@ Radiochat range: 1441 to 1489 (most devices refuse to be tune to other frequency
 
 //Misc channels
 #define YAUT_FREQ 1205
+#define YAUT_SPEC_FREQ 1207
+#define RADIO_CHANNEL_YAUTJA_SPECOPS "Military"
 #define DUT_FREQ 1210
 #define MERC_FREQ 1212
 #define VAI_FREQ 1215
 #define RMC_FREQ 1216
+#define FREELANCER_FREQ 1221
+#define LB_FREQ 1401
+#define RADIO_CHANNEL_LASALLE_BIONATIONAL "Lasalle Bionational"
+#define LACN_FREQ 1477
 #define IASF_FREQ 1218
 #define CMB_FREQ 1220
 #define ASF_FREQ 1224
@@ -161,6 +167,7 @@ Radiochat range: 1441 to 1489 (most devices refuse to be tune to other frequency
 
 GLOBAL_LIST_INIT(radiochannels, list(
 	RADIO_CHANNEL_YAUTJA = YAUT_FREQ,
+	RADIO_CHANNEL_YAUTJA_SPECOPS = YAUT_SPEC_FREQ,
 	RADIO_CHANNEL_VAI = VAI_FREQ,
 	RADIO_CHANNEL_CMB = CMB_FREQ,
 	RADIO_CHANNEL_USASF = ASF_FREQ,
@@ -168,6 +175,9 @@ GLOBAL_LIST_INIT(radiochannels, list(
 	RADIO_CHANNEL_UA_GUARD = GRD_FREQ,
 	RADIO_CHANNEL_DUTCH_DOZEN = DUT_FREQ,
 	RADIO_CHANNEL_ROYAL_MARINE = RMC_FREQ,
+	RADIO_CHANNEL_FREELANCER = FREELANCER_FREQ,
+	RADIO_CHANNEL_LASALLE_BIONATIONAL = LB_FREQ,
+	SQUAD_LACN = LACN_FREQ,
 	RADIO_CHANNEL_IASF = IASF_FREQ,
 	RADIO_CHANNEL_CIA = CIA_FREQ,
 	RADIO_CHANNEL_MERC = MERC_FREQ,
@@ -235,7 +245,7 @@ GLOBAL_LIST_INIT(radiochannels, list(
 ))
 
 // Response Teams
-#define ERT_FREQS list(VAI_FREQ, DUT_FREQ, YAUT_FREQ, CMB_FREQ, RMC_FREQ, MERC_FREQ, IASF_FREQ)
+#define ERT_FREQS list(VAI_FREQ, DUT_FREQ, YAUT_FREQ, YAUT_SPEC_FREQ, CMB_FREQ, RMC_FREQ, FREELANCER_FREQ, MERC_FREQ, IASF_FREQ)
 
 // UPP Frequencies
 #define UPP_FREQS list(UPP_FREQ, UPP_CMD_FREQ, UPP_ENGI_FREQ, UPP_MED_FREQ, UPP_CCT_FREQ, UPP_KDO_FREQ, UPP_GRD_FREQ, UPP_FORECON_FREQ)
@@ -303,6 +313,8 @@ SUBSYSTEM_DEF(radio)
 		"[WY_FREQ]" = "wyradio",
 		"[VAI_FREQ]" = "vairadio",
 		"[RMC_FREQ]" = "rmcradio",
+		"[FREELANCER_FREQ]" = "freelancerradio",
+		"[LACN_FREQ]" = "lacnradio",
 		"[IASF_FREQ]" = "iasfradio",
 		"[CIA_FREQ]" = "ciaradio",
 		"[CMB_FREQ]" = "cmbradio",

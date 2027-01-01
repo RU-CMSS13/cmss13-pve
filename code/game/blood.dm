@@ -65,15 +65,16 @@
 	return TRUE
 
 
-/atom/proc/clean_blood()
+/atom/proc/clean_blood(cleaning_reagent)
 	return FALSE
 
-/turf/clean_blood()
+/turf/clean_blood(cleaning_reagent)
 	for(var/obj/effect/decal/cleanable/blood/B in src)
-		qdel(B)
-		. = 1
+		if(B.gum_allows_cleanup(cleaning_reagent, FALSE))
+			B.cleanup_cleanable(cleaning_reagent)
+			. = TRUE
 
-/obj/item/clean_blood()
+/obj/item/clean_blood(cleaning_reagent)
 	if(!blood_color)
 		return 0
 	blood_color = null
@@ -81,15 +82,16 @@
 		overlays.Remove(blood_overlay)
 	return 1
 
-/obj/item/clothing/gloves/clean_blood()
+/obj/item/clothing/gloves/clean_blood(cleaning_reagent)
 	. = ..()
 	gloves_blood_amt = 0
 
-/obj/item/clothing/shoes/clean_blood()
+/obj/item/clothing/shoes/clean_blood(cleaning_reagent)
 	. = ..()
 	shoes_blood_amt = 0
 
-/mob/living/carbon/human/clean_blood(clean_feet)
+/mob/living/carbon/human/clean_blood(clean_feet, cleaning_reagent)
+	. = gum_clean_face(cleaning_reagent)
 	if(gloves)
 		if(gloves.clean_blood())
 			update_inv_gloves()

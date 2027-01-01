@@ -328,11 +328,13 @@ GLOBAL_LIST_INIT(job_command_roles, JOB_COMMAND_ROLES_LIST)
 #define JOB_PMCPLAT_MEDIC "Medical Specialist"
 
 ///------ PMC SMALL ==== ///
-#define JOB_PMCPLAT_SMALL_LEADER "Strike Operations Leader"
-#define JOB_PMCPLAT_SMALL_FTL "Strike Team Leader"
-#define JOB_PMCPLAT_SMALL_SG "Strike Heavy Weapons Specialist"
-#define JOB_PMCPLAT_SMALL_STANDARD "Strike Tactical Unit"
-#define JOB_PMCPLAT_SMALL_MEDIC "Strike Medical Specialist"
+#define JOB_PMCPLAT_SMALL_ENGINEER "Commando Corporate Engineer"
+#define JOB_PMCPLAT_SMALL_DOGCATCHER "Commando Dog Catcher" // SS220 EDIT: Azure-16 dog catcher
+#define JOB_PMCPLAT_SMALL_LEADER "Commando Operations Leader"
+#define JOB_PMCPLAT_SMALL_FTL "Commando Team Leader"
+#define JOB_PMCPLAT_SMALL_SG "Commando Heavy Weapons Specialist"
+#define JOB_PMCPLAT_SMALL_STANDARD "Commando Tactical Unit"
+#define JOB_PMCPLAT_SMALL_MEDIC "Commando Medical Unit"
 
 
 //-------- Con-Amalagated --------//
@@ -645,3 +647,6 @@ GLOBAL_LIST_INIT(job_command_roles, JOB_COMMAND_ROLES_LIST)
 
 ///for loadout roles
 #define JOB_PLATOON_ROLES_MEDHUD list(JOB_SQUAD_MEDIC, JOB_SQUAD_MEDIC_UPP, JOB_SQUAD_MEDIC_FORECON, JOB_SQUAD_MEDIC_FORECON_UPP, JOB_PMCPLAT_MEDIC, JOB_PMCPLAT_SMALL_MEDIC, JOB_SQUAD_MEDIC_FORECON, JOB_TWE_RMC_MEDIC, JOB_SQUAD_LEADER, JOB_SQUAD_LEADER_UPP, JOB_SQUAD_LEADER_FORECON_UPP, JOB_PMCPLAT_LEADER, JOB_PMCPLAT_SMALL_LEADER, JOB_SQUAD_LEADER_FORECON, JOB_TWE_RMC_TROOPLEADER, JOB_SO, JOB_SO_UPP, JOB_PMCPLAT_OW, JOB_TWE_RMC_LIEUTENANT)
+
+#define JOB_MCASTE_ENFORCER "Military Caste Enforcer" // SS220 EDIT: Military Caste ERT role
+#define JOB_MCASTE_SOLDIER "Military Caste Soldier" // SS220 EDIT: Military Caste ERT role

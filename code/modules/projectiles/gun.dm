@@ -48,6 +48,7 @@
 	var/caliber
 	///Effect for the muzzle flash of the gun.
 	var/atom/movable/vis_obj/effect/muzzle_flash/muzzle_flash
+	var/atom/movable/muzzle_flash_holder
 	///Icon state of the muzzle flash effect.
 	var/muzzleflash_iconstate
 	///Brightness of the muzzle flash effect.
@@ -324,6 +325,7 @@
 	attachments = null
 	attachable_overlays = null
 	QDEL_NULL(active_attachable)
+	remove_muzzle_flash()
 	QDEL_NULL(muzzle_flash)
 	GLOB.gun_list -= src
 	set_gun_user(null)
@@ -770,6 +772,10 @@ As sniper rifles have both and weapon mods can change them as well. ..() deals w
 /obj/item/weapon/gun/wield(mob/living/user)
 
 	if(!(flags_item & TWOHANDED) || flags_item & WIELDED)
+		return
+
+	if(HAS_TRAIT(user, TRAIT_WOUNDED_DOWN))
+		to_chat(user, SPAN_WARNING("You're too weak to shoulder [src]!"))
 		return
 
 	if(world.time < pull_time) //Need to wait until it's pulled out to aim
@@ -1628,6 +1634,10 @@ not all weapons use normal magazines etc. load_into_chamber() itself is designed
 		return TRUE
 	if(user.is_mob_incapacitated())
 		return
+	if(isliving(user))
+		var/mob/living/living_user = user
+		if(living_user.body_position == LYING_DOWN && !living_user.can_use_hands_lying())
+			return
 	if(world.time < guaranteed_delay_time)
 		return
 	if((world.time < wield_time || world.time < pull_time) && (delay_style & WEAPON_DELAY_NO_FIRE > 0))
@@ -1658,6 +1668,9 @@ not all weapons use normal magazines etc. load_into_chamber() itself is designed
 					return
 		if((flags_gun_features & GUN_WIELDED_FIRING_ONLY) && !(flags_item & WIELDED) && !active_attachable) //If we're not holding the weapon with both hands when we should.
 			to_chat(user, SPAN_WARNING("You need a more secure grip to fire this weapon!"))
+			return
+		if(HAS_TRAIT(user, TRAIT_WOUNDED_DOWN) && gun_firemode != GUN_FIREMODE_SEMIAUTO && !active_attachable)
+			to_chat(user, SPAN_WARNING("You're too weak to control [src] on anything but single shots!"))
 			return
 
 		if((flags_gun_features & GUN_WY_RESTRICTED) && !wy_allowed_check(user))
@@ -1764,6 +1777,10 @@ not all weapons use normal magazines etc. load_into_chamber() itself is designed
 
 	if(dual_wield) //akimbo firing gives terrible accuracy
 		gun_accuracy_mult = max(0.1, gun_accuracy_mult - 0.1*rand(5,7))
+		gun_scatter += SCATTER_AMOUNT_TIER_3
+
+	if(user && HAS_TRAIT(user, TRAIT_WOUNDED_DOWN)) //shaking hands of a badly wounded shooter
+		gun_accuracy_mult = max(0.1, gun_accuracy_mult - HIT_ACCURACY_MULT_TIER_10)
 		gun_scatter += SCATTER_AMOUNT_TIER_3
 
 	// Apply any skill-based bonuses to accuracy
@@ -1887,105 +1904,36 @@ not all weapons use normal magazines etc. load_into_chamber() itself is designed
 
 ///muzzle flash
 /obj/item/weapon/gun/proc/muzzle_flash(firing_angle)
-	if(!muzzle_flash || flags_gun_features & GUN_SILENCED || isnull(firing_angle))
-		return //We have to check for null angle here, as 0 can also be an angle.
+	if(!muzzle_flash || (flags_gun_features & GUN_SILENCED) || isnull(firing_angle))
+		return
 	if(!istype(gun_user) || !isturf(gun_user.loc))
 		return
-	if(muzzle_flash && !muzzle_flash.applied)
-		var/atom/movable/flash_loc = gun_user
-		var/prev_light = light_range
-		if(!light_on && (light_range <= muzzle_flash_lum))
-			set_light_range(muzzle_flash_lum)
-			set_light_color(muzzle_flash_color)
-			set_light_on(TRUE)
-			addtimer(CALLBACK(src, PROC_REF(reset_light_range), prev_light), 0.1 SECONDS)
-		//Offset the pixels.
-		switch(firing_angle)
-			if(0, 360)
-				muzzle_flash.pixel_x = 0
-				muzzle_flash.pixel_y = 13
-				muzzle_flash.layer = initial(muzzle_flash.layer)
-			if(1 to 44)
-				muzzle_flash.pixel_x = round(6 * ((firing_angle) / 45))
-				muzzle_flash.pixel_y = 13
-				muzzle_flash.layer = initial(muzzle_flash.layer)
-			if(45)
-				muzzle_flash.pixel_x = 13
-				muzzle_flash.pixel_y = 13
-				muzzle_flash.layer = initial(muzzle_flash.layer)
-			if(46 to 89)
-				muzzle_flash.pixel_x = 13
-				muzzle_flash.pixel_y = round(6 * ((90 - firing_angle) / 45))
-				muzzle_flash.layer = initial(muzzle_flash.layer)
-			if(90)
-				muzzle_flash.pixel_x = 13
-				muzzle_flash.pixel_y = 0
-				muzzle_flash.layer = initial(muzzle_flash.layer)
-			if(91 to 134)
-				muzzle_flash.pixel_x = 13
-				muzzle_flash.pixel_y = round(-4 * ((firing_angle - 90) / 45))
-				muzzle_flash.layer = initial(muzzle_flash.layer)
-			if(135)
-				muzzle_flash.pixel_x = 13
-				muzzle_flash.pixel_y = -10
-				muzzle_flash.layer = initial(muzzle_flash.layer)
-			if(136 to 179)
-				muzzle_flash.pixel_x = round(4 * ((180 - firing_angle) / 45))
-				muzzle_flash.pixel_y = -12
-				muzzle_flash.layer = ABOVE_MOB_LAYER
-			if(180)
-				muzzle_flash.pixel_x = 0
-				muzzle_flash.pixel_y = -12
-				muzzle_flash.layer = ABOVE_MOB_LAYER
-			if(181 to 224)
-				muzzle_flash.pixel_x = round(-6 * ((firing_angle - 180) / 45))
-				muzzle_flash.pixel_y = -12
-				muzzle_flash.layer = ABOVE_MOB_LAYER
-			if(225)
-				muzzle_flash.pixel_x = -12
-				muzzle_flash.pixel_y = -12
-				muzzle_flash.layer = initial(muzzle_flash.layer)
-			if(226 to 269)
-				muzzle_flash.pixel_x = -12
-				muzzle_flash.pixel_y = round(-12 * ((270 - firing_angle) / 45))
-				muzzle_flash.layer = initial(muzzle_flash.layer)
-			if(270)
-				muzzle_flash.pixel_x = -12
-				muzzle_flash.pixel_y = 0
-				muzzle_flash.layer = initial(muzzle_flash.layer)
-			if(271 to 313)
-				muzzle_flash.pixel_x = -12
-				muzzle_flash.pixel_y = round(8 * ((firing_angle - 270) / 45))
-				muzzle_flash.layer = initial(muzzle_flash.layer)
-			if(315)
-				muzzle_flash.pixel_x = -12
-				muzzle_flash.pixel_y = 13
-				muzzle_flash.layer = initial(muzzle_flash.layer)
-			if(316 to 359)
-				muzzle_flash.pixel_x = round(-12 * ((360 - firing_angle) / 45))
-				muzzle_flash.pixel_y = 13
-				muzzle_flash.layer = initial(muzzle_flash.layer)
 
-		muzzle_flash.transform = null
-		muzzle_flash.transform = turn(muzzle_flash.transform, firing_angle)
-		flash_loc.vis_contents += muzzle_flash
-		muzzle_flash.applied = TRUE
+	var/angle = ((round(firing_angle) % 360) + 360) % 360
+	var/list/offset = held_gun_muzzle_offset(angle)
+	muzzle_flash.pixel_x = offset[1]
+	muzzle_flash.pixel_y = offset[2]
+	muzzle_flash.layer = (angle >= 136 && angle <= 180) ? ABOVE_MOB_LAYER : initial(muzzle_flash.layer)
+	muzzle_flash.transform = matrix().Turn(angle)
 
-		addtimer(CALLBACK(src, PROC_REF(remove_muzzle_flash), flash_loc, muzzle_flash), 0.2 SECONDS)
+	if(muzzle_flash_holder != gun_user)
+		if(muzzle_flash_holder)
+			muzzle_flash_holder.vis_contents -= muzzle_flash
+		muzzle_flash_holder = gun_user
+		muzzle_flash_holder.vis_contents += muzzle_flash
+	muzzle_flash.applied = TRUE
+	addtimer(CALLBACK(src, PROC_REF(remove_muzzle_flash)), 0.1 SECONDS, TIMER_UNIQUE|TIMER_OVERRIDE)
 
+	var/powder_smoke = muzzle_flash.icon_state == initial(muzzle_flash.icon_state)
+	if(muzzle_flash_lum || powder_smoke)
+		new /obj/effect/temp_visual/gun_muzzle_emission(gun_user.loc, offset[1], offset[2], angle, muzzle_flash_lum, muzzle_flash_color, powder_smoke)
 
-///Removes muzzle flash viscontents
-/obj/item/weapon/gun/proc/remove_muzzle_flash(atom/movable/flash_loc, atom/movable/vis_obj/effect/muzzle_flash/muzzle_flash)
-	if(!QDELETED(flash_loc))
-		flash_loc.vis_contents -= muzzle_flash
-	muzzle_flash.applied = FALSE
-
-/// called by a timer to remove the light range from muzzle flash
-/obj/item/weapon/gun/proc/reset_light_range(lightrange)
-	set_light_range(lightrange)
-	if(lightrange <= 0)
-		set_light_on(FALSE)
-
+/obj/item/weapon/gun/proc/remove_muzzle_flash()
+	if(muzzle_flash_holder)
+		muzzle_flash_holder.vis_contents -= muzzle_flash
+	muzzle_flash_holder = null
+	if(muzzle_flash)
+		muzzle_flash.applied = FALSE
 
 /obj/item/weapon/gun/attack_alien(mob/living/carbon/xenomorph/xeno)
 	..()

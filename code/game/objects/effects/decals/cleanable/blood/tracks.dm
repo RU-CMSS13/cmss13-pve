@@ -24,11 +24,12 @@
 /obj/effect/decal/cleanable/blood/tracks/can_place_cleanable()
 	return FALSE
 
-/obj/effect/decal/cleanable/blood/tracks/proc/add_tracks(direction, tcolor, out)
+/obj/effect/decal/cleanable/blood/tracks/proc/add_tracks(direction, tcolor, out, print_alpha = 255) // SS220 EDIT: fade footprints as blood is tracked away.
 	var/image/image = image(icon = icon, icon_state = out ? going_state : coming_state, dir = direction)
 
 	var/mutable_appearance/MA = new(image)
 	MA.color = tcolor
+	MA.alpha = print_alpha // SS220 EDIT
 	MA.layer = layer
 	MA.appearance_flags |= RESET_COLOR
 	image.appearance = MA

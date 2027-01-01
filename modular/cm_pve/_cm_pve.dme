@@ -1,0 +1,5 @@
+#include "code/upp_airborne/ak82.dm"
+#include "code/modules/vehicles/pmc_apc.dm"
+#include "code/upp_forecon/equipment.dm"
+#include "code/modules/loadout/pr165_items.dm"
+#include "code/upp_forecon/presets.dm"

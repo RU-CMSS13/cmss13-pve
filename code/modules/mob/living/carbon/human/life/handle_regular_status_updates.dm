@@ -40,7 +40,7 @@
 			KnockDown(3)
 			Stun(3)
 
-		if((src.species.flags & HAS_HARDCRIT) && HEALTH_THRESHOLD_CRIT > health)
+		if((src.species.flags & HAS_HARDCRIT) && endurance_crit_threshold() >= health)
 			var/already_in_crit = FALSE
 			for(var/datum/effects/crit/C in effects_list)
 				already_in_crit = TRUE

@@ -57,7 +57,7 @@
 			var/area/A = thing.loc
 			LAZYREMOVE(thing.hybrid_lights_affecting, src)
 			if(!A.base_lighting_alpha)
-				thing.luminosity -= 1
+				thing.luminosity = max(!!thing.has_surface_daylight(), thing.luminosity - 1)
 		affecting_turfs = null
 	//Cut the shadows. Since they are overlays they will be deleted when cut from overlays.
 	LAZYCLEARLIST(shadows)

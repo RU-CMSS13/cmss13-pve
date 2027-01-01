@@ -22,6 +22,11 @@
 						SPAN_NOTICE("You extinguished the fire on [src]."), null, 5)
 				return 1
 
+			if(stat == DEAD && attacking_mob.zone_selected == "eyes" && eyelids_status == EYELID_OPEN)
+				apply_eyelid_state(EYELID_CLOSED)
+				attacking_mob.visible_message(SPAN_NOTICE("[attacking_mob] закрывает глаза [src]."))
+				return TRUE
+
 			// If unconscious with oxygen damage, do CPR. If dead, we do CPR
 			if(!((stat == UNCONSCIOUS || ((locate(/datum/effects/crit) in effects_list) && (status_flags & CANKNOCKOUT))) && getOxyLoss() > 0) && !(stat == DEAD))
 				help_shake_act(attacking_mob)
@@ -40,6 +45,10 @@
 			//CPR
 			if(attacking_mob.action_busy)
 				return 1
+
+			if(stat == DEAD && uses_hardcore_rescue())
+				perform_hardcore_cpr(attacking_mob)
+				return TRUE
 
 			attacking_mob.visible_message(SPAN_NOTICE("<b>[attacking_mob]</b> starts performing <b>CPR</b> on <b>[src]</b>."),
 				SPAN_HELPFUL("You start <b>performing CPR</b> on <b>[src]</b>."))
@@ -179,6 +188,12 @@
 	return
 
 /mob/living/carbon/human/help_shake_act(mob/living/carbon/M)
+	// SS220 EDIT - START: wake voluntary sleeping through the native shake action.
+	if(is_napping)
+		wake_from_nap(rapid_blink = TRUE)
+		M.visible_message(SPAN_NOTICE("[M] будит [src]."))
+		return
+	// SS220 EDIT - END
 	//Target is us
 	if(src == M)
 		check_for_injuries()

@@ -68,6 +68,10 @@
 		/obj/item/reagent_container/food/snacks/mre_food/upp/dessert/hematogen,
 		/obj/item/reagent_container/food/snacks/mre_food/upp/dessert/darkchocolate,
 		/obj/item/reagent_container/food/snacks/mre_food/upp/dessert/ricecandy,
+		/obj/item/reagent_container/food/snacks/mre_food/upp/dessert/kissel, // SS220 EDIT: dry kissel in UPP ration desserts
+		/obj/item/reagent_container/food/snacks/mre_food/upp/dessert/milk_chocolate,
+		/obj/item/reagent_container/food/snacks/mre_food/upp/dessert/milk_chocolate/alenka,
+		/obj/item/reagent_container/food/snacks/mre_food/upp/dessert/milk_chocolate/zvezda,
 	)
 
 /obj/item/reagent_container/food/snacks/mre_food/upp/dessert/birdmilk

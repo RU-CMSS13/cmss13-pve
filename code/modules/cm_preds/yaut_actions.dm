@@ -7,12 +7,20 @@
 	var/require_bracers = FALSE
 	///If the action requires a yautja mask to be worn
 	var/require_mask = FALSE
+	///If the action requires a yautja helmet to be worn
+	var/require_helmet = FALSE
+	///If the action requires an advanced pack to be worn
+	var/require_pack = FALSE
 	///The mob calling the action
 	var/mob/living/carbon/human/yautja
 	///The bracers on the mob (if applicable)
 	var/obj/item/clothing/gloves/yautja/hunter/bracers
 	///The mask on the mob (if applicable)
 	var/obj/item/clothing/mask/gas/yautja/mask
+	///The helmet on the mob (if applicable)
+	var/obj/item/clothing/head/helmet/yautja/helmet
+	///The backpack on the mob (if applicable)
+	var/obj/item/yautja_cannon_pack/pack
 	///If the action is currently on or in use
 	var/active = FALSE
 
@@ -24,6 +32,8 @@
 	yautja = null
 	bracers = null
 	mask = null
+	helmet = null // SS220 EDIT: reset Military Caste equipment references
+	pack = null
 
 	var/mob/living/carbon/human/mob = owner
 	if(!isyautja(mob))
@@ -47,12 +57,25 @@
 			return FALSE
 		mask = yautja.wear_mask
 
+	if(require_helmet)
+		if(!istype(yautja.head, /obj/item/clothing/head/helmet/yautja))
+			to_chat(yautja, SPAN_WARNING("You don't have a powered helmet."))
+			return FALSE
+		helmet = yautja.head
+
+	if(require_pack)
+		if(!istype(yautja.back, /obj/item/yautja_cannon_pack))
+			to_chat(yautja, SPAN_WARNING("You don't have a powered backpack."))
+			return FALSE
+		pack = yautja.back
+
 	return TRUE
 
 /datum/action/predator_action/action_activate()
 	. = ..()
 	if(!can_use_action())
 		return FALSE
+	return TRUE // SS220 EDIT: return activation result for Military Caste actions
 
 /datum/action/predator_action/update_button_icon(enabled)
 	. = ..()

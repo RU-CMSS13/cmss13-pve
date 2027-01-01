@@ -17,6 +17,8 @@
 
 // Entrance & exit spawner
 /obj/effect/landmark/interior/spawn/entrance
+	var/offset_y = 0
+	var/offset_x = 0
 	name = "entrance marker"
 	icon_state = "arrow"
 

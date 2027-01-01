@@ -533,15 +533,18 @@
 /datum/reagent/space_cleaner/reaction_obj(obj/O, volume)
 	if(istype(O, /obj/effect/decal/cleanable))
 		var/obj/effect/decal/cleanable/C = O
-		C.cleanup_cleanable()
+		C.cleanup_cleanable("cleaner")
 	else if(O)
 		O.clean_blood()
 
 /datum/reagent/space_cleaner/reaction_turf(turf/T, volume)
 	if(volume >= 1 && istype(T))
-		T.clean_cleanables()
+		T.clean_cleanables("cleaner")
 
 /datum/reagent/space_cleaner/reaction_mob(mob/M, method=TOUCH, volume, permeable)
+	if(ishuman(M))
+		var/mob/living/carbon/human/gummy_human = M
+		gummy_human.gum_clean_face("cleaner")
 	if(iscarbon(M))
 		var/mob/living/carbon/C = M
 		if(C.r_hand)
@@ -566,7 +569,7 @@
 				if(H.shoes.clean_blood())
 					H.update_inv_shoes(0)
 			else
-				H.clean_blood(1)
+				H.clean_blood(1, "cleaner")
 				return
 		M.clean_blood()
 

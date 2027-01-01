@@ -90,7 +90,10 @@
 		return
 
 /datum/game_mode/colonialmarines/ai/get_roles_list()
-	return GLOB.platoon_to_role_list[MAIN_SHIP_PLATOON]
+	// LoadModes runs before the ship and role authority are initialized.
+	if(!GLOB.RoleAuthority)
+		return GLOB.ROLES_AI
+	return GLOB.RoleAuthority.get_active_ship_lowpop_roles()
 
 /datum/game_mode/colonialmarines/ai/check_queen_status()
 	return
@@ -120,11 +123,17 @@ GLOBAL_LIST_INIT(platoon_to_jobs, list(/datum/squad/marine/alpha = list(/datum/j
 		/datum/job/marine/medic/ai/forecon = JOB_SQUAD_MEDIC,\
 		/datum/job/marine/tl/ai/forecon = JOB_SQUAD_TEAM_LEADER,\
 		/datum/job/marine/smartgunner/ai/forecon = JOB_SQUAD_SMARTGUN),\
+		/datum/squad/marine/marsoc = list(/datum/job/marine/leader/ai/marsoc = JOB_SQUAD_LEADER, /datum/job/marine/tl/ai/marsoc = JOB_SQUAD_TEAM_LEADER, /datum/job/marine/medic/ai/marsoc = JOB_SQUAD_MEDIC, /datum/job/marine/engineer/ai/marsoc = JOB_SQUAD_ENGI, /datum/job/marine/smartgunner/ai/marsoc = JOB_SQUAD_SMARTGUN, /datum/job/marine/specialist/ai/marsoc = JOB_SQUAD_SPECIALIST, /datum/job/marine/standard/ai/marsoc = JOB_SQUAD_MARINE),\
+		/datum/squad/marine/iasf = list(/datum/job/command/bridge/ai/rmc/iasf = JOB_IASF_OFFICER, /datum/job/marine/leader/ai/rmc/iasf = JOB_SQUAD_LEADER, /datum/job/marine/tl/ai/rmc2ic/iasf = JOB_SQUAD_TEAM_LEADER, /datum/job/marine/standard/ai/rmc/iasf = JOB_IASF_TROOPER, /datum/job/marine/medic/ai/rmc/iasf = JOB_IASF_MEDIC, /datum/job/marine/smartgunner/ai/rmc/iasf = JOB_IASF_GUNNER, /datum/job/marine/specialist/ai/rmc/iasf = JOB_IASF_SNIPER, /datum/job/marine/engineer/ai/rmc/iasf = JOB_IASF_BREACHER, /datum/job/marine/engineer/ai/rmcmortar/iasf = JOB_IASF_ENGINEER),\
+		/datum/squad/marine/rust_rat = list(/datum/job/command/bridge/ai/rust_rat = JOB_SO, /datum/job/marine/leader/ai/rust_rat = JOB_SQUAD_LEADER, /datum/job/marine/tl/ai/rust_rat = JOB_SQUAD_TEAM_LEADER, /datum/job/marine/engineer/ai/rust_rat = JOB_SQUAD_ENGI, /datum/job/marine/medic/ai/rust_rat = JOB_SQUAD_MEDIC, /datum/job/marine/smartgunner/ai/rust_rat = JOB_SQUAD_SMARTGUN, /datum/job/marine/standard/ai/rust_rat = JOB_SQUAD_MARINE, /datum/job/marine/standard/ai/rust_rat/tin = JOB_RUST_RAT_TIN),\
+		/datum/squad/marine/clf = list(/datum/job/marine/leader/ai/clf = JOB_SQUAD_LEADER, /datum/job/marine/engineer/ai/clf = JOB_SQUAD_ENGI, /datum/job/marine/medic/ai/clf = JOB_SQUAD_MEDIC, /datum/job/marine/standard/ai/clf = JOB_SQUAD_MARINE),\
 		/datum/squad/marine/pmc/small = list(/datum/job/marine/tl/ai/pmc/small = JOB_SQUAD_TEAM_LEADER,\
 		/datum/job/marine/standard/ai/pmc/small =  JOB_SQUAD_MARINE,\
 		/datum/job/marine/medic/ai/pmc/small = JOB_SQUAD_MEDIC,\
 		/datum/job/marine/smartgunner/ai/pmc/small = JOB_SQUAD_SMARTGUN,\
-		/datum/job/marine/leader/ai/pmc/small = JOB_SQUAD_LEADER),\
+		/datum/job/marine/leader/ai/pmc/small = JOB_SQUAD_LEADER,\
+		/datum/job/marine/engineer/ai/pmc/small = JOB_SQUAD_ENGI,\
+		/datum/job/marine/standard/ai/pmc/small/dogcatcher = JOB_PMCPLAT_SMALL_DOGCATCHER /* SS220 EDIT: keep Dog Catcher preference separate from Rifleman */),\
 		/datum/squad/marine/upp/forecon = list(/datum/job/marine/standard/ai/upp/forecon = JOB_SQUAD_MARINE,\
 		/datum/job/marine/standard/ai/upp/rto/forecon = JOB_SQUAD_RTO,\
 		/datum/job/marine/leader/ai/upp/forecon = JOB_SQUAD_LEADER,\
@@ -146,7 +155,11 @@ GLOBAL_LIST_INIT(platoon_to_role_list, list(/datum/squad/marine/alpha = ROLES_AI
 												/datum/squad/marine/upp = ROLES_AI_UPP,\
 												/datum/squad/marine/pmc = ROLES_PMCPLT,\
 												/datum/squad/marine/forecon = ROLES_AI_FORECON,\
-												/datum/squad/marine/pmc/small = ROLES_PMCPLT_SMALL,\
+												/datum/squad/marine/marsoc = ROLES_AI_MARSOC,\
+		/datum/squad/marine/iasf = list(JOB_IASF_OFFICER, JOB_IASF_SERGEANT, JOB_IASF_TEAM, JOB_IASF_TROOPER, JOB_IASF_MEDIC, JOB_IASF_GUNNER, JOB_IASF_SNIPER, JOB_IASF_BREACHER, JOB_IASF_ENGINEER),\
+		/datum/squad/marine/rust_rat = list(JOB_RUST_RAT_HANDLER, JOB_RUST_RAT_WARLORD, JOB_RUST_RAT_RIGHT_HAND, JOB_RUST_RAT_RIGGER, JOB_RUST_RAT_STITCHER, JOB_RUST_RAT_GUNNER, JOB_RUST_RAT_FREELANCER, JOB_RUST_RAT_TIN),\
+		/datum/squad/marine/clf = ROLES_AI_CLF,\
+		/datum/squad/marine/pmc/small = ROLES_PMCPLT_SMALL,\
 												/datum/squad/marine/upp/forecon = ROLES_AI_UPP_FORECON,\
 												/datum/squad/marine/rmc = ROLES_RMCTROOP))
 

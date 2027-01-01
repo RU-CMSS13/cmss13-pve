@@ -261,11 +261,13 @@
 	return FALSE
 
 
-/atom/movable/screen/inventory/clicked(mob/user)
+/atom/movable/screen/inventory/clicked(mob/user, list/mods)
 	if (..())
 		return 1
 	if(user.is_mob_incapacitated(TRUE))
 		return 1
+	if(mods?[CTRL_CLICK] && mods?[ALT_CLICK] && user.detach_slot_holster_cord(slot_id))
+		return TRUE
 	switch(name)
 		if("r_hand")
 			if(iscarbon(user))

@@ -493,6 +493,8 @@
 		if(T && T.loc)
 			T.bullet_act(src)
 		return TRUE
+	if(T == original && T == target_turf)
+		show_surface_impact(T, src)
 	return FALSE
 
 /obj/projectile/proc/handle_object(obj/O)
@@ -1196,7 +1198,9 @@
 		return
 
 	if(!P || !density)
-		return //It's just an empty turf
+		if(P)
+			show_surface_impact(src, P)
+		return
 
 	bullet_ping(P)
 
@@ -1276,7 +1280,10 @@
 
 //This is where the bullet bounces off.
 /atom/proc/bullet_ping(obj/projectile/P, pixel_x_offset = 0, pixel_y_offset = 0)
-	if(!P || !P.ammo.ping)
+	if(!P?.ammo)
+		return
+	var/material_impact = show_surface_impact(src, P, pixel_x_offset, pixel_y_offset)
+	if(!P.ammo.ping || material_impact)
 		return
 
 	if(P.ammo.sound_bounce) playsound(src, P.ammo.sound_bounce, 30)
