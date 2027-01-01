@@ -1120,6 +1120,17 @@
 
 /obj/structure/machinery/cm_vending/sorted/cargo_guns/squad/pmc/populate_product_list(scale)
 	listed_products = list(
+		list("SECTION WEAPONS", -1, null, null),
+		list("WY-AR9 Spectre", max(1, round(scale * 4)), /obj/item/weapon/gun/smg/spectre, VENDOR_ITEM_REGULAR),
+		list("WY-AR9 Spectre Standard x10", max(1, round(scale * 2)), /obj/item/ammo_box/magazine/spectre, VENDOR_ITEM_REGULAR),
+		list("WY-AR9 Spectre AP x10", max(1, round(scale * 1)), /obj/item/ammo_box/magazine/spectre/ap, VENDOR_ITEM_REGULAR),
+		list("WY-AR9 Spectre Incendiary x10", max(1, round(scale * 1)), /obj/item/ammo_box/magazine/spectre/incen, VENDOR_ITEM_REGULAR),
+		list("WY-AR9 Spectre HEAP x10", max(1, round(scale * 1)), /obj/item/ammo_box/magazine/spectre/heap, VENDOR_ITEM_REGULAR),
+		list("WY-AR9 Spectre Duplex x10", max(1, round(scale * 1)), /obj/item/ammo_box/magazine/spectre/duplex, VENDOR_ITEM_REGULAR),
+		list("WY-SG6 Reaper", max(1, round(scale * 4)), /obj/item/weapon/gun/shotgun/combat/reaper, VENDOR_ITEM_REGULAR),
+		list("K2 M39 folding stock", max(1, round(scale * 4)), /obj/item/attachable/stock/smg/collapsible, VENDOR_ITEM_REGULAR),
+		list("12g buckshot", max(1, round(scale * 6)), /obj/item/ammo_magazine/shotgun/buckshot, VENDOR_ITEM_REGULAR),
+		list("12g slugs", max(1, round(scale * 6)), /obj/item/ammo_magazine/shotgun/slugs, VENDOR_ITEM_REGULAR),
 		list("FOOD", -1, null, null),
 		list("Premium MRE", round(scale * 5), /obj/item/storage/box/mre/pmc, VENDOR_ITEM_REGULAR),
 		list("MRE Box", round(scale * 1), /obj/item/ammo_box/magazine/misc/mre/pmc, VENDOR_ITEM_REGULAR),

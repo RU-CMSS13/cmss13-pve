@@ -75,6 +75,17 @@
 		if(product[3] == /obj/item/weapon/gun/pistol/vp70/unloaded || product[3] == /obj/item/ammo_magazine/pistol/vp70)
 			listed_products.Cut(i, i + 1)
 	listed_products += list(
+		list("SECTION WEAPONS", -1, null, null),
+		list("L92A3 Harrier", max(1, round(scale * 4)), /obj/item/weapon/gun/rifle/harrier, VENDOR_ITEM_REGULAR),
+		list("L92A3 Harrier Standard x10", max(1, round(scale * 2)), /obj/item/ammo_box/magazine/harrier, VENDOR_ITEM_REGULAR),
+		list("L92A3 Harrier AP x10", max(1, round(scale * 1)), /obj/item/ammo_box/magazine/harrier/ap, VENDOR_ITEM_REGULAR),
+		list("L92A3 Harrier Incendiary x10", max(1, round(scale * 1)), /obj/item/ammo_box/magazine/harrier/incen, VENDOR_ITEM_REGULAR),
+		list("L92A3 Harrier HEAP x10", max(1, round(scale * 1)), /obj/item/ammo_box/magazine/harrier/heap, VENDOR_ITEM_REGULAR),
+		list("L118A2 Churchill", max(1, round(scale * 2)), /obj/item/weapon/gun/rifle/lmg/churchill, VENDOR_ITEM_REGULAR),
+		list("L118A2 Churchill Standard x4", max(1, round(scale * 2)), /obj/item/ammo_box/magazine/churchill, VENDOR_ITEM_REGULAR),
+		list("L118A2 Churchill AP x4", max(1, round(scale * 1)), /obj/item/ammo_box/magazine/churchill/ap, VENDOR_ITEM_REGULAR),
+		list("L118A2 Churchill Incendiary x4", max(1, round(scale * 1)), /obj/item/ammo_box/magazine/churchill/incen, VENDOR_ITEM_REGULAR),
+		list("L118A2 Churchill HEAP x4", max(1, round(scale * 1)), /obj/item/ammo_box/magazine/churchill/heap, VENDOR_ITEM_REGULAR),
 		list("FN-TWE P90 AP magazine box", round(scale * 3), /obj/item/ammo_box/magazine/p90/twe, VENDOR_ITEM_REGULAR),
 		list("FN-TWE P90 HEAP magazine box", round(scale * 3), /obj/item/ammo_box/magazine/p90/twe/heap, VENDOR_ITEM_REGULAR),
 	)
