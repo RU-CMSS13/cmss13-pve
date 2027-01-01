@@ -20,7 +20,7 @@
 				qdel(old_action)
 
 /mob/living/carbon/human/proc/try_directional_cqc(atom/target, list/mods)
-	if( a_intent != INTENT_HARM || body_position == LYING_DOWN || is_mob_incapacitated())
+	if( a_intent != INTENT_HARM || body_position == LYING_DOWN || HAS_TRAIT(src, TRAIT_WOUNDED_DOWN) || is_mob_incapacitated())
 		return
 	if(species?.type != /datum/species/human || skills?.get_skill_level(SKILL_CQC) < 1)
 		return
@@ -69,7 +69,7 @@
 
 /datum/action/human_action/activable/cqc/use_ability(mob/living/victim)
 	var/mob/living/carbon/human/human = owner
-	if(!can_use_action() || !istype(victim) || victim == human || victim.stat == DEAD || human.is_mob_incapacitated())
+	if(!can_use_action() || !istype(victim) || victim == human || victim.stat == DEAD || HAS_TRAIT(human, TRAIT_WOUNDED_DOWN))
 		return FALSE
 	if(!action_cooldown_check())
 		to_chat(human, SPAN_WARNING("[name] is still on cooldown."))
