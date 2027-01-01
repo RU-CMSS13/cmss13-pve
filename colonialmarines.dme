@@ -2890,6 +2890,7 @@
 #include "modular\mining\_mining.dme"
 #include "modular\upp_camouflage\_upp_camouflage.dme"
 #include "modular\uscm_camouflage\_uscm_camouflage.dme"
+#include "modular/admin/code/admin_music/_admin_music.dm"
 #include "modular\weapons\_weapons.dme"
 #include "modular\breacher\_breacher.dme"
 #include "modular\pmc_commandos\_pmc_commandos.dme"
